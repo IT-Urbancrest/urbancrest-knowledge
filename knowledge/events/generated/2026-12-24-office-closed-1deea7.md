@@ -41,7 +41,7 @@ next_for_audiences: []
 all_day: true
 planning_center_event_instance_id: "243728189"
 planning_center_event_time_id: "34104021"
-last_generated: 2026-11-28T23:41:37.742588Z
+last_generated: 2026-11-29T07:29:45.887463Z
 ---
 
 # Office Closed
