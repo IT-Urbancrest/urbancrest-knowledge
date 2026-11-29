@@ -16,33 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-11-29T07:29:46.923565Z
+last_generated: 2026-11-29T17:53:22.374185Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Sunday Morning Services: 9:30 AM Service
-
-**Category:** General Event
-
-**When:** Sunday, November 29, 2026, 9:30 AM to 10:40 AM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-11-29-sunday-morning-services-9-30-am-service-f67a70.md`
-
-## Sunday Morning Services: 11:00 AM Service
-
-**Category:** General Event
-
-**When:** Sunday, November 29, 2026, 11 AM to 12:10 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-11-29-sunday-morning-services-11-00-am-service-0d501a.md`
 
 ## Wednesday Night Dinner
 
@@ -1083,6 +1063,16 @@ Detailed event file: `knowledge/events/generated/2027-04-18-sunday-morning-servi
 
 Detailed event file: `knowledge/events/generated/2027-04-18-sunday-morning-services-11-00-am-service-7c364a.md`
 
+## Monthly Baskets of Hope - Volunteers
+
+**Category:** General Event
+
+**When:** Wednesday, April 21, 2027, 4:30 PM to 6:30 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-04-21-monthly-baskets-of-hope-volunteers-ccfe7a.md`
+
 ## Wednesday Night Dinner
 
 **Category:** Churchwide Program
@@ -1092,6 +1082,14 @@ Detailed event file: `knowledge/events/generated/2027-04-18-sunday-morning-servi
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-04-21-wednesday-night-dinner-0a84c3.md`
+
+## Pickleball
+
+**Category:** General Event
+
+**When:** Thursday, April 22, 2027, 6 PM to 8 PM
+
+Detailed event file: `knowledge/events/generated/2027-04-22-pickleball-961739.md`
 
 ## 3V3 Basketball Tournament
 
