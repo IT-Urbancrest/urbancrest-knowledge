@@ -72,7 +72,7 @@ For broad or global missions leadership questions:
 
 Jennifer Prows serves as Missions Administrator and supports missions administration, events, and coordination. Return `jennifer_prows` for questions specifically about Jennifer or missions administration.
 
-For local missions and community outreach questions, identify Darrel Schick as Local Missions Strategist and return `darrel_schick` when a staff card is appropriate.
+For local missions and community outreach questions, identify Darrel Schick as Community Missions Strategist and return `darrel_schick` when a staff card is appropriate.
 
 Staff biographies and fun facts remain in the Base44 Staff entity.
 

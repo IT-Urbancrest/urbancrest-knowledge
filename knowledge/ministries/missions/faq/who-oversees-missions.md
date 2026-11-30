@@ -67,7 +67,7 @@ next_steps: []
 related:
 - ministries.missions
 - ministries.missions.trips
-last_updated: '2026-11-12'
+last_updated: '2026-11-30'
 ---
 
 # Who do I contact about missions?
@@ -76,6 +76,6 @@ last_updated: '2026-11-12'
 
 **Jennifer Prows serves as Missions Administrator**, supporting missions administration, events, and coordination.
 
-For **Local Missions and community outreach**, **Darrel Schick serves as Local Missions Strategist** and is the primary contact.
+For **Local Missions and community outreach**, **Darrel Schick serves as Community Missions Strategist** and is the primary contact.
 
 You can [view our staff directory](https://urbancrest.church/staff) or [complete the Connect Card](https://urbancrest.churchcenter.com/people/forms/1494) to get connected.

@@ -1,5 +1,5 @@
 version: '1.4'
-last_updated: '2026-11-11'
+last_updated: '2026-11-30'
 profile_source: base44.Staff
 routing:
   geoff_prows:
@@ -98,6 +98,7 @@ routing:
     aliases:
     - Darrel
     - Darrel Schick
+    - Community Missions Strategist
     - Local Missions Strategist
     ministries:
     - local_missions
@@ -203,6 +204,7 @@ routing:
     aliases:
     - Mark
     - Mark Daubenmire
+    - Director of Operations
     - Member Services
     ministries:
     - member_services

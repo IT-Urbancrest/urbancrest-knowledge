@@ -30,6 +30,7 @@ tags:
 - Lebanon
 - Darrel Schick
 - Pastor Darrel
+- Community Missions Strategist
 - contact
 ministries:
 - local_missions
@@ -37,15 +38,16 @@ scripture: []
 resources:
 - action_link.staff
 next_steps: []
-last_updated: '2026-10-21'
+last_updated: '2026-11-30'
 recommended_contact_staff_key: darrel_schick
 id: ministries.local_missions.leadership
 priority: 112
 title: Who leads Local Missions at Urbancrest?
-summary: Pastor Darrel Schick oversees Local Missions and is the primary contact for
-  questions and volunteer opportunities.
+summary: Darrel Schick serves as Community Missions Strategist and is the primary contact for
+  Local Missions questions and volunteer opportunities.
 search_terms:
 - Who leads Local Missions?
+- Who is the Community Missions Strategist?
 - Who oversees Local Missions?
 - Who is the Local Missions pastor?
 - Who do I contact about Local Missions?
@@ -54,6 +56,6 @@ search_terms:
 
 # Who leads Local Missions at Urbancrest?
 
-Pastor Darrel Schick oversees Local Missions at Urbancrest.
+Darrel Schick serves as Community Missions Strategist and oversees Local Missions at Urbancrest.
 
 For questions about Local Missions or to volunteer, contact Pastor Darrel at **dschick@urbancrest.church**.
