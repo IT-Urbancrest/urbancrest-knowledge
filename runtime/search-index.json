@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "urbancrest-knowledge",
   "repository_version": "1.0.0",
-  "generated_at": "2026-11-30T00:19:06.946215Z",
+  "generated_at": "2026-11-30T13:43:23.936130Z",
   "timezone": "America/New_York",
   "record_count": 512,
   "config": {
@@ -90,7 +90,7 @@
   },
   "freshness": {
     "calendar": {
-      "generated_at": "2026-11-30T00:19:05.357930Z",
+      "generated_at": "2026-11-30T13:43:22.696551Z",
       "max_age_hours": 48,
       "source_path": "registry/events-live.yaml",
       "heartbeat_field": "generated_at",
@@ -98,7 +98,7 @@
       "stale_behavior": "refuse_current_details_and_link_to_authoritative_destination"
     },
     "small_groups": {
-      "generated_at": "2026-11-30T00:19:04.182116Z",
+      "generated_at": "2026-11-30T13:43:21.802161Z",
       "max_age_hours": 48,
       "source_path": "registry/small-groups-live.yaml",
       "heartbeat_field": "generated_at",
@@ -5840,7 +5840,7 @@
       "path": "knowledge/events/generated/2026-12-05-legacy-christmas-d06b2b.md",
       "title": "Legacy Christmas",
       "summary": "Celebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by Olive Garden, and costs $12 per person. After dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop quartet. The concert is free and...",
-      "content": "Celebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by Olive Garden, and costs $12 per person.\n\nAfter dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop quartet. The concert is free and open to everyone.\n\nQuestions? Reach out to Howard and Sue Pauley.\nRegister: https://urbancrest.churchcenter.com/registrations/events/4013065\n\nDetails:\nCelebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by Olive Garden, and costs $12 per person.\n\nAfter dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop quartet. The concert is free and open to everyone.\n\nQuestions? Reach out to Howard and Sue Pauley.\n\nRegistration is open.",
+      "content": "Celebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by Olive Garden, and costs $12 per person.\n\nAfter dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop quartet. The concert is free and open to everyone.\n\nQuestions? Reach out to Howard and Sue Pauley.\nRegister: https://urbancrest.churchcenter.com/registrations/events/4013065\n\nDetails:\nCelebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by Olive Garden, and costs $12 per person.\n\nAfter dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop quartet. The concert is free and open to everyone.\n\nQuestions? Reach out to Howard and Sue Pauley.\n\nRegistration is not currently open.",
       "priority": 100,
       "category": [
         "events",
@@ -5904,14 +5904,14 @@
         "latitude": "39.4747445",
         "longitude": "-84.1792958"
       },
-      "details": "Celebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by Olive Garden, and costs $12 per person.\n\nAfter dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop quartet. The concert is free and open to everyone.\n\nQuestions? Reach out to Howard and Sue Pauley.\n\nRegistration is open.",
+      "details": "Celebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by Olive Garden, and costs $12 per person.\n\nAfter dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop quartet. The concert is free and open to everyone.\n\nQuestions? Reach out to Howard and Sue Pauley.\n\nRegistration is not currently open.",
       "details_source": "planning_center_registrations_api",
       "planning_center_event_instance_id": "242378722",
       "planning_center_event_time_id": "33842323",
       "registration_url": "https://urbancrest.churchcenter.com/registrations/events/4013065/reservations/new",
       "registration_available": true,
-      "registration_open": true,
-      "registration_closed": false,
+      "registration_open": false,
+      "registration_closed": true,
       "registration_open_at": "2026-11-09T14:47:44Z",
       "registration_close_at": "2026-11-30T05:00:00Z",
       "registration_categories": [

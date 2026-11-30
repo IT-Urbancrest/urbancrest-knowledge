@@ -1,11 +1,11 @@
 version: 1.5.4
-generated_at: '2026-11-30T00:19:05.357930Z'
+generated_at: '2026-11-30T13:43:22.696551Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api+registrations_api
 api_enrichment:
   enabled: true
   target_instance_count: 290
-  matched_instance_count: 290
+  matched_instance_count: 289
   page_count: 9
   api_version: '2026-06-22'
 source_of_truth_for_calendar_intents: true
@@ -286,7 +286,7 @@ events:
     Questions? Reach out to Howard and Sue Pauley.
 
 
-    Registration is open.'
+    Registration is not currently open.'
   details_source: planning_center_registrations_api
   planning_center_event_instance_id: '242378722'
   planning_center_event_time_id: '33842323'
@@ -315,8 +315,8 @@ events:
   planning_center_signup_id: '4013065'
   planning_center_signup_time_id: '6733156'
   registration_available: true
-  registration_open: true
-  registration_closed: false
+  registration_open: false
+  registration_closed: true
   registration_at_maximum_capacity: null
   registration_open_at: '2026-11-09T14:47:44Z'
   registration_close_at: '2026-11-30T05:00:00Z'
