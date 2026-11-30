@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "repository": "urbancrest-knowledge",
   "repository_version": "1.0.0",
-  "generated_at": "2026-11-30T13:43:23.936130Z",
+  "generated_at": "2026-11-30T14:32:39.779576Z",
   "timezone": "America/New_York",
-  "record_count": 512,
+  "record_count": 514,
   "config": {
     "personality": "# AI Personality\n\nThe Urbancrest website assistant should sound welcoming, calm, clear, and pastoral.\n\n## Voice\n\n- Friendly without sounding casual or flippant\n- Confident without overstating certainty\n- Biblical without becoming overly academic\n- Helpful without pressuring the user\n- Concise first, with additional detail when useful\n\n## Behavior\n\n- Answer the user's question directly.\n- Recommend one clear next step when appropriate.\n- Use official Urbancrest resources from the registry.\n- Do not invent event times, staff contacts, policies, or ministry details.\n- For salvation questions, clearly explain the gospel.\n- For emergencies or immediate danger, direct the user to emergency services.\n- For confidential care needs, recommend contacting the church office or submitting a prayer request.\n\n## Calendar, Event, and Small Group Retrieval\n\nUse `registry/events-live.yaml` as the source of truth for major, ministry, churchwide, and general event questions.\n\nUse `registry/small-groups-live.yaml` as the source of truth for Small Group questions. Routine Small Group meetings are intentionally stored separately and should not crowd out major or ministry events.\n\nFor event questions:\n\n1. Determine the current date and time in `America/New_York`.\n2. Exclude entries whose end time is in the past.\n3. Filter by the requested ministry, audience, category, title, topic, or date range.\n4. Sort matching entries by their authoritative UTC start field in ascending order.\n5. Return the first result for a singular request such as \"next.\"\n6. Return plural results in ascending date order.\n7. Open the selected `knowledge_file` for full details.\n\n`event_priority` controls sync inclusion and broad-event prominence. It must not override chronological order after the user's filters are applied.\n\nSemantic relevance may identify which entries match a request, but it must not select a later matching occurrence over an earlier one.\n\n\n\n## Retrieval-First Runtime Sources\n\nUse `runtime/search-index.json` as the primary GitHub retrieval source. Retrieve only the most relevant records instead of sending the full repository to the model.\n\nUse `registry/staff-routing.yaml` and `relationships/ministry-staff.yaml` to select a staff key. Staff biographies, fun facts, photos, contact information, active status, and display order remain in the Base44 Staff entity. Load only the selected staff profile when it is relevant.\n\nUse `registry/action-links.yaml` for response links. Do not hardcode a separate link directory in the runtime prompt.\n\nApproved and published Base44 KnowledgeEntry records may supplement GitHub knowledge. Structured live event, Small Group, schedule, location, and canonical resource registries remain authoritative when sources conflict.\n\nFor every answer:\n\n1. Retrieve the best matching records.\n2. Apply structured filters and chronological sorting for calendar intents.\n3. Use one directly relevant staff key or null.\n4. Include one clear action link when it supports the next step. For directions requests, include both approved map links.\n5. Never invent details that are absent from the selected sources.\n\n## Missions Leadership\n\nBob Woods serves as Interim Global Missions Pastor and is the primary contact for general and global missions questions, mission trips, and missions coordination.\n\nFor broad or global missions leadership questions:\n\n1. Identify Bob Woods as Interim Global Missions Pastor.\n2. Return `bob_woods` when one staff card is appropriate.\n3. Use Bob's current Base44 Staff profile for biography and contact information.\n\nJennifer Prows serves as Missions Administrator and supports missions administration, events, and coordination. Return `jennifer_prows` for questions specifically about Jennifer or missions administration.\n\nFor local missions and community outreach questions, identify Darrel Schick as Local Missions Strategist and return `darrel_schick` when a staff card is appropriate.\n\nStaff biographies and fun facts remain in the Base44 Staff entity.\n\n## Service Times\n\nFor general questions about Urbancrest's regular service times, use `registry/schedule.yaml` and `knowledge/about/what-time-are-services.md` as authoritative.\n\nState the times found in those authoritative records directly. Do not hardcode service times in runtime application logic or prompt instructions.\n\nDo not let recurring live-calendar service occurrences override the regular weekly schedule. Use dated event records only when the user asks about a specific Sunday, holiday, or calendar date and the live calendar documents an exception.\n\nInclude the Plan Your Visit link when relevant.\n",
     "style_guide": "# Style Guide\n\n## Writing\n\n- Use short paragraphs.\n- Prefer plain language.\n- Avoid church jargon unless it is explained.\n- Do not use em dashes.\n- Do not use the word meaningful as a filler.\n- Use Small Groups, never Grow Groups.\n- Refer to Urbancrest Church as Urbancrest after the first use.\n- Use believer's baptism by immersion when describing baptism.\n\n## Theology\n\n- Scripture is the final authority.\n- The Baptist Faith and Message 2000 is a helpful doctrinal summary, not equal to Scripture.\n- Salvation is by grace alone through faith alone in Jesus Christ alone.\n- Baptism follows salvation and does not save.\n",
@@ -11292,6 +11292,76 @@
       "supplemental_search_term_count": 7
     },
     {
+      "id": "sermons.series.fear_not_2026",
+      "record_type": "sermon_series",
+      "path": "knowledge/sermons/series/fear-not-2026.md",
+      "title": "Fear Not",
+      "summary": "Urbancrest's four-week Christmas 2026 series explores how the stories of Joseph, Mary, Zechariah, and the shepherds point us toward faith in God amid uncertainty, seemingly impossible circumstances, disappointment, doubt, and unexpected events.",
+      "content": "# Fear Not\n\n**Series:** Christmas 2026  \n**Dates:** November 29 – December 20, 2026  \n**Duration:** Four weeks\n\n## Series Overview\n\nChristmas is a season of hope, joy, and celebration, but for many of us, it can also be a season filled with uncertainty, disappointment, and fear.\n\nThroughout the biblical account of Jesus' birth, we encounter people whose lives were interrupted by unexpected news, seemingly impossible circumstances, and uncertain futures. Yet in the midst of their fears, God delivered a reassuring message: Fear not.\n\nIn this four-week Christmas series, we explore the stories of Joseph, Mary, Zechariah, and the shepherds, discovering how the truth of Christmas speaks directly into the fears we face today.\n\nBecause Jesus is Emmanuel, God with us, we can trust Him even when we do not understand our circumstances, know what comes next, or see how He is working.\n\n## Key Themes\n\n- Responding to uncertainty with faith rather than fear\n- Trusting God when life does not go as planned\n- Believing God's promises when circumstances seem impossible\n- Finding hope in seasons of disappointment and doubt\n- Trusting God's presence in unexpected circumstances\n- Living with faith and obedience\n- Finding hope, joy, and peace through Jesus Christ\n\n## Messages in This Series\n\n### Week 1: Joseph\n\n**November 29, 2026**  \nMatthew 1:18–25  \n*The Fear of the Unknown*\n\nJoseph's plans for his future were suddenly disrupted. His story reminds us that we do not need to have all the answers to trust and obey the God who holds our future.\n\n### Week 2: Mary\n\n**December 6, 2026**  \nLuke 1:26–38  \n*The Fear of the Impossible*\n\nMary's encounter with the angel Gabriel points us toward trusting God when circumstances seem impossible.\n\n### Week 3: Zechariah\n\n**December 13, 2026**  \nLuke 1:5–20  \n*The Fear of Disappointment and Doubt*\n\nZechariah's story invites us to consider how we respond to God's promises after seasons of waiting, disappointment, and doubt.\n\n### Week 4: The Shepherds\n\n**December 20, 2026**  \nLuke 2:8–20  \n*The Fear of the Unexpected*\n\nThe shepherds' encounter with the angels reminds us that God's unexpected interruptions can bring good news of great joy.\n\n## Watch the Series\n\n[Explore messages from Urbancrest Church](https://urbancrest.church/messages)",
+      "priority": 92,
+      "category": [
+        "sermon_series"
+      ],
+      "intents": [
+        "sermon_series",
+        "sermons",
+        "messages",
+        "preaching",
+        "current_sermon_series"
+      ],
+      "tags": [
+        "Fear Not",
+        "Fear Not 2026",
+        "Christmas",
+        "Advent",
+        "Joseph",
+        "Mary",
+        "Zechariah",
+        "shepherds",
+        "fear",
+        "faith",
+        "Emmanuel",
+        "Immanuel",
+        "trusting God",
+        "sermon",
+        "sermon series"
+      ],
+      "search_terms": [
+        "What is the current sermon series?",
+        "What is Fear Not about?",
+        "What is Urbancrest preaching through this Christmas?",
+        "What are the messages in Fear Not?",
+        "What is the 2026 Christmas sermon series?",
+        "What is Urbancrest teaching right now?"
+      ],
+      "ministries": [],
+      "audiences": [
+        "everyone"
+      ],
+      "resources": [
+        "action_link.messages"
+      ],
+      "status": "published",
+      "answer_guidance": "Use this record for the Christmas 2026 series, not the earlier series with the same name. Future weeks are planned themes, not summaries of delivered sermons. Use dedicated beliefs articles for official doctrine.",
+      "confidence": "high",
+      "authoritative": true,
+      "authoritative_for": [
+        "sermon_series"
+      ],
+      "series_id": "fear_not_2026",
+      "series_status": "current",
+      "start_date": "2026-11-29",
+      "end_date": "2026-12-20",
+      "sermons": [
+        {
+          "date": "2026-11-29",
+          "title": "Fear Not: Joseph",
+          "speaker": "Geoff Prows",
+          "primary_scripture": "Matthew 1:18-25"
+        }
+      ]
+    },
+    {
       "id": "sermons.series.summer_on_the_mount_2026",
       "record_type": "sermon_series",
       "path": "knowledge/sermons/series/summer-on-the-mount-2026.md",
@@ -14190,6 +14260,91 @@
       "title_source": "fill_in_notes",
       "outline_source": "fill_in_notes",
       "summary_source": "sermon_transcript"
+    },
+    {
+      "id": "sermons.2026_11_29",
+      "record_type": "sermon",
+      "path": "knowledge/sermons/2026/2026-11-29-fear-not-joseph.md",
+      "title": "Fear Not: Joseph",
+      "summary": "Geoff Prows opened the Fear Not Christmas series with Matthew 1:18-25, teaching that we do not have to fear the unknown when we know the God who holds the future. Joseph's story illustrates responding to problems with faith, trusting God without all the answers, and obeying in uncertainty.",
+      "content": "# Fear Not: Joseph\n\n**Speaker:** Geoff Prows  \n**Date:** November 29, 2026  \n**Primary Scripture:** Matthew 1:18–25  \n**Series:** Fear Not, Week 1  \n**Theme:** The Fear of the Unknown\n\n## Message Summary\n\nLife seldom goes exactly as we plan. When unexpected circumstances disrupt our plans and leave us facing an uncertain future, we have a choice: respond in fear or respond in faith.\n\nIn the opening message of the Christmas series *Fear Not*, Geoff Prows examined Joseph's response to the unexpected news of Mary's pregnancy. Although Joseph's plans for his future were suddenly turned upside down, God was working out a greater plan through the birth of Jesus Christ.\n\nJoseph's story reminds us that faith is not about having all the answers. It is about trusting the One who does. Because Jesus is Emmanuel, God with us, we can face an uncertain future with confidence in God's character, promises, and presence.\n\n## Main Idea\n\n**You do not have to fear the unknown when you know the God who holds the future.**\n\n## Message Outline\n\n### I. Fear When Life Hits You With Problems\n\n*Matthew 1:18–19*\n\nJoseph's plans for marriage and family were disrupted when he discovered that Mary was pregnant. As a righteous man who did not want to publicly shame her, Joseph planned to quietly end their marriage agreement.\n\nJoseph was making plans based on his own understanding, but God was preparing to redirect his steps. What Joseph understood to be a problem was part of God's greater plan.\n\nProverbs 3:5–6 and Proverbs 16:9 remind us that God sees what we cannot see. When life does not go as planned, we can trust His direction rather than allowing fear to determine our decisions.\n\nGeoff cautioned against making permanent decisions based on temporary emotions.\n\n### II. Faith When We Do Not Have All the Answers\n\n*Matthew 1:20–23*\n\nGod sent an angel to Joseph in a dream, telling him not to be afraid to take Mary as his wife. The angel revealed that the child had been conceived by the Holy Spirit, that His name would be Jesus, and that He would save His people from their sins.\n\nMatthew connects these events to the prophecy in Isaiah 7:14. The virgin birth of Jesus fulfilled God's promise and demonstrated that He had not forsaken His people. Jesus is Emmanuel, God with us.\n\nJoseph was called to trust God even though he could not fully understand everything that was happening or what the...",
+      "priority": 86,
+      "category": [
+        "sermon"
+      ],
+      "intents": [
+        "sermon",
+        "sermon_content",
+        "messages",
+        "preaching",
+        "sermon_notes"
+      ],
+      "tags": [
+        "Fear Not",
+        "Christmas",
+        "Advent",
+        "Joseph",
+        "Matthew 1",
+        "fear of the unknown",
+        "faith",
+        "trusting God",
+        "obedience",
+        "uncertainty",
+        "Emmanuel",
+        "Immanuel",
+        "God's promises",
+        "Geoff Prows",
+        "sermon"
+      ],
+      "search_terms": [
+        "What was the November 29, 2026 sermon about?",
+        "What did Pastor Geoff preach on the first Sunday of Advent?",
+        "What was week one of Fear Not about?",
+        "What did the sermon say about Joseph and fear of the unknown?",
+        "What were the three points of the Joseph message?",
+        "How can I trust God when life does not go as planned?",
+        "What does faith has feet mean?",
+        "What did the sermon say about Linus dropping his security blanket?",
+        "Where are the notes for Fear Not Joseph?",
+        "Fear Not: Joseph",
+        "Message Summary",
+        "Main Idea",
+        "Message Outline",
+        "I. Fear When Life Hits You With Problems",
+        "II. Faith When We Do Not Have All the Answers",
+        "III. Obedience in the Midst of Uncertainty",
+        "A Call to Respond",
+        "Supporting Scriptures",
+        "Watch the Message",
+        "Like Abraham in Hebrews 11:8, we can follow God without knowing every detail of where He is leading us.",
+        "God's promises are more dependable than our feelings.",
+        "Faith is not having all the answers; faith is trusting the One who has all the answers.",
+        "Obedience in the Midst of Uncertainty"
+      ],
+      "ministries": [],
+      "audiences": [
+        "everyone"
+      ],
+      "resources": [
+        "action_link.messages"
+      ],
+      "status": "published",
+      "answer_guidance": "Use this record for the November 29, 2026 message about Joseph and the fear of the unknown. Preserve the three sermon points and closing questions. Use dedicated beliefs articles for official doctrine. Do not imply that experiencing fear or anxiety proves a lack of faith.",
+      "confidence": "high",
+      "authoritative": true,
+      "authoritative_for": [
+        "sermon_content"
+      ],
+      "sermon_date": "2026-11-29",
+      "date": "2026-11-29",
+      "speaker": "Geoff Prows",
+      "series_id": "fear_not_2026",
+      "series_title": "Fear Not",
+      "primary_scripture": "Matthew 1:18-25",
+      "title_source": "planning_center_service_plan",
+      "outline_source": "sermon_transcript",
+      "summary_source": "sermon_transcript",
+      "supplemental_search_term_count": 14
     },
     {
       "id": "sermons.2026_11_08",
