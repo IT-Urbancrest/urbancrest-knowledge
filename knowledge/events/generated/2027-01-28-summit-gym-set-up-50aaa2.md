@@ -41,7 +41,7 @@ next_for_audiences: []
 all_day: true
 planning_center_event_instance_id: "178563594"
 planning_center_event_time_id: "14177442"
-last_generated: 2026-11-30T13:43:21.802161Z
+last_generated: 2026-12-01T05:47:42.981762Z
 ---
 
 # Summit - Gym Set-up
