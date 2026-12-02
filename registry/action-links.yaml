@@ -1,5 +1,5 @@
 version: '1.0'
-last_updated: '2026-10-28'
+last_updated: '2026-12-02'
 domain_rules:
   preferred_domain: urbancrest.church
   allowed_external_hosts:
@@ -12,6 +12,7 @@ domain_rules:
   - www.facebook.com
   - www.youtube.com
   - open.spotify.com
+  - www.druryhotels.com
   church_center_form_behavior: modal
 links:
   messages:
@@ -148,6 +149,15 @@ links:
     - urbancrest_podcast
     priority: 100
     external: true
+  mens_summit_lodging:
+    label: Book Men's Summit Lodging
+    url: https://www.druryhotels.com/locations/middletown-oh/drury-inn-and-suites-middletown-franklin
+    intents:
+    - mens_summit_lodging
+    - mens_summit_hotel
+    - mens_summit_discount
+    priority: 100
+    external: true
   instagram:
     label: Follow Urbancrest on Instagram
     url: https://www.instagram.com/urbancrestchurch
@@ -210,6 +220,7 @@ links:
     - budget_access
     priority: 100
 selection_rules:
+- For Men's Summit hotel, lodging, or accommodation discount questions, include the approved Drury Hotels booking link; do not replace it with the general Events page.
 - For Beyond Sunday or Urbancrest podcast questions, use the Beyond Sunday Spotify link. Do not substitute the sermon archive or general social media links.
 - When someone wants to share a public prayer request, link to the moderated Prayer Wall; for private pastoral follow-up, use the Connect Card.
 - Include one relevant action link at the end of an answer when it helps the user take a clear next step.
