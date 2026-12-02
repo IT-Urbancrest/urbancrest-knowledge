@@ -11,7 +11,7 @@ intent:
   primary: event_details
   secondary: [upcoming_events, calendar, schedule, registration, next_ministry_event]
 audience: ["everyone"]
-ministries: ["worship"]
+ministries: ["churchwide"]
 answer_style: helpful
 confidence: high
 owner:
@@ -19,7 +19,7 @@ owner:
 review:
   doctrinal: not_required
   factual: automated
-tags: ["event", "calendar", "upcoming", "churchwide_program", "worship", "everyone"]
+tags: ["event", "calendar", "upcoming", "churchwide_program", "churchwide", "everyone"]
 search_terms:
   - "Wednesday Night Dinner"
   - "When is Wednesday Night Dinner?"
@@ -36,7 +36,7 @@ event_end: "2026-12-02T18:15:00-05:00"
 sort_start_utc: "2026-12-02T22:30:00Z"
 sort_end_utc: "2026-12-02T23:15:00Z"
 chronological_rank: 1
-next_for_ministries: ["worship"]
+next_for_ministries: []
 next_for_audiences: []
 all_day: false
 image_url: "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5"
@@ -44,7 +44,7 @@ location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 details_source: "planning_center_calendar_api"
 planning_center_event_instance_id: "230122719"
 planning_center_event_time_id: "31870601"
-last_generated: 2026-12-01T05:47:42.981762Z
+last_generated: 2026-12-02T02:34:34.594028Z
 ---
 
 # Wednesday Night Dinner
@@ -59,13 +59,6 @@ Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM 
 
 ## Details
 
-November 18, 2026 (Hope at Thanksgiving: In the Worship Center)
-Baked Ham
-Mashed Potatoes & Gravy
-Green Beans
-Sheet Cake
-November 25, 2026
-No Dinner: Happy Thanksgiving!
 December 2, 2026
 Sloppy Joes
 Tater Tots

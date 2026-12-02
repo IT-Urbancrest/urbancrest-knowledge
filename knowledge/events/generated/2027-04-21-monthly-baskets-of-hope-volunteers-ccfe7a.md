@@ -42,7 +42,7 @@ all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "185880439"
 planning_center_event_time_id: "16193422"
-last_generated: 2026-12-01T05:47:42.981762Z
+last_generated: 2026-12-02T02:34:34.594028Z
 ---
 
 # Monthly Baskets of Hope - Volunteers

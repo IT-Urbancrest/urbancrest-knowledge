@@ -16,7 +16,7 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-01T05:47:44.011732Z
+last_generated: 2026-12-02T02:34:35.361473Z
 ---
 
 # Upcoming Events
@@ -1083,14 +1083,6 @@ Detailed event file: `knowledge/events/generated/2027-04-21-monthly-baskets-of-h
 
 Detailed event file: `knowledge/events/generated/2027-04-21-wednesday-night-dinner-0a84c3.md`
 
-## Pickleball
-
-**Category:** General Event
-
-**When:** Thursday, April 22, 2027, 6 PM to 8 PM
-
-Detailed event file: `knowledge/events/generated/2027-04-22-pickleball-961739.md`
-
 ## 3V3 Basketball Tournament
 
 **Category:** Ministry Event
@@ -1506,3 +1498,13 @@ Detailed event file: `knowledge/events/generated/2027-11-17-wednesday-night-dinn
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-11-24-wednesday-night-dinner-85245b.md`
+
+## Wednesday Night Dinner
+
+**Category:** Churchwide Program
+
+**When:** Wednesday, December 1, 2027, 5:30 PM to 6:15 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-12-01-wednesday-night-dinner-4d397d.md`

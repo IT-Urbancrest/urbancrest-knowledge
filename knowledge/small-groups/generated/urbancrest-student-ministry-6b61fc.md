@@ -24,11 +24,11 @@ next_meeting_start: "2026-12-02T18:30:00-05:00"
 next_meeting_end: "2026-12-02T20:30:00-05:00"
 sort_start_utc: "2026-12-02T23:30:00Z"
 sort_end_utc: "2026-12-03T01:30:00Z"
-meeting_count_in_window: 49
+meeting_count_in_window: 50
 image_url: "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2F6pbrc92y0shnmekrwvuppv5d9k1y&thumb=960x540%23&signature=1d6cb80ebe915eaf4d0d17d4c5783a88253171e9ae597f85b3a281d568db102d"
 planning_center_event_instance_id: "173254599"
 planning_center_event_time_id: "25282532"
-last_generated: 2026-12-01T05:47:42.981762Z
+last_generated: 2026-12-02T02:34:34.594028Z
 ---
 
 # Urbancrest Student Ministry
