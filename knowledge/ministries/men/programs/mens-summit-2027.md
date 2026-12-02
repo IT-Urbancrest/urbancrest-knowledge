@@ -1,10 +1,10 @@
 ---
 id: events.mens_summit_2027
-version: 1.1
+version: 1.2
 status: published
 priority: 90
 title: What are the details for Men's Summit 2027?
-summary: Men's Summit 2027 takes place January 22–23 at Urbancrest Church, with biblical teaching, worship, $35 in-person tickets including two meals, and simulcast options.
+summary: Men's Summit 2027 is January 22–23 at Urbancrest Church, with in-person and simulcast tickets, meals, and 10% discounted lodging at Drury Hotels in Middletown.
 category:
   - events
 intent:
@@ -32,6 +32,9 @@ tags:
   - Men's Ministry
   - conference
   - simulcast
+  - lodging
+  - hotel discount
+  - Drury Hotels
 search_terms:
   - Men's Summit 2027
   - mens summit 2027
@@ -47,17 +50,23 @@ search_terms:
   - How much is the Men's Summit 2027 simulcast?
   - Can my church host a Men's Summit 2027 simulcast?
   - Are Men's Summit 2027 tickets refundable?
+  - Is there lodging near Men's Summit 2027?
+  - Where can I stay for Men's Summit 2027?
+  - Does Men's Summit have a hotel discount?
+  - What is the Drury Hotels discount code for Men's Summit?
+  - How do I book a hotel for Men's Summit 2027?
 ministries:
   - men
   - mens_summit
 scripture: []
 resources:
   - action_link.events
+  - action_link.mens_summit_lodging
   - events.live
 next_steps: []
 related:
   - ministries.mens_summit
-last_updated: '2026-09-16'
+last_updated: '2026-12-02'
 ---
 
 # What are the details for Men's Summit 2027?
@@ -71,6 +80,12 @@ In-person tickets are $35 and include Friday dinner and Saturday breakfast. Simu
 ## Where is Men's Summit 2027?
 
 The in-person event is at Urbancrest Church, 2634 Drake Road, Lebanon, OH 45036.
+
+## Is there lodging nearby?
+
+Yes, there are several hotels just a short drive from the church. For Men's Summit 2027, we've partnered with Drury Hotels in Middletown, Ohio, to offer conference attendees a **10% discount**. Use code **388095** at checkout.
+
+[Book your room at Drury Inn & Suites Middletown Franklin](https://www.druryhotels.com/locations/middletown-oh/drury-inn-and-suites-middletown-franklin).
 
 ## When does Men's Summit 2027 start and end?
 
