@@ -1,6 +1,6 @@
 version: '1.0'
 suite: mens_summit_2027_details
-last_updated: '2026-09-16'
+last_updated: '2026-12-02'
 purpose: Preserve year-specific Men's Summit details separately from the evergreen overview.
 
 tests:
@@ -39,3 +39,21 @@ tests:
     answer_must_include:
     - 'non-refundable'
     - 'transferred'
+
+- name: 2027 lodging discount is available
+  query: Is there lodging near Men's Summit 2027?
+  expected:
+    required_record_id: events.mens_summit_2027
+    answer_must_include:
+    - 'Drury Hotels'
+    - 'Middletown'
+    - '10%'
+    - '388095'
+
+- name: 2027 hotel booking link is available
+  query: How do I book a hotel for Men's Summit 2027?
+  expected:
+    required_record_id: events.mens_summit_2027
+    answer_must_include:
+    - '388095'
+    - 'druryhotels.com'
