@@ -16,35 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-02T02:34:35.361473Z
+last_generated: 2026-12-03T02:20:48.091530Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Wednesday Night Dinner
-
-**Category:** Churchwide Program
-
-**When:** Wednesday, December 2, 2026, 5:30 PM to 6:15 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-02-wednesday-night-dinner-809fdf.md`
-
-## Awana 2026-2027
-
-**Category:** Churchwide Program
-
-**When:** Wednesday, December 2, 2026, 6:15 PM to 7:30 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/3737699/reservations/new
-
-Detailed event file: `knowledge/events/generated/2026-12-02-awana-2026-2027-b78b32.md`
 
 ## Christmas Choir Rehearsal
 
@@ -98,16 +76,6 @@ Detailed event file: `knowledge/events/generated/2026-12-06-sunday-morning-servi
 
 Detailed event file: `knowledge/events/generated/2026-12-06-sunday-morning-services-11-00-am-service-672784.md`
 
-## Women's Christmas Event
-
-**Category:** Ministry Event
-
-**When:** Sunday, December 6, 2026, 4 PM to 6 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-06-women-s-christmas-event-d6795d.md`
-
 ## Baking Spirits Bright: Christmas Cookie Exchange
 
 **Category:** General Event
@@ -138,7 +106,7 @@ Detailed event file: `knowledge/events/generated/2026-12-09-wednesday-night-dinn
 
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/3737699
+**Registration:** https://urbancrest.churchcenter.com/registrations/events/3737699/reservations/new
 
 Detailed event file: `knowledge/events/generated/2026-12-09-awana-2026-2027-983471.md`
 
@@ -1083,6 +1051,14 @@ Detailed event file: `knowledge/events/generated/2027-04-21-monthly-baskets-of-h
 
 Detailed event file: `knowledge/events/generated/2027-04-21-wednesday-night-dinner-0a84c3.md`
 
+## Pickleball
+
+**Category:** General Event
+
+**When:** Thursday, April 22, 2027, 6 PM to 8 PM
+
+Detailed event file: `knowledge/events/generated/2027-04-22-pickleball-961739.md`
+
 ## 3V3 Basketball Tournament
 
 **Category:** Ministry Event
@@ -1095,6 +1071,26 @@ Lebanon, OH 45036
 **Registration:** https://urbancrest.churchcenter.com/registrations/events/3763678/reservations/new
 
 Detailed event file: `knowledge/events/generated/2027-04-24-3v3-basketball-tournament-d9f0d6.md`
+
+## Sunday Morning Services: 9:30 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, April 25, 2027, 9:30 AM to 10:40 AM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-04-25-sunday-morning-services-9-30-am-service-b0c5cd.md`
+
+## Sunday Morning Services: 11:00 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, April 25, 2027, 11 AM to 12:10 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-04-25-sunday-morning-services-11-00-am-service-7647e1.md`
 
 ## Wednesday Night Dinner
 

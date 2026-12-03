@@ -35,18 +35,18 @@ event_start: "2026-12-16T17:30:00-05:00"
 event_end: "2026-12-16T20:00:00-05:00"
 sort_start_utc: "2026-12-16T22:30:00Z"
 sort_end_utc: "2026-12-17T01:00:00Z"
-chronological_rank: 17
+chronological_rank: 14
 next_for_ministries: []
 next_for_audiences: []
 all_day: false
 registration_url: "https://urbancrest.churchcenter.com/registrations/events/3976382"
 info_url: "https://registrations.planningcenteronline.com/+15134946734"
-image_url: "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1793073600&key=uploads%2Fevent%2Flogo%2F3976382%2Fimage-1793024379926.jpeg&thumb=720x405%23&version=1793024380&signature=b7cae581102f0b1f84f643ad2ede143b496117015e47b5f502b2d79dceb2df45"
+image_url: "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1796317200&key=uploads%2Fevent%2Flogo%2F3976382%2Fimage-1793024379926.jpeg&thumb=720x405%23&version=1796244805&signature=eb9ceea1c0c8896b54df5bae9bc49f0fc8403e36eb8f549667f87932108313cf"
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 details_source: "planning_center_calendar_api"
 planning_center_event_instance_id: "240710783"
 planning_center_event_time_id: "33549745"
-last_generated: 2026-12-02T02:34:34.594028Z
+last_generated: 2026-12-03T02:20:47.167413Z
 ---
 
 # Christmas Baskets of Hope Signup 2026
@@ -81,6 +81,6 @@ If you have any questions, please get in touch with our Hope Line at
 
 **Registration:** https://urbancrest.churchcenter.com/registrations/events/3976382
 
-**Event image:** https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1793073600&key=uploads%2Fevent%2Flogo%2F3976382%2Fimage-1793024379926.jpeg&thumb=720x405%23&version=1793024380&signature=b7cae581102f0b1f84f643ad2ede143b496117015e47b5f502b2d79dceb2df45
+**Event image:** https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1796317200&key=uploads%2Fevent%2Flogo%2F3976382%2Fimage-1793024379926.jpeg&thumb=720x405%23&version=1796244805&signature=eb9ceea1c0c8896b54df5bae9bc49f0fc8403e36eb8f549667f87932108313cf
 
 This information is synchronized automatically from Urbancrest's live calendar.

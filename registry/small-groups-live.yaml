@@ -1,11 +1,11 @@
 version: 1.4.3
-generated_at: '2026-12-02T02:34:34.594028Z'
+generated_at: '2026-12-03T02:20:47.167413Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api
 api_enrichment:
   enabled: true
-  target_instance_count: 292
-  matched_instance_count: 292
+  target_instance_count: 290
+  matched_instance_count: 290
   page_count: 9
   api_version: '2026-06-22'
 source_of_truth_for_small_group_intents: true
@@ -15,151 +15,8 @@ lookahead_days: 365
 max_series: 100
 max_occurrences_per_series: 12
 group_count: 2
-source_occurrence_count: 102
+source_occurrence_count: 101
 groups:
-- id: group-d8ef73afd66b61fc
-  source_uids:
-  - ET-25282532-173254599@resources.planningcenteronline.com
-  - ET-25282532-173816325@resources.planningcenteronline.com
-  - ET-25282532-175918480@resources.planningcenteronline.com
-  - ET-25282532-176872236@resources.planningcenteronline.com
-  - ET-25282532-177703616@resources.planningcenteronline.com
-  - ET-25282532-178415451@resources.planningcenteronline.com
-  - ET-25282532-179207649@resources.planningcenteronline.com
-  - ET-25282532-179927998@resources.planningcenteronline.com
-  - ET-25282532-180582230@resources.planningcenteronline.com
-  - ET-25282532-181202422@resources.planningcenteronline.com
-  - ET-25282532-181870917@resources.planningcenteronline.com
-  - ET-25282532-182488962@resources.planningcenteronline.com
-  - ET-25282532-183117197@resources.planningcenteronline.com
-  - ET-25282532-183710530@resources.planningcenteronline.com
-  - ET-25282532-184283267@resources.planningcenteronline.com
-  - ET-25282532-184863328@resources.planningcenteronline.com
-  - ET-25282532-185387863@resources.planningcenteronline.com
-  - ET-25282532-185880441@resources.planningcenteronline.com
-  - ET-25282532-186383290@resources.planningcenteronline.com
-  - ET-25282532-186976331@resources.planningcenteronline.com
-  - ET-25282532-187536031@resources.planningcenteronline.com
-  - ET-25282532-188181931@resources.planningcenteronline.com
-  - ET-25282532-188773067@resources.planningcenteronline.com
-  - ET-25282532-189320894@resources.planningcenteronline.com
-  - ET-25282532-189916337@resources.planningcenteronline.com
-  - ET-25282532-190515652@resources.planningcenteronline.com
-  - ET-25282532-191065631@resources.planningcenteronline.com
-  - ET-25282532-191659908@resources.planningcenteronline.com
-  - ET-25282532-192149760@resources.planningcenteronline.com
-  - ET-25282532-192756450@resources.planningcenteronline.com
-  - ET-25282532-193317575@resources.planningcenteronline.com
-  - ET-25282532-193952683@resources.planningcenteronline.com
-  - ET-25282532-194682083@resources.planningcenteronline.com
-  - ET-25282532-195448841@resources.planningcenteronline.com
-  - ET-25282532-196326516@resources.planningcenteronline.com
-  - ET-25282532-197289056@resources.planningcenteronline.com
-  - ET-25282532-198297008@resources.planningcenteronline.com
-  - ET-25282532-199147604@resources.planningcenteronline.com
-  - ET-25282532-199935542@resources.planningcenteronline.com
-  - ET-25282532-200638690@resources.planningcenteronline.com
-  - ET-25282532-201377907@resources.planningcenteronline.com
-  - ET-25282532-202092451@resources.planningcenteronline.com
-  - ET-25282532-202696739@resources.planningcenteronline.com
-  - ET-25282532-203359041@resources.planningcenteronline.com
-  - ET-25282532-203928513@resources.planningcenteronline.com
-  - ET-25282532-204568023@resources.planningcenteronline.com
-  - ET-25282532-205225974@resources.planningcenteronline.com
-  - ET-25282532-205823105@resources.planningcenteronline.com
-  - ET-25282532-206442664@resources.planningcenteronline.com
-  - ET-25282532-206842719@resources.planningcenteronline.com
-  title: Urbancrest Student Ministry
-  summary: Wednesday gathering for students in grades 7-12 consisting of teaching, worship, and small group time.
-  description: Wednesday gathering for students in grades 7-12 consisting of teaching, worship, and small group time.
-  planning_center_event_instance_id: '173254599'
-  planning_center_event_time_id: '25282532'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2F6pbrc92y0shnmekrwvuppv5d9k1y&thumb=960x540%23&signature=1d6cb80ebe915eaf4d0d17d4c5783a88253171e9ae597f85b3a281d568db102d
-  ministries:
-  - students
-  - worship
-  - small_groups
-  audiences:
-  - students
-  event_category: small_group_meeting
-  event_priority: 20
-  next_meeting: &id001
-    start: '2026-12-02T18:30:00-05:00'
-    end: '2026-12-02T20:30:00-05:00'
-    sort_start_utc: '2026-12-02T23:30:00Z'
-    sort_end_utc: '2026-12-03T01:30:00Z'
-    display_when: Wednesday, December 2, 2026, 6:30 PM to 8:30 PM
-    all_day: false
-  future_meetings:
-  - *id001
-  - start: '2026-12-09T18:30:00-05:00'
-    end: '2026-12-09T20:30:00-05:00'
-    sort_start_utc: '2026-12-09T23:30:00Z'
-    sort_end_utc: '2026-12-10T01:30:00Z'
-    display_when: Wednesday, December 9, 2026, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-01-06T18:30:00-05:00'
-    end: '2027-01-06T20:30:00-05:00'
-    sort_start_utc: '2027-01-06T23:30:00Z'
-    sort_end_utc: '2027-01-07T01:30:00Z'
-    display_when: Wednesday, January 6, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-01-13T18:30:00-05:00'
-    end: '2027-01-13T20:30:00-05:00'
-    sort_start_utc: '2027-01-13T23:30:00Z'
-    sort_end_utc: '2027-01-14T01:30:00Z'
-    display_when: Wednesday, January 13, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-01-20T18:30:00-05:00'
-    end: '2027-01-20T20:30:00-05:00'
-    sort_start_utc: '2027-01-20T23:30:00Z'
-    sort_end_utc: '2027-01-21T01:30:00Z'
-    display_when: Wednesday, January 20, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-01-27T18:30:00-05:00'
-    end: '2027-01-27T20:30:00-05:00'
-    sort_start_utc: '2027-01-27T23:30:00Z'
-    sort_end_utc: '2027-01-28T01:30:00Z'
-    display_when: Wednesday, January 27, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-02-03T18:30:00-05:00'
-    end: '2027-02-03T20:30:00-05:00'
-    sort_start_utc: '2027-02-03T23:30:00Z'
-    sort_end_utc: '2027-02-04T01:30:00Z'
-    display_when: Wednesday, February 3, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-02-10T18:30:00-05:00'
-    end: '2027-02-10T20:30:00-05:00'
-    sort_start_utc: '2027-02-10T23:30:00Z'
-    sort_end_utc: '2027-02-11T01:30:00Z'
-    display_when: Wednesday, February 10, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-02-17T18:30:00-05:00'
-    end: '2027-02-17T20:30:00-05:00'
-    sort_start_utc: '2027-02-17T23:30:00Z'
-    sort_end_utc: '2027-02-18T01:30:00Z'
-    display_when: Wednesday, February 17, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-02-24T18:30:00-05:00'
-    end: '2027-02-24T20:30:00-05:00'
-    sort_start_utc: '2027-02-24T23:30:00Z'
-    sort_end_utc: '2027-02-25T01:30:00Z'
-    display_when: Wednesday, February 24, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-03-03T18:30:00-05:00'
-    end: '2027-03-03T20:30:00-05:00'
-    sort_start_utc: '2027-03-03T23:30:00Z'
-    sort_end_utc: '2027-03-04T01:30:00Z'
-    display_when: Wednesday, March 3, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  - start: '2027-03-10T18:30:00-05:00'
-    end: '2027-03-10T20:30:00-05:00'
-    sort_start_utc: '2027-03-10T23:30:00Z'
-    sort_end_utc: '2027-03-11T01:30:00Z'
-    display_when: Wednesday, March 10, 2027, 6:30 PM to 8:30 PM
-    all_day: false
-  meeting_count_in_window: 50
-  knowledge_file: knowledge/small-groups/generated/urbancrest-student-ministry-6b61fc.md
 - id: group-95131c638f1a4d4c
   source_uids:
   - ET-33366261-239691738@resources.planningcenteronline.com
@@ -225,7 +82,7 @@ groups:
   - everyone
   event_category: small_group_meeting
   event_priority: 20
-  next_meeting: &id002
+  next_meeting: &id001
     start: '2026-12-08T10:30:00-05:00'
     end: '2026-12-08T12:00:00-05:00'
     sort_start_utc: '2026-12-08T15:30:00Z'
@@ -233,7 +90,7 @@ groups:
     display_when: Tuesday, December 8, 2026, 10:30 AM to 12 PM
     all_day: false
   future_meetings:
-  - *id002
+  - *id001
   - start: '2026-12-15T10:30:00-05:00'
     end: '2026-12-15T12:00:00-05:00'
     sort_start_utc: '2026-12-15T15:30:00Z'
@@ -302,3 +159,145 @@ groups:
     all_day: false
   meeting_count_in_window: 52
   knowledge_file: knowledge/small-groups/generated/pursuit-small-group-1a4d4c.md
+- id: group-d8ef73afd66b61fc
+  source_uids:
+  - ET-25282532-173816325@resources.planningcenteronline.com
+  - ET-25282532-175918480@resources.planningcenteronline.com
+  - ET-25282532-176872236@resources.planningcenteronline.com
+  - ET-25282532-177703616@resources.planningcenteronline.com
+  - ET-25282532-178415451@resources.planningcenteronline.com
+  - ET-25282532-179207649@resources.planningcenteronline.com
+  - ET-25282532-179927998@resources.planningcenteronline.com
+  - ET-25282532-180582230@resources.planningcenteronline.com
+  - ET-25282532-181202422@resources.planningcenteronline.com
+  - ET-25282532-181870917@resources.planningcenteronline.com
+  - ET-25282532-182488962@resources.planningcenteronline.com
+  - ET-25282532-183117197@resources.planningcenteronline.com
+  - ET-25282532-183710530@resources.planningcenteronline.com
+  - ET-25282532-184283267@resources.planningcenteronline.com
+  - ET-25282532-184863328@resources.planningcenteronline.com
+  - ET-25282532-185387863@resources.planningcenteronline.com
+  - ET-25282532-185880441@resources.planningcenteronline.com
+  - ET-25282532-186383290@resources.planningcenteronline.com
+  - ET-25282532-186976331@resources.planningcenteronline.com
+  - ET-25282532-187536031@resources.planningcenteronline.com
+  - ET-25282532-188181931@resources.planningcenteronline.com
+  - ET-25282532-188773067@resources.planningcenteronline.com
+  - ET-25282532-189320894@resources.planningcenteronline.com
+  - ET-25282532-189916337@resources.planningcenteronline.com
+  - ET-25282532-190515652@resources.planningcenteronline.com
+  - ET-25282532-191065631@resources.planningcenteronline.com
+  - ET-25282532-191659908@resources.planningcenteronline.com
+  - ET-25282532-192149760@resources.planningcenteronline.com
+  - ET-25282532-192756450@resources.planningcenteronline.com
+  - ET-25282532-193317575@resources.planningcenteronline.com
+  - ET-25282532-193952683@resources.planningcenteronline.com
+  - ET-25282532-194682083@resources.planningcenteronline.com
+  - ET-25282532-195448841@resources.planningcenteronline.com
+  - ET-25282532-196326516@resources.planningcenteronline.com
+  - ET-25282532-197289056@resources.planningcenteronline.com
+  - ET-25282532-198297008@resources.planningcenteronline.com
+  - ET-25282532-199147604@resources.planningcenteronline.com
+  - ET-25282532-199935542@resources.planningcenteronline.com
+  - ET-25282532-200638690@resources.planningcenteronline.com
+  - ET-25282532-201377907@resources.planningcenteronline.com
+  - ET-25282532-202092451@resources.planningcenteronline.com
+  - ET-25282532-202696739@resources.planningcenteronline.com
+  - ET-25282532-203359041@resources.planningcenteronline.com
+  - ET-25282532-203928513@resources.planningcenteronline.com
+  - ET-25282532-204568023@resources.planningcenteronline.com
+  - ET-25282532-205225974@resources.planningcenteronline.com
+  - ET-25282532-205823105@resources.planningcenteronline.com
+  - ET-25282532-206442664@resources.planningcenteronline.com
+  - ET-25282532-206842719@resources.planningcenteronline.com
+  title: Urbancrest Student Ministry
+  summary: Wednesday gathering for students in grades 7-12 consisting of teaching, worship, and small group time.
+  description: Wednesday gathering for students in grades 7-12 consisting of teaching, worship, and small group time.
+  planning_center_event_instance_id: '173816325'
+  planning_center_event_time_id: '25282532'
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2F6pbrc92y0shnmekrwvuppv5d9k1y&thumb=960x540%23&signature=1d6cb80ebe915eaf4d0d17d4c5783a88253171e9ae597f85b3a281d568db102d
+  ministries:
+  - students
+  - worship
+  - small_groups
+  audiences:
+  - students
+  event_category: small_group_meeting
+  event_priority: 20
+  next_meeting: &id002
+    start: '2026-12-09T18:30:00-05:00'
+    end: '2026-12-09T20:30:00-05:00'
+    sort_start_utc: '2026-12-09T23:30:00Z'
+    sort_end_utc: '2026-12-10T01:30:00Z'
+    display_when: Wednesday, December 9, 2026, 6:30 PM to 8:30 PM
+    all_day: false
+  future_meetings:
+  - *id002
+  - start: '2027-01-06T18:30:00-05:00'
+    end: '2027-01-06T20:30:00-05:00'
+    sort_start_utc: '2027-01-06T23:30:00Z'
+    sort_end_utc: '2027-01-07T01:30:00Z'
+    display_when: Wednesday, January 6, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-01-13T18:30:00-05:00'
+    end: '2027-01-13T20:30:00-05:00'
+    sort_start_utc: '2027-01-13T23:30:00Z'
+    sort_end_utc: '2027-01-14T01:30:00Z'
+    display_when: Wednesday, January 13, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-01-20T18:30:00-05:00'
+    end: '2027-01-20T20:30:00-05:00'
+    sort_start_utc: '2027-01-20T23:30:00Z'
+    sort_end_utc: '2027-01-21T01:30:00Z'
+    display_when: Wednesday, January 20, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-01-27T18:30:00-05:00'
+    end: '2027-01-27T20:30:00-05:00'
+    sort_start_utc: '2027-01-27T23:30:00Z'
+    sort_end_utc: '2027-01-28T01:30:00Z'
+    display_when: Wednesday, January 27, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-02-03T18:30:00-05:00'
+    end: '2027-02-03T20:30:00-05:00'
+    sort_start_utc: '2027-02-03T23:30:00Z'
+    sort_end_utc: '2027-02-04T01:30:00Z'
+    display_when: Wednesday, February 3, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-02-10T18:30:00-05:00'
+    end: '2027-02-10T20:30:00-05:00'
+    sort_start_utc: '2027-02-10T23:30:00Z'
+    sort_end_utc: '2027-02-11T01:30:00Z'
+    display_when: Wednesday, February 10, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-02-17T18:30:00-05:00'
+    end: '2027-02-17T20:30:00-05:00'
+    sort_start_utc: '2027-02-17T23:30:00Z'
+    sort_end_utc: '2027-02-18T01:30:00Z'
+    display_when: Wednesday, February 17, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-02-24T18:30:00-05:00'
+    end: '2027-02-24T20:30:00-05:00'
+    sort_start_utc: '2027-02-24T23:30:00Z'
+    sort_end_utc: '2027-02-25T01:30:00Z'
+    display_when: Wednesday, February 24, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-03-03T18:30:00-05:00'
+    end: '2027-03-03T20:30:00-05:00'
+    sort_start_utc: '2027-03-03T23:30:00Z'
+    sort_end_utc: '2027-03-04T01:30:00Z'
+    display_when: Wednesday, March 3, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-03-10T18:30:00-05:00'
+    end: '2027-03-10T20:30:00-05:00'
+    sort_start_utc: '2027-03-10T23:30:00Z'
+    sort_end_utc: '2027-03-11T01:30:00Z'
+    display_when: Wednesday, March 10, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  - start: '2027-03-17T18:30:00-04:00'
+    end: '2027-03-17T20:30:00-04:00'
+    sort_start_utc: '2027-03-17T22:30:00Z'
+    sort_end_utc: '2027-03-18T00:30:00Z'
+    display_when: Wednesday, March 17, 2027, 6:30 PM to 8:30 PM
+    all_day: false
+  meeting_count_in_window: 49
+  knowledge_file: knowledge/small-groups/generated/urbancrest-student-ministry-6b61fc.md
