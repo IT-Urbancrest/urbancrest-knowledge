@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "urbancrest-knowledge",
   "repository_version": "1.0.0",
-  "generated_at": "2026-12-04T04:19:06.959396Z",
+  "generated_at": "2026-12-04T14:53:00.030988Z",
   "timezone": "America/New_York",
   "record_count": 515,
   "config": {
@@ -90,7 +90,7 @@
   },
   "freshness": {
     "calendar": {
-      "generated_at": "2026-12-04T04:19:06.211644Z",
+      "generated_at": "2026-12-04T14:52:58.728353Z",
       "max_age_hours": 48,
       "source_path": "registry/events-live.yaml",
       "heartbeat_field": "generated_at",
@@ -98,7 +98,7 @@
       "stale_behavior": "refuse_current_details_and_link_to_authoritative_destination"
     },
     "small_groups": {
-      "generated_at": "2026-12-04T04:19:05.479041Z",
+      "generated_at": "2026-12-04T14:52:57.512688Z",
       "max_age_hours": 48,
       "source_path": "registry/small-groups-live.yaml",
       "heartbeat_field": "generated_at",
@@ -17501,7 +17501,7 @@
       "planning_center_event_time_id": "33373905",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-11-07-annual-business-meeting-cb7b90.md",
-      "chronological_rank": 146,
+      "chronological_rank": 145,
       "routine_schedule_occurrence": false
     },
     {
@@ -18561,7 +18561,7 @@
       "info_url": "https://centrikid.com/",
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1792468800&key=uploads%2Fevent%2Flogo%2F3928514%2Fimage-1736980568489.png&thumb=720x405%23&version=1792411218&signature=253f7f3b8e0a3db31b50cdc3c354a0ef7c1a7f927c4b4b31df709d7cc19253df",
       "knowledge_file": "knowledge/events/generated/2027-06-21-kids-camp-2027-67d01b.md",
-      "chronological_rank": 120,
+      "chronological_rank": 119,
       "routine_schedule_occurrence": false
     },
     {
@@ -18975,7 +18975,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-05-01-men-s-breakfast-d1cfba.md",
-      "chronological_rank": 111,
+      "chronological_rank": 110,
       "routine_schedule_occurrence": false
     },
     {
@@ -19044,7 +19044,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-06-05-men-s-breakfast-456a52.md",
-      "chronological_rank": 117,
+      "chronological_rank": 116,
       "routine_schedule_occurrence": false
     },
     {
@@ -19113,7 +19113,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-07-03-men-s-breakfast-7dcbd4.md",
-      "chronological_rank": 123,
+      "chronological_rank": 122,
       "routine_schedule_occurrence": false
     },
     {
@@ -19182,7 +19182,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-08-07-men-s-breakfast-ccb967.md",
-      "chronological_rank": 129,
+      "chronological_rank": 128,
       "routine_schedule_occurrence": false
     },
     {
@@ -19251,7 +19251,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-09-04-men-s-breakfast-9a794b.md",
-      "chronological_rank": 134,
+      "chronological_rank": 133,
       "routine_schedule_occurrence": false
     },
     {
@@ -19320,7 +19320,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-10-02-men-s-breakfast-3640b7.md",
-      "chronological_rank": 139,
+      "chronological_rank": 138,
       "routine_schedule_occurrence": false
     },
     {
@@ -19389,7 +19389,76 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-11-06-men-s-breakfast-b5baba.md",
-      "chronological_rank": 145,
+      "chronological_rank": 144,
+      "routine_schedule_occurrence": false
+    },
+    {
+      "id": "events.live.event-dbc14fb591d70339",
+      "record_type": "event",
+      "path": "knowledge/events/generated/2027-12-04-men-s-breakfast-d70339.md",
+      "title": "Men's Breakfast",
+      "summary": "Join us on the first Saturday of each month as the Legacy Builders host a Men's Breakfast.",
+      "content": "Join us on the first Saturday of each month as the Legacy Builders host a Men's Breakfast. 8:00 AM in the gymnasium at Urbancrest",
+      "priority": 80,
+      "category": [
+        "events",
+        "ministry_event"
+      ],
+      "intents": [
+        "event_details",
+        "upcoming_events",
+        "calendar",
+        "next_ministry_event",
+        "activity_availability"
+      ],
+      "tags": [
+        "event",
+        "calendar",
+        "upcoming",
+        "activity",
+        "ministry_event",
+        "Men's Breakfast"
+      ],
+      "search_terms": [
+        "Men's Breakfast",
+        "When is Men's Breakfast?",
+        "Tell me about Men's Breakfast",
+        "What are the details for Men's Breakfast?",
+        "What is the menu for Men's Breakfast?",
+        "How do I register for Men's Breakfast?",
+        "Does Urbancrest have Men's Breakfast?",
+        "Does Urbancrest offer Men's Breakfast?",
+        "Do you have Men's Breakfast?",
+        "Do you offer Men's Breakfast?",
+        "Is there Men's Breakfast at Urbancrest?",
+        "Can I participate in Men's Breakfast?",
+        "Can I play Men's Breakfast at Urbancrest?"
+      ],
+      "ministries": [
+        "men"
+      ],
+      "audiences": [
+        "men"
+      ],
+      "resources": [],
+      "event_id": "event-dbc14fb591d70339",
+      "activity_aliases": [
+        "Men's Breakfast"
+      ],
+      "event_category": "ministry_event",
+      "event_start": "2027-12-04T08:00:00-05:00",
+      "event_end": "2027-12-04T10:00:00-05:00",
+      "sort_start_utc": "2027-12-04T13:00:00Z",
+      "sort_end_utc": "2027-12-04T15:00:00Z",
+      "display_when": "Saturday, December 4, 2027, 8 AM to 10 AM",
+      "all_day": false,
+      "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
+      "planning_center_event_instance_id": "207189082",
+      "planning_center_event_time_id": "30270334",
+      "registration_available": false,
+      "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
+      "knowledge_file": "knowledge/events/generated/2027-12-04-men-s-breakfast-d70339.md",
+      "chronological_rank": 150,
       "routine_schedule_occurrence": false
     },
     {
@@ -21744,7 +21813,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-05-05-wednesday-night-dinner-30e195.md",
-      "chronological_rank": 112,
+      "chronological_rank": 111,
       "routine_schedule_occurrence": false
     },
     {
@@ -21815,7 +21884,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-05-12-wednesday-night-dinner-e125ce.md",
-      "chronological_rank": 113,
+      "chronological_rank": 112,
       "routine_schedule_occurrence": false
     },
     {
@@ -21886,7 +21955,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-05-19-wednesday-night-dinner-0df29f.md",
-      "chronological_rank": 114,
+      "chronological_rank": 113,
       "routine_schedule_occurrence": false
     },
     {
@@ -21957,7 +22026,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-05-26-wednesday-night-dinner-46fce3.md",
-      "chronological_rank": 115,
+      "chronological_rank": 114,
       "routine_schedule_occurrence": false
     },
     {
@@ -22028,7 +22097,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-06-02-wednesday-night-dinner-ba0347.md",
-      "chronological_rank": 116,
+      "chronological_rank": 115,
       "routine_schedule_occurrence": false
     },
     {
@@ -22099,7 +22168,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-06-09-wednesday-night-dinner-764b7d.md",
-      "chronological_rank": 118,
+      "chronological_rank": 117,
       "routine_schedule_occurrence": false
     },
     {
@@ -22170,7 +22239,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-06-16-wednesday-night-dinner-6fef1b.md",
-      "chronological_rank": 119,
+      "chronological_rank": 118,
       "routine_schedule_occurrence": false
     },
     {
@@ -22241,7 +22310,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-06-23-wednesday-night-dinner-8a9a7f.md",
-      "chronological_rank": 121,
+      "chronological_rank": 120,
       "routine_schedule_occurrence": false
     },
     {
@@ -22312,7 +22381,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-06-30-wednesday-night-dinner-34486c.md",
-      "chronological_rank": 122,
+      "chronological_rank": 121,
       "routine_schedule_occurrence": false
     },
     {
@@ -22383,7 +22452,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-07-07-wednesday-night-dinner-36b6bb.md",
-      "chronological_rank": 124,
+      "chronological_rank": 123,
       "routine_schedule_occurrence": false
     },
     {
@@ -22454,7 +22523,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-07-14-wednesday-night-dinner-e48c19.md",
-      "chronological_rank": 125,
+      "chronological_rank": 124,
       "routine_schedule_occurrence": false
     },
     {
@@ -22525,7 +22594,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-07-21-wednesday-night-dinner-f4b889.md",
-      "chronological_rank": 126,
+      "chronological_rank": 125,
       "routine_schedule_occurrence": false
     },
     {
@@ -22596,7 +22665,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-07-28-wednesday-night-dinner-7b2465.md",
-      "chronological_rank": 127,
+      "chronological_rank": 126,
       "routine_schedule_occurrence": false
     },
     {
@@ -22667,7 +22736,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-08-04-wednesday-night-dinner-c4767b.md",
-      "chronological_rank": 128,
+      "chronological_rank": 127,
       "routine_schedule_occurrence": false
     },
     {
@@ -22738,7 +22807,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-08-11-wednesday-night-dinner-19d9cb.md",
-      "chronological_rank": 130,
+      "chronological_rank": 129,
       "routine_schedule_occurrence": false
     },
     {
@@ -22809,7 +22878,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-08-18-wednesday-night-dinner-8ab9de.md",
-      "chronological_rank": 131,
+      "chronological_rank": 130,
       "routine_schedule_occurrence": false
     },
     {
@@ -22880,7 +22949,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-08-25-wednesday-night-dinner-11c5e0.md",
-      "chronological_rank": 132,
+      "chronological_rank": 131,
       "routine_schedule_occurrence": false
     },
     {
@@ -22951,7 +23020,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-09-01-wednesday-night-dinner-a91f0f.md",
-      "chronological_rank": 133,
+      "chronological_rank": 132,
       "routine_schedule_occurrence": false
     },
     {
@@ -23022,7 +23091,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-09-08-wednesday-night-dinner-77f2fa.md",
-      "chronological_rank": 135,
+      "chronological_rank": 134,
       "routine_schedule_occurrence": false
     },
     {
@@ -23093,7 +23162,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-09-15-wednesday-night-dinner-61868d.md",
-      "chronological_rank": 136,
+      "chronological_rank": 135,
       "routine_schedule_occurrence": false
     },
     {
@@ -23164,7 +23233,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-09-22-wednesday-night-dinner-a81839.md",
-      "chronological_rank": 137,
+      "chronological_rank": 136,
       "routine_schedule_occurrence": false
     },
     {
@@ -23235,7 +23304,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-09-29-wednesday-night-dinner-4040f9.md",
-      "chronological_rank": 138,
+      "chronological_rank": 137,
       "routine_schedule_occurrence": false
     },
     {
@@ -23306,7 +23375,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-10-06-wednesday-night-dinner-7e1f00.md",
-      "chronological_rank": 140,
+      "chronological_rank": 139,
       "routine_schedule_occurrence": false
     },
     {
@@ -23377,7 +23446,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-10-13-wednesday-night-dinner-693da5.md",
-      "chronological_rank": 141,
+      "chronological_rank": 140,
       "routine_schedule_occurrence": false
     },
     {
@@ -23448,7 +23517,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-10-20-wednesday-night-dinner-13faac.md",
-      "chronological_rank": 142,
+      "chronological_rank": 141,
       "routine_schedule_occurrence": false
     },
     {
@@ -23519,7 +23588,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-10-27-wednesday-night-dinner-ad68f2.md",
-      "chronological_rank": 143,
+      "chronological_rank": 142,
       "routine_schedule_occurrence": false
     },
     {
@@ -23590,7 +23659,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-11-03-wednesday-night-dinner-da5bd1.md",
-      "chronological_rank": 144,
+      "chronological_rank": 143,
       "routine_schedule_occurrence": false
     },
     {
@@ -23661,7 +23730,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-11-10-wednesday-night-dinner-f7f281.md",
-      "chronological_rank": 147,
+      "chronological_rank": 146,
       "routine_schedule_occurrence": false
     },
     {
@@ -23732,7 +23801,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-11-17-wednesday-night-dinner-18fc0d.md",
-      "chronological_rank": 148,
+      "chronological_rank": 147,
       "routine_schedule_occurrence": false
     },
     {
@@ -23803,7 +23872,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-11-24-wednesday-night-dinner-85245b.md",
-      "chronological_rank": 149,
+      "chronological_rank": 148,
       "routine_schedule_occurrence": false
     },
     {
@@ -23874,7 +23943,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-12-01-wednesday-night-dinner-4d397d.md",
-      "chronological_rank": 150,
+      "chronological_rank": 149,
       "routine_schedule_occurrence": false
     },
     {
@@ -25873,83 +25942,6 @@
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-22-pickleball-961739.md",
       "chronological_rank": 105,
-      "routine_schedule_occurrence": false
-    },
-    {
-      "id": "events.live.event-561a7ccaa5d3002a",
-      "record_type": "event",
-      "path": "knowledge/events/generated/2027-04-29-pickleball-d3002a.md",
-      "title": "Pickleball",
-      "summary": "Darrel Schick",
-      "content": "Darrel Schick",
-      "priority": 50,
-      "category": [
-        "events",
-        "general_event"
-      ],
-      "intents": [
-        "event_details",
-        "upcoming_events",
-        "calendar",
-        "next_ministry_event",
-        "activity_availability"
-      ],
-      "tags": [
-        "event",
-        "calendar",
-        "upcoming",
-        "activity",
-        "general_event",
-        "Pickleball",
-        "Pickle ball"
-      ],
-      "search_terms": [
-        "Pickleball",
-        "When is Pickleball?",
-        "Tell me about Pickleball",
-        "What are the details for Pickleball?",
-        "What is the menu for Pickleball?",
-        "How do I register for Pickleball?",
-        "Does Urbancrest have Pickleball?",
-        "Does Urbancrest offer Pickleball?",
-        "Do you have Pickleball?",
-        "Do you offer Pickleball?",
-        "Is there Pickleball at Urbancrest?",
-        "Can I participate in Pickleball?",
-        "Can I play Pickleball at Urbancrest?",
-        "Pickle ball",
-        "Does Urbancrest have Pickle ball?",
-        "Does Urbancrest offer Pickle ball?",
-        "Do you have Pickle ball?",
-        "Do you offer Pickle ball?",
-        "Is there Pickle ball at Urbancrest?",
-        "Can I participate in Pickle ball?",
-        "Can I play Pickle ball at Urbancrest?"
-      ],
-      "ministries": [
-        "churchwide"
-      ],
-      "audiences": [
-        "everyone"
-      ],
-      "resources": [],
-      "event_id": "event-561a7ccaa5d3002a",
-      "activity_aliases": [
-        "Pickleball",
-        "Pickle ball"
-      ],
-      "event_category": "general_event",
-      "event_start": "2027-04-29T18:00:00-04:00",
-      "event_end": "2027-04-29T20:00:00-04:00",
-      "sort_start_utc": "2027-04-29T22:00:00Z",
-      "sort_end_utc": "2027-04-30T00:00:00Z",
-      "display_when": "Thursday, April 29, 2027, 6 PM to 8 PM",
-      "all_day": false,
-      "planning_center_event_instance_id": "239078216",
-      "planning_center_event_time_id": "33269493",
-      "registration_available": false,
-      "knowledge_file": "knowledge/events/generated/2027-04-29-pickleball-d3002a.md",
-      "chronological_rank": 110,
       "routine_schedule_occurrence": false
     },
     {

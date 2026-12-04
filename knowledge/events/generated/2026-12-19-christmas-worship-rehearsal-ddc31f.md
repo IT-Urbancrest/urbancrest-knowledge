@@ -42,7 +42,7 @@ all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "239644840"
 planning_center_event_time_id: "33357938"
-last_generated: 2026-12-04T04:19:05.479041Z
+last_generated: 2026-12-04T14:52:57.512688Z
 ---
 
 # Christmas Worship Rehearsal

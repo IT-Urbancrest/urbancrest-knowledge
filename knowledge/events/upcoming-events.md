@@ -16,7 +16,7 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-04T04:19:06.211644Z
+last_generated: 2026-12-04T14:52:58.728353Z
 ---
 
 # Upcoming Events
@@ -1092,14 +1092,6 @@ Detailed event file: `knowledge/events/generated/2027-04-25-sunday-morning-servi
 
 Detailed event file: `knowledge/events/generated/2027-04-28-wednesday-night-dinner-6a7394.md`
 
-## Pickleball
-
-**Category:** General Event
-
-**When:** Thursday, April 29, 2027, 6 PM to 8 PM
-
-Detailed event file: `knowledge/events/generated/2027-04-29-pickleball-d3002a.md`
-
 ## Men's Breakfast
 
 **Category:** Ministry Event
@@ -1502,3 +1494,13 @@ Detailed event file: `knowledge/events/generated/2027-11-24-wednesday-night-dinn
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-12-01-wednesday-night-dinner-4d397d.md`
+
+## Men's Breakfast
+
+**Category:** Ministry Event
+
+**When:** Saturday, December 4, 2027, 8 AM to 10 AM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-12-04-men-s-breakfast-d70339.md`

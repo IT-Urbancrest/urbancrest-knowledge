@@ -45,7 +45,7 @@ location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 details_source: "planning_center_calendar_api"
 planning_center_event_instance_id: "243713033"
 planning_center_event_time_id: "34099864"
-last_generated: 2026-12-04T04:19:05.479041Z
+last_generated: 2026-12-04T14:52:57.512688Z
 ---
 
 # Family Christmas Movie Night
