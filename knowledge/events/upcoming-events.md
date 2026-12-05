@@ -16,23 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-05T07:49:04.688300Z
+last_generated: 2026-12-05T18:01:11.916251Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Men's Breakfast
-
-**Category:** Ministry Event
-
-**When:** Saturday, December 5, 2026, 8 AM to 10 AM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-05-men-s-breakfast-549ccc.md`
 
 ## Legacy Christmas
 
@@ -1091,6 +1081,14 @@ Detailed event file: `knowledge/events/generated/2027-04-25-sunday-morning-servi
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-04-28-wednesday-night-dinner-6a7394.md`
+
+## Pickleball
+
+**Category:** General Event
+
+**When:** Thursday, April 29, 2027, 6 PM to 8 PM
+
+Detailed event file: `knowledge/events/generated/2027-04-29-pickleball-d3002a.md`
 
 ## Men's Breakfast
 

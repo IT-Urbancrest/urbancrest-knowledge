@@ -35,13 +35,13 @@ event_start: "2026-12-24"
 event_end: "2026-12-25"
 sort_start_utc: "2026-12-24T05:00:00Z"
 sort_end_utc: "2026-12-25T05:00:00Z"
-chronological_rank: 22
+chronological_rank: 21
 next_for_ministries: []
 next_for_audiences: []
 all_day: true
 planning_center_event_instance_id: "243728189"
 planning_center_event_time_id: "34104021"
-last_generated: 2026-12-05T07:49:03.618130Z
+last_generated: 2026-12-05T18:01:10.820388Z
 ---
 
 # Office Closed
