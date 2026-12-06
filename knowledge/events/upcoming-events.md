@@ -16,33 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-06T07:36:36.772807Z
+last_generated: 2026-12-06T17:53:29.974573Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Sunday Morning Services: 9:30 AM Service
-
-**Category:** General Event
-
-**When:** Sunday, December 6, 2026, 9:30 AM to 10:40 AM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-06-sunday-morning-services-9-30-am-service-ca6790.md`
-
-## Sunday Morning Services: 11:00 AM Service
-
-**Category:** General Event
-
-**When:** Sunday, December 6, 2026, 11 AM to 12:10 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-06-sunday-morning-services-11-00-am-service-672784.md`
 
 ## Baking Spirits Bright: Christmas Cookie Exchange
 
@@ -1098,6 +1078,16 @@ Detailed event file: `knowledge/events/generated/2027-05-01-men-s-breakfast-d1cf
 
 Detailed event file: `knowledge/events/generated/2027-05-02-sunday-morning-services-9-30-am-service-299f7b.md`
 
+## Sunday Morning Services: 11:00 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, May 2, 2027, 11 AM to 12:10 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-02-sunday-morning-services-11-00-am-service-03bbf0.md`
+
 ## Wednesday Night Dinner
 
 **Category:** Churchwide Program
@@ -1107,6 +1097,14 @@ Detailed event file: `knowledge/events/generated/2027-05-02-sunday-morning-servi
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-05-05-wednesday-night-dinner-30e195.md`
+
+## Pickleball
+
+**Category:** General Event
+
+**When:** Thursday, May 6, 2027, 6 PM to 8 PM
+
+Detailed event file: `knowledge/events/generated/2027-05-06-pickleball-9b4156.md`
 
 ## Wednesday Night Dinner
 
