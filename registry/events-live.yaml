@@ -1,5 +1,5 @@
 version: 1.5.4
-generated_at: '2026-12-06T00:07:45.156954Z'
+generated_at: '2026-12-06T07:36:36.772807Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api+registrations_api
 api_enrichment:
@@ -19,97 +19,6 @@ selection:
   policy: Protect all major and ministry events before lower-priority events.
 event_count: 150
 events:
-- id: event-dbe9bebbf2d06b2b
-  uid: ET-33842323-242378722@resources.planningcenteronline.com
-  title: Legacy Christmas
-  summary: Celebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by Olive
-    Garden, and costs $12 per person. After dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop
-    quartet. The concert is free and...
-  start: '2026-12-05T17:00:00-05:00'
-  end: '2026-12-05T19:30:00-05:00'
-  sort_start_utc: '2026-12-05T22:00:00Z'
-  sort_end_utc: '2026-12-06T00:30:00Z'
-  display_when: Saturday, December 5, 2026, 5 PM to 7:30 PM
-  all_day: false
-  location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: 'Celebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by
-    Olive Garden, and costs $12 per person.
-
-
-    After dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop quartet. The concert is
-    free and open to everyone.
-
-
-    Questions? Reach out to Howard and Sue Pauley.
-
-    Register: https://urbancrest.churchcenter.com/registrations/events/4013065'
-  details: 'Celebrate Christmas with Legacy Builders on December 5. Dinner starts at 5:00 PM in the gym, is catered by Olive
-    Garden, and costs $12 per person.
-
-
-    After dinner, we’ll head to the worship center for a concert with Wright on Cue, a barbershop quartet. The concert is
-    free and open to everyone.
-
-
-    Questions? Reach out to Howard and Sue Pauley.
-
-
-    Registration is not currently open.'
-  details_source: planning_center_registrations_api
-  planning_center_event_instance_id: '242378722'
-  planning_center_event_time_id: '33842323'
-  registration_url: https://urbancrest.churchcenter.com/registrations/events/4013065/reservations/new
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1794286800&key=uploads%2Fevent%2Flogo%2F4013065%2Fimage-1794235675608.jpeg&thumb=720x405%23&version=1794235878&signature=e4a812b6c62b44fbd4c4b4cd39abb0812ffb0668c8996313531439d08ae8b6ad
-  ministries:
-  - worship
-  - senior
-  audiences:
-  - everyone
-  - seniors
-  - all
-  event_category: major_event
-  event_priority: 100
-  collection: main_events
-  status: confirmed
-  chronological_rank: 1
-  next_for_ministries:
-  - worship
-  next_for_audiences: []
-  knowledge_file: knowledge/events/generated/2026-12-05-legacy-christmas-d06b2b.md
-  event_sources:
-  - planning_center_ical
-  - planning_center_calendar_api
-  - planning_center_registrations_api
-  event_source: merged
-  planning_center_signup_id: '4013065'
-  planning_center_signup_time_id: '6733156'
-  registration_available: true
-  registration_open: false
-  registration_closed: true
-  registration_at_maximum_capacity: null
-  registration_open_at: '2026-11-09T14:47:44Z'
-  registration_close_at: '2026-11-30T05:00:00Z'
-  registration_maximum_capacity: null
-  registration_categories:
-  - Legacy Builders (50+)
-  registration_options:
-  - id: '9191884'
-    name: Standard
-    price_cents: 1200
-    price_currency: USD
-    price_currency_symbol: $
-    price_formatted: '12'
-    at_maximum_capacity: false
-    waitlist: false
-  location_structured:
-    name: Urbancrest Church
-    address: '2634 Drake Road
-
-      Gymnasium, Worship Center
-
-      Lebanon, OH 45036'
-    latitude: '39.4747445'
-    longitude: '-84.1792958'
 - id: event-86008d8c46ca6790
   uid: ET-9127131-173665461@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
@@ -133,7 +42,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 2
+  chronological_rank: 1
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-06-sunday-morning-services-9-30-am-service-ca6790.md
@@ -160,7 +69,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 3
+  chronological_rank: 2
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-06-sunday-morning-services-11-00-am-service-672784.md
@@ -215,7 +124,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 4
+  chronological_rank: 3
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-06-baking-spirits-bright-christmas-cookie-exchange-8bfb9b.md
@@ -307,7 +216,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 5
+  chronological_rank: 4
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-09-wednesday-night-dinner-6f6ed6.md
@@ -368,7 +277,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 6
+  chronological_rank: 5
   next_for_ministries:
   - kids
   - men
@@ -439,8 +348,9 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 7
-  next_for_ministries: []
+  chronological_rank: 6
+  next_for_ministries:
+  - worship
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-10-christmas-choir-rehearsal-49f3f0.md
 - id: event-23fd847cf7990321
@@ -472,7 +382,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 8
+  chronological_rank: 7
   next_for_ministries:
   - students
   next_for_audiences:
@@ -543,7 +453,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 9
+  chronological_rank: 8
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-13-sunday-morning-services-9-30-am-service-df44e2.md
@@ -570,7 +480,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 10
+  chronological_rank: 9
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-13-sunday-morning-services-11-00-am-service-6c8860.md
@@ -597,7 +507,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 11
+  chronological_rank: 10
   next_for_ministries: []
   next_for_audiences:
   - families
@@ -673,7 +583,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 12
+  chronological_rank: 11
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-16-christmas-baskets-of-hope-signup-2026-2077d0.md
@@ -771,7 +681,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 13
+  chronological_rank: 12
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-16-wednesday-night-dinner-d35842.md
@@ -842,7 +752,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 14
+  chronological_rank: 13
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-16-awana-2026-2027-a96a01.md
@@ -868,7 +778,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 15
+  chronological_rank: 14
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-17-christmas-choir-rehearsal-2514c7.md
@@ -918,7 +828,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 16
+  chronological_rank: 15
   next_for_ministries:
   - missions
   next_for_audiences: []
@@ -980,7 +890,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 17
+  chronological_rank: 16
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-19-christmas-worship-rehearsal-ddc31f.md
@@ -1012,7 +922,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 18
+  chronological_rank: 17
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-20-christmas-choir-7f0fe3.md
@@ -1077,7 +987,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 19
+  chronological_rank: 18
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-20-sunday-morning-services-9-30-am-service-1bfe59.md
@@ -1104,7 +1014,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 20
+  chronological_rank: 19
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-20-sunday-morning-services-11-00-am-service-8ed068.md
@@ -1128,7 +1038,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 21
+  chronological_rank: 20
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-24-office-closed-1deea7.md
@@ -1152,7 +1062,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 22
+  chronological_rank: 21
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-25-christmas-e8c340.md
@@ -1179,7 +1089,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 23
+  chronological_rank: 22
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-27-sunday-morning-services-9-30-am-service-5a6936.md
@@ -1206,7 +1116,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 24
+  chronological_rank: 23
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-27-sunday-morning-services-11-00-am-service-003b62.md
@@ -1230,7 +1140,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 25
+  chronological_rank: 24
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2026-12-31-office-closed-2c23d4.md
@@ -1254,7 +1164,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 26
+  chronological_rank: 25
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-01-new-year-s-day-47cf88.md
@@ -1282,7 +1192,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 27
+  chronological_rank: 26
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-02-men-s-breakfast-3d2c83.md
@@ -1309,7 +1219,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 28
+  chronological_rank: 27
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-03-sunday-morning-services-9-30-am-service-2e7a40.md
@@ -1336,7 +1246,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 29
+  chronological_rank: 28
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-03-sunday-morning-services-11-00-am-service-9b4cbb.md
@@ -1393,7 +1303,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 30
+  chronological_rank: 29
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-06-wednesday-night-dinner-cd86db.md
@@ -1418,7 +1328,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 31
+  chronological_rank: 30
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-07-pickleball-a6bc8a.md
@@ -1445,7 +1355,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 32
+  chronological_rank: 31
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-10-sunday-morning-services-9-30-am-service-0c0f91.md
@@ -1472,7 +1382,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 33
+  chronological_rank: 32
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-10-sunday-morning-services-11-00-am-service-73fa11.md
@@ -1529,7 +1439,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 34
+  chronological_rank: 33
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-13-wednesday-night-dinner-ed64ec.md
@@ -1554,7 +1464,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 35
+  chronological_rank: 34
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-14-pickleball-63a83d.md
@@ -1593,7 +1503,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 36
+  chronological_rank: 35
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-16-strength-to-stand-ba076b.md
@@ -1674,7 +1584,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 37
+  chronological_rank: 36
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-17-sunday-morning-services-9-30-am-service-2f9d83.md
@@ -1701,7 +1611,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 38
+  chronological_rank: 37
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-17-sunday-morning-services-11-00-am-service-f8161b.md
@@ -1728,7 +1638,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 39
+  chronological_rank: 38
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-20-monthly-baskets-of-hope-volunteers-561fe2.md
@@ -1785,7 +1695,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 40
+  chronological_rank: 39
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-20-wednesday-night-dinner-c3c878.md
@@ -1810,7 +1720,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 41
+  chronological_rank: 40
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-21-pickleball-6008f4.md
@@ -1873,7 +1783,7 @@ events:
   event_priority: 100
   collection: main_events
   status: confirmed
-  chronological_rank: 42
+  chronological_rank: 41
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-22-men-s-summit-d35740.md
@@ -1931,7 +1841,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 43
+  chronological_rank: 42
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-24-kid-min-breakfast-c3ccc7.md
@@ -1958,7 +1868,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 44
+  chronological_rank: 43
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-24-sunday-morning-services-9-30-am-service-aa02da.md
@@ -1985,7 +1895,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 45
+  chronological_rank: 44
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-24-sunday-morning-services-11-00-am-service-8af7a9.md
@@ -2042,7 +1952,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 46
+  chronological_rank: 45
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-27-wednesday-night-dinner-e92330.md
@@ -2066,7 +1976,7 @@ events:
   event_priority: 100
   collection: main_events
   status: confirmed
-  chronological_rank: 47
+  chronological_rank: 46
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-28-summit-gym-set-up-50aaa2.md
@@ -2093,7 +2003,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 48
+  chronological_rank: 47
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-31-sunday-morning-services-9-30-am-service-60da2d.md
@@ -2120,7 +2030,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 49
+  chronological_rank: 48
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-01-31-sunday-morning-services-11-00-am-service-113011.md
@@ -2177,7 +2087,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 50
+  chronological_rank: 49
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-03-wednesday-night-dinner-56372f.md
@@ -2202,7 +2112,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 51
+  chronological_rank: 50
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-04-pickleball-64c442.md
@@ -2230,7 +2140,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 52
+  chronological_rank: 51
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-06-men-s-breakfast-fa0b3e.md
@@ -2257,7 +2167,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 53
+  chronological_rank: 52
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-07-sunday-morning-services-9-30-am-service-27d598.md
@@ -2284,7 +2194,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 54
+  chronological_rank: 53
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-07-sunday-morning-services-11-00-am-service-281dc7.md
@@ -2341,7 +2251,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 55
+  chronological_rank: 54
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-10-wednesday-night-dinner-818c3d.md
@@ -2366,7 +2276,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 56
+  chronological_rank: 55
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-11-pickleball-2a4a7c.md
@@ -2391,7 +2301,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 57
+  chronological_rank: 56
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-14-kid-min-breakfast-76640c.md
@@ -2418,7 +2328,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 58
+  chronological_rank: 57
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-14-sunday-morning-services-9-30-am-service-f8a787.md
@@ -2445,7 +2355,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 59
+  chronological_rank: 58
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-14-sunday-morning-services-11-00-am-service-77215c.md
@@ -2472,7 +2382,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 60
+  chronological_rank: 59
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-17-monthly-baskets-of-hope-volunteers-dc8320.md
@@ -2529,7 +2439,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 61
+  chronological_rank: 60
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-17-wednesday-night-dinner-e2ee59.md
@@ -2554,7 +2464,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 62
+  chronological_rank: 61
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-18-pickleball-5d13c4.md
@@ -2581,7 +2491,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 63
+  chronological_rank: 62
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-21-sunday-morning-services-9-30-am-service-8771ed.md
@@ -2608,7 +2518,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 64
+  chronological_rank: 63
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-21-sunday-morning-services-11-00-am-service-d9642b.md
@@ -2665,7 +2575,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 65
+  chronological_rank: 64
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-24-wednesday-night-dinner-8f0b45.md
@@ -2690,7 +2600,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 66
+  chronological_rank: 65
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-25-pickleball-3d291e.md
@@ -2717,7 +2627,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 67
+  chronological_rank: 66
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-28-sunday-morning-services-9-30-am-service-baf9ef.md
@@ -2744,7 +2654,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 68
+  chronological_rank: 67
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-02-28-sunday-morning-services-11-00-am-service-a03c95.md
@@ -2801,7 +2711,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 69
+  chronological_rank: 68
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-03-wednesday-night-dinner-8fb3dd.md
@@ -2826,7 +2736,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 70
+  chronological_rank: 69
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-04-pickleball-dbc953.md
@@ -2854,7 +2764,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 71
+  chronological_rank: 70
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-06-men-s-breakfast-b236b5.md
@@ -2881,7 +2791,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 72
+  chronological_rank: 71
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-07-sunday-morning-services-9-30-am-service-8998da.md
@@ -2908,7 +2818,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 73
+  chronological_rank: 72
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-07-sunday-morning-services-11-00-am-service-5c5096.md
@@ -2965,7 +2875,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 74
+  chronological_rank: 73
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-10-wednesday-night-dinner-48508a.md
@@ -2990,7 +2900,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 75
+  chronological_rank: 74
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-11-pickleball-fee25a.md
@@ -3017,7 +2927,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 76
+  chronological_rank: 75
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-14-sunday-morning-services-9-30-am-service-50c32f.md
@@ -3044,7 +2954,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 77
+  chronological_rank: 76
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-14-sunday-morning-services-11-00-am-service-dc5658.md
@@ -3071,7 +2981,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 78
+  chronological_rank: 77
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-17-monthly-baskets-of-hope-volunteers-8a5217.md
@@ -3128,7 +3038,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 79
+  chronological_rank: 78
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-17-wednesday-night-dinner-ab6c0d.md
@@ -3153,7 +3063,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 80
+  chronological_rank: 79
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-18-pickleball-3a28c7.md
@@ -3180,7 +3090,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 81
+  chronological_rank: 80
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-21-sunday-morning-services-9-30-am-service-eeeced.md
@@ -3207,7 +3117,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 82
+  chronological_rank: 81
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-21-sunday-morning-services-11-00-am-service-cda776.md
@@ -3264,7 +3174,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 83
+  chronological_rank: 82
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-24-wednesday-night-dinner-46db45.md
@@ -3289,7 +3199,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 84
+  chronological_rank: 83
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-25-pickleball-add5e5.md
@@ -3316,7 +3226,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 85
+  chronological_rank: 84
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-28-sunday-morning-services-9-30-am-service-633acb.md
@@ -3343,7 +3253,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 86
+  chronological_rank: 85
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-28-sunday-morning-services-11-00-am-service-38a6f5.md
@@ -3400,7 +3310,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 87
+  chronological_rank: 86
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-03-31-wednesday-night-dinner-fc63a5.md
@@ -3425,7 +3335,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 88
+  chronological_rank: 87
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-01-pickleball-a6b78e.md
@@ -3453,7 +3363,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 89
+  chronological_rank: 88
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-03-men-s-breakfast-069bd4.md
@@ -3478,7 +3388,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 90
+  chronological_rank: 89
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-04-kid-min-breakfast-68824b.md
@@ -3505,7 +3415,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 91
+  chronological_rank: 90
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-04-sunday-morning-services-9-30-am-service-35b152.md
@@ -3532,7 +3442,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 92
+  chronological_rank: 91
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-04-sunday-morning-services-11-00-am-service-c48865.md
@@ -3558,7 +3468,7 @@ events:
   event_priority: 100
   collection: main_events
   status: confirmed
-  chronological_rank: 93
+  chronological_rank: 92
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-07-missions-conference-f6a6f7.md
@@ -3615,7 +3525,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 94
+  chronological_rank: 93
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-07-wednesday-night-dinner-8df64a.md
@@ -3640,7 +3550,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 95
+  chronological_rank: 94
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-08-pickleball-1a0228.md
@@ -3667,7 +3577,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 96
+  chronological_rank: 95
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-11-sunday-morning-services-9-30-am-service-c9e027.md
@@ -3694,7 +3604,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 97
+  chronological_rank: 96
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-11-sunday-morning-services-11-00-am-service-2e823d.md
@@ -3751,7 +3661,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 98
+  chronological_rank: 97
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-14-wednesday-night-dinner-e2d05a.md
@@ -3776,7 +3686,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 99
+  chronological_rank: 98
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-15-pickleball-ce4a55.md
@@ -3803,7 +3713,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 100
+  chronological_rank: 99
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-18-sunday-morning-services-9-30-am-service-85ebf7.md
@@ -3830,7 +3740,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 101
+  chronological_rank: 100
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-18-sunday-morning-services-11-00-am-service-7c364a.md
@@ -3857,7 +3767,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 102
+  chronological_rank: 101
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-21-monthly-baskets-of-hope-volunteers-ccfe7a.md
@@ -3914,7 +3824,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 103
+  chronological_rank: 102
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-21-wednesday-night-dinner-0a84c3.md
@@ -3939,7 +3849,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 104
+  chronological_rank: 103
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-22-pickleball-961739.md
@@ -3970,7 +3880,7 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 105
+  chronological_rank: 104
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-24-3v3-basketball-tournament-d9f0d6.md
@@ -4037,7 +3947,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 106
+  chronological_rank: 105
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-25-sunday-morning-services-9-30-am-service-b0c5cd.md
@@ -4064,7 +3974,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 107
+  chronological_rank: 106
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-25-sunday-morning-services-11-00-am-service-7647e1.md
@@ -4121,7 +4031,7 @@ events:
   event_priority: 60
   collection: main_events
   status: confirmed
-  chronological_rank: 108
+  chronological_rank: 107
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-28-wednesday-night-dinner-6a7394.md
@@ -4146,7 +4056,7 @@ events:
   event_priority: 50
   collection: main_events
   status: confirmed
-  chronological_rank: 109
+  chronological_rank: 108
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-04-29-pickleball-d3002a.md
@@ -4174,10 +4084,37 @@ events:
   event_priority: 80
   collection: main_events
   status: confirmed
-  chronological_rank: 110
+  chronological_rank: 109
   next_for_ministries: []
   next_for_audiences: []
   knowledge_file: knowledge/events/generated/2027-05-01-men-s-breakfast-d1cfba.md
+- id: event-478743deab299f7b
+  uid: ET-9127131-186833876@resources.planningcenteronline.com
+  title: 'Sunday Morning Services: 9:30 AM Service'
+  summary: Join us in person or online!...
+  start: '2027-05-02T09:30:00-04:00'
+  end: '2027-05-02T10:40:00-04:00'
+  sort_start_utc: '2027-05-02T13:30:00Z'
+  sort_end_utc: '2027-05-02T14:40:00Z'
+  display_when: Sunday, May 2, 2027, 9:30 AM to 10:40 AM
+  all_day: false
+  location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
+    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  planning_center_event_instance_id: '186833876'
+  planning_center_event_time_id: '9127131'
+  ministries:
+  - churchwide
+  audiences:
+  - everyone
+  event_category: general_event
+  event_priority: 50
+  collection: main_events
+  status: confirmed
+  chronological_rank: 110
+  next_for_ministries: []
+  next_for_audiences: []
+  knowledge_file: knowledge/events/generated/2027-05-02-sunday-morning-services-9-30-am-service-299f7b.md
 - id: event-2ed07b2f6430e195
   uid: ET-31870601-230122741@resources.planningcenteronline.com
   title: Wednesday Night Dinner
@@ -6268,15 +6205,15 @@ registrations_api:
   status: ok
   api_version: '2025-05-01'
   signup_time_strategy: next_signup_time_then_signup_times_preserve_relationship_linkage
-  future_signup_count: 11
+  future_signup_count: 10
   added_registration_only_events: 0
-  enriched_existing_events: 11
+  enriched_existing_events: 10
   category_allowlist: []
   category_denylist: []
   signup_count_received: 15
   relationship_linkage_counts:
     next_signup_time_relationship_present: 15
-    next_signup_time_with_linkage: 11
+    next_signup_time_with_linkage: 10
     signup_times_relationship_present: 15
     signup_times_with_linkage: 14
     signup_location_relationship_present: 15
@@ -6285,7 +6222,7 @@ registrations_api:
     categories_with_linkage: 12
     selection_types_relationship_present: 15
     selection_types_with_linkage: 15
-  skipped_signup_count: 4
+  skipped_signup_count: 5
   skipped_reasons:
-    no_current_or_future_signup_time_within_lookahead: 4
+    no_current_or_future_signup_time_within_lookahead: 5
   page_count: 1
