@@ -41,7 +41,7 @@ next_for_audiences: []
 all_day: true
 planning_center_event_instance_id: "243728226"
 planning_center_event_time_id: "34104048"
-last_generated: 2026-12-06T17:53:29.120433Z
+last_generated: 2026-12-07T00:14:29.912921Z
 ---
 
 # New Year's Day
