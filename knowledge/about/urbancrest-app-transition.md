@@ -1,6 +1,6 @@
 ---
 id: about.urbancrest_app_transition
-version: "1.0"
+version: "1.1"
 status: published
 priority: 100
 title: "What’s replacing the Urbancrest App?"
@@ -22,6 +22,14 @@ search_terms:
   - "What happened to the Urbancrest app?"
   - "What’s replacing the old Urbancrest app?"
   - "Where is the Urbancrest mobile app?"
+  - "old Urbancrest app"
+  - "Urbancrest mobile app"
+  - "Subsplash app"
+  - "What should I use instead of the old Urbancrest app on my phone?"
+  - "What app replaces the Urbancrest app?"
+  - "When will the Urbancrest app stop working?"
+  - "When is the Urbancrest app going away?"
+  - "Urbancrest app retirement date"
   - "Where can I download the Urbancrest app?"
   - "Is the Subsplash app going away?"
   - "Why is the Urbancrest Roku Channel going away?"
@@ -44,7 +52,7 @@ related: [about.livestream]
 last_updated: "2026-12-07"
 authoritative: true
 authoritative_for: [urbancrest_app_transition]
-answer_guidance: "Retirement covers all three old Urbancrest apps. For Roku, Apple TV, or smart TV, direct people to the YouTube app, Urbancrest Church or @urbancrestchurch, then Live. YouTube, Facebook, and urbancrest.church/messages remain options. Giving, check-in, and event signups already use Church Center, not Subsplash; do not imply that people must migrate their account, gifts, or registrations. Do not guess a retirement date or say the archive migration is complete. Use visible Urbancrest site paths for Messages, Follow Along, and Events."
+answer_guidance: "Retirement covers all three old Urbancrest apps. For Roku, Apple TV, or smart TV, direct people to the YouTube app, Urbancrest Church or @urbancrestchurch, then Live. YouTube, Facebook, and urbancrest.church/messages remain options. Giving, check-in, and event signups already use Church Center, not Subsplash; do not imply that people must migrate their account, gifts, or registrations. No retirement date is listed in this article; if asked when it will stop working, say you don’t have a confirmed date, and give the replacement options. Say the apps are being retired, not that they already stopped working. Do not say the archive migration is complete. For Church Center questions, give https://urbancrest.churchcenter.com/home rather than the general Events link. Use visible Urbancrest site paths for Messages, Follow Along, and Events."
 ---
 
 # What’s replacing the Urbancrest App?
