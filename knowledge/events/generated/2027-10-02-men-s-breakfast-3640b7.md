@@ -43,7 +43,7 @@ image_url: "https://images.planningcenterusercontent.com/v1/transform?bucket=res
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "201792116"
 planning_center_event_time_id: "30270334"
-last_generated: 2026-12-07T08:24:49.792220Z
+last_generated: 2026-12-07T22:53:40.896803Z
 ---
 
 # Men's Breakfast

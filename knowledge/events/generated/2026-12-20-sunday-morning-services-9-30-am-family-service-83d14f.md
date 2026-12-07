@@ -1,16 +1,16 @@
 ---
-id: events.live.event-5c40f274601bfe59
+id: events.live.event-be2ce3fddf83d14f
 version: 1.4.3
 status: published
-priority: 50
-title: "Sunday Morning Services: 9:30 AM Service"
+priority: 60
+title: "Sunday Morning Services: 9:30 AM Family Service"
 summary: "Join us in person or online!..."
 category: [events]
-event_category: "general_event"
+event_category: "churchwide_program"
 intent:
   primary: event_details
   secondary: [upcoming_events, calendar, schedule, registration, next_ministry_event]
-audience: ["everyone"]
+audience: ["families"]
 ministries: ["churchwide"]
 answer_style: helpful
 confidence: high
@@ -19,18 +19,18 @@ owner:
 review:
   doctrinal: not_required
   factual: automated
-tags: ["event", "calendar", "upcoming", "general_event", "churchwide", "everyone"]
+tags: ["event", "calendar", "upcoming", "churchwide_program", "churchwide", "families"]
 search_terms:
-  - "Sunday Morning Services: 9:30 AM Service"
-  - "When is Sunday Morning Services: 9:30 AM Service?"
-  - "Where is Sunday Morning Services: 9:30 AM Service?"
-  - "Tell me about Sunday Morning Services: 9:30 AM Service"
-  - "What are the details for Sunday Morning Services: 9:30 AM Service?"
-  - "What is the menu for Sunday Morning Services: 9:30 AM Service?"
-  - "How do I register for Sunday Morning Services: 9:30 AM Service?"
+  - "Sunday Morning Services: 9:30 AM Family Service"
+  - "When is Sunday Morning Services: 9:30 AM Family Service?"
+  - "Where is Sunday Morning Services: 9:30 AM Family Service?"
+  - "Tell me about Sunday Morning Services: 9:30 AM Family Service"
+  - "What are the details for Sunday Morning Services: 9:30 AM Family Service?"
+  - "What is the menu for Sunday Morning Services: 9:30 AM Family Service?"
+  - "How do I register for Sunday Morning Services: 9:30 AM Family Service?"
 resources:
   - events.live
-event_id: event-5c40f274601bfe59
+event_id: event-be2ce3fddf83d14f
 event_start: "2026-12-20T09:30:00-05:00"
 event_end: "2026-12-20T10:40:00-05:00"
 sort_start_utc: "2026-12-20T14:30:00Z"
@@ -40,12 +40,12 @@ next_for_ministries: []
 next_for_audiences: []
 all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
-planning_center_event_instance_id: "174858351"
-planning_center_event_time_id: "9127131"
-last_generated: 2026-12-07T08:24:49.792220Z
+planning_center_event_instance_id: "244918868"
+planning_center_event_time_id: "34317047"
+last_generated: 2026-12-07T22:53:40.896803Z
 ---
 
-# Sunday Morning Services: 9:30 AM Service
+# Sunday Morning Services: 9:30 AM Family Service
 
 Join us in person or online!...
 

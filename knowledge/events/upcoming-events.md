@@ -16,7 +16,7 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-07T08:24:50.803266Z
+last_generated: 2026-12-07T22:53:41.983083Z
 ---
 
 # Upcoming Events
@@ -176,25 +176,15 @@ Detailed event file: `knowledge/events/generated/2026-12-19-christmas-worship-re
 
 Detailed event file: `knowledge/events/generated/2026-12-20-christmas-choir-7f0fe3.md`
 
-## Sunday Morning Services: 9:30 AM Service
+## Sunday Morning Services: 9:30 AM Family Service
 
-**Category:** General Event
+**Category:** Churchwide Program
 
 **When:** Sunday, December 20, 2026, 9:30 AM to 10:40 AM
 
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
-Detailed event file: `knowledge/events/generated/2026-12-20-sunday-morning-services-9-30-am-service-1bfe59.md`
-
-## Sunday Morning Services: 11:00 AM Service
-
-**Category:** General Event
-
-**When:** Sunday, December 20, 2026, 11 AM to 12:10 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-20-sunday-morning-services-11-00-am-service-8ed068.md`
+Detailed event file: `knowledge/events/generated/2026-12-20-sunday-morning-services-9-30-am-family-service-83d14f.md`
 
 ## Office Closed
 
@@ -212,25 +202,15 @@ Detailed event file: `knowledge/events/generated/2026-12-24-office-closed-1deea7
 
 Detailed event file: `knowledge/events/generated/2026-12-25-christmas-e8c340.md`
 
-## Sunday Morning Services: 9:30 AM Service
+## Sunday Morning Services: 9:30 AM Family Service
 
-**Category:** General Event
+**Category:** Churchwide Program
 
 **When:** Sunday, December 27, 2026, 9:30 AM to 10:40 AM
 
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
-Detailed event file: `knowledge/events/generated/2026-12-27-sunday-morning-services-9-30-am-service-5a6936.md`
-
-## Sunday Morning Services: 11:00 AM Service
-
-**Category:** General Event
-
-**When:** Sunday, December 27, 2026, 11 AM to 12:10 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-27-sunday-morning-services-11-00-am-service-003b62.md`
+Detailed event file: `knowledge/events/generated/2026-12-27-sunday-morning-services-9-30-am-family-service-28b63b.md`
 
 ## Office Closed
 
@@ -805,6 +785,16 @@ Detailed event file: `knowledge/events/generated/2027-03-24-wednesday-night-dinn
 
 Detailed event file: `knowledge/events/generated/2027-03-25-pickleball-add5e5.md`
 
+## Easter Festival
+
+**Category:** Major Event
+
+**When:** Saturday, March 27, 2027, 11 AM to 1 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-03-27-easter-festival-106ab5.md`
+
 ## Sunday Morning Services: 9:30 AM Service
 
 **Category:** General Event
@@ -1103,6 +1093,16 @@ Detailed event file: `knowledge/events/generated/2027-05-06-pickleball-9b4156.md
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-05-09-sunday-morning-services-9-30-am-service-f63869.md`
+
+## Sunday Morning Services: 11:00 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, May 9, 2027, 11 AM to 12:10 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-09-sunday-morning-services-11-00-am-service-9434e0.md`
 
 ## Wednesday Night Dinner
 

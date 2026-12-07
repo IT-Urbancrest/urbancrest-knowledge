@@ -1,5 +1,5 @@
 ---
-id: events.live.event-f79287016e003b62
+id: events.live.event-1f1afea0fe9434e0
 version: 1.4.3
 status: published
 priority: 50
@@ -30,26 +30,26 @@ search_terms:
   - "How do I register for Sunday Morning Services: 11:00 AM Service?"
 resources:
   - events.live
-event_id: event-f79287016e003b62
-event_start: "2026-12-27T11:00:00-05:00"
-event_end: "2026-12-27T12:10:00-05:00"
-sort_start_utc: "2026-12-27T16:00:00Z"
-sort_end_utc: "2026-12-27T17:10:00Z"
-chronological_rank: 20
+event_id: event-1f1afea0fe9434e0
+event_start: "2027-05-09T11:00:00-04:00"
+event_end: "2027-05-09T12:10:00-04:00"
+sort_start_utc: "2027-05-09T15:00:00Z"
+sort_end_utc: "2027-05-09T16:10:00Z"
+chronological_rank: 111
 next_for_ministries: []
 next_for_audiences: []
 all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
-planning_center_event_instance_id: "175168855"
+planning_center_event_instance_id: "187438410"
 planning_center_event_time_id: "9127132"
-last_generated: 2026-12-07T08:24:49.792220Z
+last_generated: 2026-12-07T22:53:40.896803Z
 ---
 
 # Sunday Morning Services: 11:00 AM Service
 
 Join us in person or online!...
 
-**When:** Sunday, December 27, 2026, 11 AM to 12:10 PM
+**When:** Sunday, May 9, 2027, 11 AM to 12:10 PM
 
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
