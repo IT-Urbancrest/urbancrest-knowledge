@@ -16,25 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-07T00:14:30.809729Z
+last_generated: 2026-12-07T08:24:50.803266Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Baking Spirits Bright: Christmas Cookie Exchange
-
-**Category:** General Event
-
-**When:** Sunday, December 6, 2026, 5:30 PM to 7:30 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/3988306/reservations/new
-
-Detailed event file: `knowledge/events/generated/2026-12-06-baking-spirits-bright-christmas-cookie-exchange-8bfb9b.md`
 
 ## Wednesday Night Dinner
 
@@ -1105,6 +1093,16 @@ Detailed event file: `knowledge/events/generated/2027-05-05-wednesday-night-dinn
 **When:** Thursday, May 6, 2027, 6 PM to 8 PM
 
 Detailed event file: `knowledge/events/generated/2027-05-06-pickleball-9b4156.md`
+
+## Sunday Morning Services: 9:30 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, May 9, 2027, 9:30 AM to 10:40 AM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-09-sunday-morning-services-9-30-am-service-f63869.md`
 
 ## Wednesday Night Dinner
 

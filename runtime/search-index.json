@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "urbancrest-knowledge",
   "repository_version": "1.0.0",
-  "generated_at": "2026-12-07T00:14:31.559553Z",
+  "generated_at": "2026-12-07T08:24:52.089224Z",
   "timezone": "America/New_York",
   "record_count": 515,
   "config": {
@@ -90,7 +90,7 @@
   },
   "freshness": {
     "calendar": {
-      "generated_at": "2026-12-07T00:14:30.809729Z",
+      "generated_at": "2026-12-07T08:24:50.803266Z",
       "max_age_hours": 48,
       "source_path": "registry/events-live.yaml",
       "heartbeat_field": "generated_at",
@@ -98,7 +98,7 @@
       "stale_behavior": "refuse_current_details_and_link_to_authoritative_destination"
     },
     "small_groups": {
-      "generated_at": "2026-12-07T00:14:29.912921Z",
+      "generated_at": "2026-12-07T08:24:49.792220Z",
       "max_age_hours": 48,
       "source_path": "registry/small-groups-live.yaml",
       "heartbeat_field": "generated_at",
@@ -5979,7 +5979,7 @@
       ],
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1789617600&key=uploads%2Fevent%2Flogo%2F3894841%2Fimage-1789567912819.jpeg&thumb=720x405%23&version=1789574259&signature=d7621b4c7bacd08be0f88f9d9bf59d91edcae06ec555dff400e0f62dd59ae3b1",
       "knowledge_file": "knowledge/events/generated/2027-01-22-men-s-summit-d35740.md",
-      "chronological_rank": 39,
+      "chronological_rank": 38,
       "routine_schedule_occurrence": false
     },
     {
@@ -6047,7 +6047,7 @@
       "planning_center_event_time_id": "31703048",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-07-missions-conference-f6a6f7.md",
-      "chronological_rank": 90,
+      "chronological_rank": 89,
       "routine_schedule_occurrence": false
     },
     {
@@ -6114,7 +6114,7 @@
       "planning_center_event_time_id": "14177442",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-28-summit-gym-set-up-50aaa2.md",
-      "chronological_rank": 44,
+      "chronological_rank": 43,
       "routine_schedule_occurrence": false
     },
     {
@@ -17327,7 +17327,7 @@
       ],
       "image_url": "https://registrations-production.s3.amazonaws.com/uploads/event/logo/3763678/medium_image-1784563400067.jpeg",
       "knowledge_file": "knowledge/events/generated/2027-04-24-3v3-basketball-tournament-d9f0d6.md",
-      "chronological_rank": 102,
+      "chronological_rank": 101,
       "routine_schedule_occurrence": false
     },
     {
@@ -17512,112 +17512,7 @@
       ],
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1790827200&key=uploads%2Fevent%2Flogo%2F3737699%2Fimage-1600369375660.jpeg&thumb=720x405%23&version=1787148556&signature=6d15aefae58f3a6d6341dae202341d6a81ad49d1d6984a7ebf618c3143377f40",
       "knowledge_file": "knowledge/events/generated/2026-12-09-awana-2026-2027-983471.md",
-      "chronological_rank": 3,
-      "routine_schedule_occurrence": false
-    },
-    {
-      "id": "events.live.event-7688c9dd948bfb9b",
-      "record_type": "event",
-      "path": "knowledge/events/generated/2026-12-06-baking-spirits-bright-christmas-cookie-exchange-8bfb9b.md",
-      "title": "Baking Spirits Bright: Christmas Cookie Exchange",
-      "summary": "Ladies, pull out your favorite Christmas cookie recipe and join us for our first Christmas Cookie Exchange! We’ll sample each other’s cookies, enjoy light refreshments, and take home a variety of Christmas cookies. Bring six dozen cookies to share, a platter to display them,...",
-      "content": "Ladies, pull out your favorite Christmas cookie recipe and join us for our first Christmas Cookie Exchange! We’ll sample each other’s cookies, enjoy light refreshments, and take home a variety of Christmas cookies.\n\nBring six dozen cookies to share, a platter to display them, and containers to take home four dozen cookies. If you follow a gluten-free diet, please bring gluten-free cookies for the exchange.\n\nThe event is free. Please register so we know how many to expect.\nRegister: https://urbancrest.churchcenter.com/registrations/events/3988306\n\nDetails:\nLadies, pull out your favorite Christmas cookie recipe and join us for our first Christmas Cookie Exchange! We’ll sample each other’s cookies, enjoy light refreshments, and take home a variety of Christmas cookies.\n\nBring six dozen cookies to share, a platter to display them, and containers to take home four dozen cookies. If you follow a gluten-free diet, please bring gluten-free cookies for the exchange.\n\nThe event is free. Please register so we know how many to expect.\n\nRegistration is open.",
-      "priority": 80,
-      "category": [
-        "events",
-        "general_event"
-      ],
-      "intents": [
-        "event_details",
-        "upcoming_events",
-        "calendar",
-        "next_ministry_event",
-        "activity_availability"
-      ],
-      "tags": [
-        "event",
-        "calendar",
-        "upcoming",
-        "activity",
-        "general_event",
-        "Baking Spirits Bright: Christmas Cookie Exchange"
-      ],
-      "search_terms": [
-        "Baking Spirits Bright: Christmas Cookie Exchange",
-        "When is Baking Spirits Bright: Christmas Cookie Exchange?",
-        "Tell me about Baking Spirits Bright: Christmas Cookie Exchange",
-        "What are the details for Baking Spirits Bright: Christmas Cookie Exchange?",
-        "What is the menu for Baking Spirits Bright: Christmas Cookie Exchange?",
-        "How do I register for Baking Spirits Bright: Christmas Cookie Exchange?",
-        "Does Urbancrest have Baking Spirits Bright: Christmas Cookie Exchange?",
-        "Does Urbancrest offer Baking Spirits Bright: Christmas Cookie Exchange?",
-        "Do you have Baking Spirits Bright: Christmas Cookie Exchange?",
-        "Do you offer Baking Spirits Bright: Christmas Cookie Exchange?",
-        "Is there Baking Spirits Bright: Christmas Cookie Exchange at Urbancrest?",
-        "Can I participate in Baking Spirits Bright: Christmas Cookie Exchange?",
-        "Can I play Baking Spirits Bright: Christmas Cookie Exchange at Urbancrest?"
-      ],
-      "ministries": [
-        "churchwide",
-        "women"
-      ],
-      "audiences": [
-        "everyone",
-        "women"
-      ],
-      "resources": [],
-      "event_id": "event-7688c9dd948bfb9b",
-      "activity_aliases": [
-        "Baking Spirits Bright: Christmas Cookie Exchange"
-      ],
-      "event_category": "general_event",
-      "event_start": "2026-12-06T17:30:00-05:00",
-      "event_end": "2026-12-06T19:30:00-05:00",
-      "sort_start_utc": "2026-12-06T22:30:00Z",
-      "sort_end_utc": "2026-12-07T00:30:00Z",
-      "display_when": "Sunday, December 6, 2026, 5:30 PM to 7:30 PM",
-      "all_day": false,
-      "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "location_structured": {
-        "name": "Urbancrest Church",
-        "address": "2634 Drake Road\nGymnasium\nLebanon, OH 45036",
-        "latitude": "39.4747445",
-        "longitude": "-84.1792958"
-      },
-      "details": "Ladies, pull out your favorite Christmas cookie recipe and join us for our first Christmas Cookie Exchange! We’ll sample each other’s cookies, enjoy light refreshments, and take home a variety of Christmas cookies.\n\nBring six dozen cookies to share, a platter to display them, and containers to take home four dozen cookies. If you follow a gluten-free diet, please bring gluten-free cookies for the exchange.\n\nThe event is free. Please register so we know how many to expect.\n\nRegistration is open.",
-      "details_source": "planning_center_registrations_api",
-      "planning_center_event_instance_id": "241225873",
-      "planning_center_event_time_id": "33644743",
-      "registration_url": "https://urbancrest.churchcenter.com/registrations/events/3988306/reservations/new",
-      "registration_available": true,
-      "registration_open": true,
-      "registration_closed": false,
-      "registration_open_at": "2026-10-28T17:32:07Z",
-      "registration_categories": [
-        "Women",
-        "Special Events"
-      ],
-      "registration_options": [
-        {
-          "id": "9123292",
-          "name": "Standard",
-          "price_cents": 0,
-          "price_currency": "USD",
-          "price_currency_symbol": "$",
-          "price_formatted": "0",
-          "at_maximum_capacity": false,
-          "waitlist": false
-        }
-      ],
-      "event_source": "merged",
-      "event_sources": [
-        "planning_center_ical",
-        "planning_center_calendar_api",
-        "planning_center_registrations_api"
-      ],
-      "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1794330000&key=uploads%2Fevent%2Flogo%2F3988306%2Fimage-1793208738222.jpeg&thumb=720x405%23&version=1794250830&signature=6b568c7b3998fda62b9e79ce5343eb458982420d76dbf70b2db9571edb2acebe",
-      "knowledge_file": "knowledge/events/generated/2026-12-06-baking-spirits-bright-christmas-cookie-exchange-8bfb9b.md",
-      "chronological_rank": 1,
+      "chronological_rank": 2,
       "routine_schedule_occurrence": false
     },
     {
@@ -17737,7 +17632,7 @@
       "info_url": "https://registrations.planningcenteronline.com/+15134946734",
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1796317200&key=uploads%2Fevent%2Flogo%2F3976382%2Fimage-1793024379926.jpeg&thumb=720x405%23&version=1796244805&signature=eb9ceea1c0c8896b54df5bae9bc49f0fc8403e36eb8f549667f87932108313cf",
       "knowledge_file": "knowledge/events/generated/2026-12-16-christmas-baskets-of-hope-signup-2026-2077d0.md",
-      "chronological_rank": 9,
+      "chronological_rank": 8,
       "routine_schedule_occurrence": false,
       "supplemental_search_term_count": 2
     },
@@ -17837,7 +17732,7 @@
       ],
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1791993600&key=uploads%2Fevent%2Flogo%2F3953731%2Fimage-1791828904219.jpeg&thumb=720x405%23&version=1791910082&signature=00b115c8163c7551d89ca0fb6e959b9567ce9efe565f4c9fbe5db16e2fb81618",
       "knowledge_file": "knowledge/events/generated/2026-12-20-christmas-choir-7f0fe3.md",
-      "chronological_rank": 15,
+      "chronological_rank": 14,
       "routine_schedule_occurrence": false
     },
     {
@@ -17905,7 +17800,7 @@
       "planning_center_event_time_id": "33357897",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-10-christmas-choir-rehearsal-49f3f0.md",
-      "chronological_rank": 4,
+      "chronological_rank": 3,
       "routine_schedule_occurrence": false
     },
     {
@@ -17973,7 +17868,7 @@
       "planning_center_event_time_id": "33357897",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-17-christmas-choir-rehearsal-2514c7.md",
-      "chronological_rank": 12,
+      "chronological_rank": 11,
       "routine_schedule_occurrence": false
     },
     {
@@ -18041,7 +17936,7 @@
       "planning_center_event_time_id": "33357938",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-19-christmas-worship-rehearsal-ddc31f.md",
-      "chronological_rank": 14,
+      "chronological_rank": 13,
       "routine_schedule_occurrence": false
     },
     {
@@ -18147,7 +18042,7 @@
       ],
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1794286800&key=uploads%2Fevent%2Flogo%2F4013288%2Fimage-1794239194185.jpeg&thumb=720x405%23&version=1794239237&signature=3867145ad1aefbfa6d4aa09aa69844b360b9c91010216d101de1e36a1ee893df",
       "knowledge_file": "knowledge/events/generated/2026-12-18-family-christmas-movie-night-d92171.md",
-      "chronological_rank": 13,
+      "chronological_rank": 12,
       "routine_schedule_occurrence": false
     },
     {
@@ -18214,7 +18109,7 @@
       "planning_center_event_time_id": "33518569",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-24-kid-min-breakfast-c3ccc7.md",
-      "chronological_rank": 40,
+      "chronological_rank": 39,
       "routine_schedule_occurrence": false
     },
     {
@@ -18281,7 +18176,7 @@
       "planning_center_event_time_id": "33518585",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-14-kid-min-breakfast-76640c.md",
-      "chronological_rank": 54,
+      "chronological_rank": 53,
       "routine_schedule_occurrence": false
     },
     {
@@ -18348,7 +18243,7 @@
       "planning_center_event_time_id": "33518662",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-04-kid-min-breakfast-68824b.md",
-      "chronological_rank": 87,
+      "chronological_rank": 86,
       "routine_schedule_occurrence": false
     },
     {
@@ -18524,7 +18419,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-01-02-men-s-breakfast-3d2c83.md",
-      "chronological_rank": 24,
+      "chronological_rank": 23,
       "routine_schedule_occurrence": false
     },
     {
@@ -18593,7 +18488,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-02-06-men-s-breakfast-fa0b3e.md",
-      "chronological_rank": 49,
+      "chronological_rank": 48,
       "routine_schedule_occurrence": false
     },
     {
@@ -18662,7 +18557,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-03-06-men-s-breakfast-b236b5.md",
-      "chronological_rank": 68,
+      "chronological_rank": 67,
       "routine_schedule_occurrence": false
     },
     {
@@ -18731,7 +18626,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-04-03-men-s-breakfast-069bd4.md",
-      "chronological_rank": 86,
+      "chronological_rank": 85,
       "routine_schedule_occurrence": false
     },
     {
@@ -18800,7 +18695,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-05-01-men-s-breakfast-d1cfba.md",
-      "chronological_rank": 107,
+      "chronological_rank": 106,
       "routine_schedule_occurrence": false
     },
     {
@@ -19414,7 +19309,7 @@
       ],
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1793116800&key=uploads%2Fevent%2Flogo%2F3775272%2Fimage-1793031265335.jpeg&thumb=720x405%23&version=1793031265&signature=1119660debddf88c72b9f03a74ca79e990cfa890736b11967088811428048110",
       "knowledge_file": "knowledge/events/generated/2027-01-16-strength-to-stand-ba076b.md",
-      "chronological_rank": 33,
+      "chronological_rank": 32,
       "routine_schedule_occurrence": false
     },
     {
@@ -19512,7 +19407,7 @@
       ],
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1794330000&key=uploads%2Fevent%2Flogo%2F4013817%2Fimage-1794245867179.jpeg&thumb=720x405%23&version=1794246006&signature=7c6ead4a42394c5354c707a6f3d496ca35f2649f5537ec409d44f5e1f3d16be4",
       "knowledge_file": "knowledge/events/generated/2026-12-12-youth-christmas-party-990321.md",
-      "chronological_rank": 5,
+      "chronological_rank": 4,
       "routine_schedule_occurrence": false
     },
     {
@@ -20218,7 +20113,7 @@
       "registration_available": true,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1790827200&key=uploads%2Fevent%2Flogo%2F3737699%2Fimage-1600369375660.jpeg&thumb=720x405%23&version=1787148556&signature=6d15aefae58f3a6d6341dae202341d6a81ad49d1d6984a7ebf618c3143377f40",
       "knowledge_file": "knowledge/events/generated/2026-12-16-awana-2026-2027-a96a01.md",
-      "chronological_rank": 11,
+      "chronological_rank": 10,
       "routine_schedule_occurrence": false
     },
     {
@@ -20289,7 +20184,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2026-12-09-wednesday-night-dinner-6f6ed6.md",
-      "chronological_rank": 2,
+      "chronological_rank": 1,
       "routine_schedule_occurrence": false
     },
     {
@@ -20360,7 +20255,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2026-12-16-wednesday-night-dinner-d35842.md",
-      "chronological_rank": 10,
+      "chronological_rank": 9,
       "routine_schedule_occurrence": false
     },
     {
@@ -20431,7 +20326,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-01-06-wednesday-night-dinner-cd86db.md",
-      "chronological_rank": 27,
+      "chronological_rank": 26,
       "routine_schedule_occurrence": false
     },
     {
@@ -20502,7 +20397,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-01-13-wednesday-night-dinner-ed64ec.md",
-      "chronological_rank": 31,
+      "chronological_rank": 30,
       "routine_schedule_occurrence": false
     },
     {
@@ -20573,7 +20468,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-01-20-wednesday-night-dinner-c3c878.md",
-      "chronological_rank": 37,
+      "chronological_rank": 36,
       "routine_schedule_occurrence": false
     },
     {
@@ -20644,7 +20539,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-01-27-wednesday-night-dinner-e92330.md",
-      "chronological_rank": 43,
+      "chronological_rank": 42,
       "routine_schedule_occurrence": false
     },
     {
@@ -20715,7 +20610,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-02-03-wednesday-night-dinner-56372f.md",
-      "chronological_rank": 47,
+      "chronological_rank": 46,
       "routine_schedule_occurrence": false
     },
     {
@@ -20786,7 +20681,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-02-10-wednesday-night-dinner-818c3d.md",
-      "chronological_rank": 52,
+      "chronological_rank": 51,
       "routine_schedule_occurrence": false
     },
     {
@@ -20857,7 +20752,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-02-17-wednesday-night-dinner-e2ee59.md",
-      "chronological_rank": 58,
+      "chronological_rank": 57,
       "routine_schedule_occurrence": false
     },
     {
@@ -20928,7 +20823,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-02-24-wednesday-night-dinner-8f0b45.md",
-      "chronological_rank": 62,
+      "chronological_rank": 61,
       "routine_schedule_occurrence": false
     },
     {
@@ -20999,7 +20894,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-03-wednesday-night-dinner-8fb3dd.md",
-      "chronological_rank": 66,
+      "chronological_rank": 65,
       "routine_schedule_occurrence": false
     },
     {
@@ -21070,7 +20965,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-10-wednesday-night-dinner-48508a.md",
-      "chronological_rank": 71,
+      "chronological_rank": 70,
       "routine_schedule_occurrence": false
     },
     {
@@ -21141,7 +21036,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-17-wednesday-night-dinner-ab6c0d.md",
-      "chronological_rank": 76,
+      "chronological_rank": 75,
       "routine_schedule_occurrence": false
     },
     {
@@ -21212,7 +21107,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-24-wednesday-night-dinner-46db45.md",
-      "chronological_rank": 80,
+      "chronological_rank": 79,
       "routine_schedule_occurrence": false
     },
     {
@@ -21283,7 +21178,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-31-wednesday-night-dinner-fc63a5.md",
-      "chronological_rank": 84,
+      "chronological_rank": 83,
       "routine_schedule_occurrence": false
     },
     {
@@ -21354,7 +21249,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-04-07-wednesday-night-dinner-8df64a.md",
-      "chronological_rank": 91,
+      "chronological_rank": 90,
       "routine_schedule_occurrence": false
     },
     {
@@ -21425,7 +21320,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-04-14-wednesday-night-dinner-e2d05a.md",
-      "chronological_rank": 95,
+      "chronological_rank": 94,
       "routine_schedule_occurrence": false
     },
     {
@@ -21496,7 +21391,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-04-21-wednesday-night-dinner-0a84c3.md",
-      "chronological_rank": 100,
+      "chronological_rank": 99,
       "routine_schedule_occurrence": false
     },
     {
@@ -21567,7 +21462,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-04-28-wednesday-night-dinner-6a7394.md",
-      "chronological_rank": 105,
+      "chronological_rank": 104,
       "routine_schedule_occurrence": false
     },
     {
@@ -21638,7 +21533,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-05-05-wednesday-night-dinner-30e195.md",
-      "chronological_rank": 110,
+      "chronological_rank": 109,
       "routine_schedule_occurrence": false
     },
     {
@@ -24065,7 +23960,7 @@
       "planning_center_event_time_id": "34103934",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-25-christmas-e8c340.md",
-      "chronological_rank": 19,
+      "chronological_rank": 18,
       "routine_schedule_occurrence": false
     },
     {
@@ -24134,7 +24029,7 @@
       "planning_center_event_time_id": "16193422",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-16-monthly-baskets-of-hope-volunteers-f08ec6.md",
-      "chronological_rank": 8,
+      "chronological_rank": 7,
       "routine_schedule_occurrence": false
     },
     {
@@ -24203,7 +24098,7 @@
       "planning_center_event_time_id": "16193422",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-20-monthly-baskets-of-hope-volunteers-561fe2.md",
-      "chronological_rank": 36,
+      "chronological_rank": 35,
       "routine_schedule_occurrence": false
     },
     {
@@ -24272,7 +24167,7 @@
       "planning_center_event_time_id": "16193422",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-17-monthly-baskets-of-hope-volunteers-dc8320.md",
-      "chronological_rank": 57,
+      "chronological_rank": 56,
       "routine_schedule_occurrence": false
     },
     {
@@ -24341,7 +24236,7 @@
       "planning_center_event_time_id": "16193422",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-17-monthly-baskets-of-hope-volunteers-8a5217.md",
-      "chronological_rank": 75,
+      "chronological_rank": 74,
       "routine_schedule_occurrence": false
     },
     {
@@ -24410,7 +24305,7 @@
       "planning_center_event_time_id": "16193422",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-21-monthly-baskets-of-hope-volunteers-ccfe7a.md",
-      "chronological_rank": 99,
+      "chronological_rank": 98,
       "routine_schedule_occurrence": false
     },
     {
@@ -24477,7 +24372,7 @@
       "planning_center_event_time_id": "34104048",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-01-new-year-s-day-47cf88.md",
-      "chronological_rank": 23,
+      "chronological_rank": 22,
       "routine_schedule_occurrence": false
     },
     {
@@ -24544,7 +24439,7 @@
       "planning_center_event_time_id": "34104021",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-24-office-closed-1deea7.md",
-      "chronological_rank": 18,
+      "chronological_rank": 17,
       "routine_schedule_occurrence": false
     },
     {
@@ -24611,7 +24506,7 @@
       "planning_center_event_time_id": "34103984",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-31-office-closed-2c23d4.md",
-      "chronological_rank": 22,
+      "chronological_rank": 21,
       "routine_schedule_occurrence": false
     },
     {
@@ -24688,7 +24583,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-07-pickleball-a6bc8a.md",
-      "chronological_rank": 28,
+      "chronological_rank": 27,
       "routine_schedule_occurrence": false
     },
     {
@@ -24765,7 +24660,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-14-pickleball-63a83d.md",
-      "chronological_rank": 32,
+      "chronological_rank": 31,
       "routine_schedule_occurrence": false
     },
     {
@@ -24842,7 +24737,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-21-pickleball-6008f4.md",
-      "chronological_rank": 38,
+      "chronological_rank": 37,
       "routine_schedule_occurrence": false
     },
     {
@@ -24919,7 +24814,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-04-pickleball-64c442.md",
-      "chronological_rank": 48,
+      "chronological_rank": 47,
       "routine_schedule_occurrence": false
     },
     {
@@ -24996,7 +24891,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-11-pickleball-2a4a7c.md",
-      "chronological_rank": 53,
+      "chronological_rank": 52,
       "routine_schedule_occurrence": false
     },
     {
@@ -25073,7 +24968,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-18-pickleball-5d13c4.md",
-      "chronological_rank": 59,
+      "chronological_rank": 58,
       "routine_schedule_occurrence": false
     },
     {
@@ -25150,7 +25045,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-25-pickleball-3d291e.md",
-      "chronological_rank": 63,
+      "chronological_rank": 62,
       "routine_schedule_occurrence": false
     },
     {
@@ -25227,7 +25122,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-04-pickleball-dbc953.md",
-      "chronological_rank": 67,
+      "chronological_rank": 66,
       "routine_schedule_occurrence": false
     },
     {
@@ -25304,7 +25199,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-11-pickleball-fee25a.md",
-      "chronological_rank": 72,
+      "chronological_rank": 71,
       "routine_schedule_occurrence": false
     },
     {
@@ -25381,7 +25276,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-18-pickleball-3a28c7.md",
-      "chronological_rank": 77,
+      "chronological_rank": 76,
       "routine_schedule_occurrence": false
     },
     {
@@ -25458,7 +25353,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-25-pickleball-add5e5.md",
-      "chronological_rank": 81,
+      "chronological_rank": 80,
       "routine_schedule_occurrence": false
     },
     {
@@ -25535,7 +25430,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-01-pickleball-a6b78e.md",
-      "chronological_rank": 85,
+      "chronological_rank": 84,
       "routine_schedule_occurrence": false
     },
     {
@@ -25612,7 +25507,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-08-pickleball-1a0228.md",
-      "chronological_rank": 92,
+      "chronological_rank": 91,
       "routine_schedule_occurrence": false
     },
     {
@@ -25689,7 +25584,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-15-pickleball-ce4a55.md",
-      "chronological_rank": 96,
+      "chronological_rank": 95,
       "routine_schedule_occurrence": false
     },
     {
@@ -25766,7 +25661,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-22-pickleball-961739.md",
-      "chronological_rank": 101,
+      "chronological_rank": 100,
       "routine_schedule_occurrence": false
     },
     {
@@ -25843,7 +25738,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-29-pickleball-d3002a.md",
-      "chronological_rank": 106,
+      "chronological_rank": 105,
       "routine_schedule_occurrence": false
     },
     {
@@ -25920,7 +25815,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-05-06-pickleball-9b4156.md",
-      "chronological_rank": 111,
+      "chronological_rank": 110,
       "routine_schedule_occurrence": false
     },
     {
@@ -26005,7 +25900,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-13-sunday-morning-services-11-00-am-service-6c8860.md",
-      "chronological_rank": 7,
+      "chronological_rank": 6,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26078,7 +25973,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-20-sunday-morning-services-11-00-am-service-8ed068.md",
-      "chronological_rank": 17,
+      "chronological_rank": 16,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26151,7 +26046,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-27-sunday-morning-services-11-00-am-service-003b62.md",
-      "chronological_rank": 21,
+      "chronological_rank": 20,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26224,7 +26119,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-03-sunday-morning-services-11-00-am-service-9b4cbb.md",
-      "chronological_rank": 26,
+      "chronological_rank": 25,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26297,7 +26192,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-10-sunday-morning-services-11-00-am-service-73fa11.md",
-      "chronological_rank": 30,
+      "chronological_rank": 29,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26370,7 +26265,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-17-sunday-morning-services-11-00-am-service-f8161b.md",
-      "chronological_rank": 35,
+      "chronological_rank": 34,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26443,7 +26338,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-24-sunday-morning-services-11-00-am-service-8af7a9.md",
-      "chronological_rank": 42,
+      "chronological_rank": 41,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26516,7 +26411,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-31-sunday-morning-services-11-00-am-service-113011.md",
-      "chronological_rank": 46,
+      "chronological_rank": 45,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26589,7 +26484,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-07-sunday-morning-services-11-00-am-service-281dc7.md",
-      "chronological_rank": 51,
+      "chronological_rank": 50,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26662,7 +26557,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-14-sunday-morning-services-11-00-am-service-77215c.md",
-      "chronological_rank": 56,
+      "chronological_rank": 55,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26735,7 +26630,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-21-sunday-morning-services-11-00-am-service-d9642b.md",
-      "chronological_rank": 61,
+      "chronological_rank": 60,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26808,7 +26703,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-28-sunday-morning-services-11-00-am-service-a03c95.md",
-      "chronological_rank": 65,
+      "chronological_rank": 64,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26881,7 +26776,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-07-sunday-morning-services-11-00-am-service-5c5096.md",
-      "chronological_rank": 70,
+      "chronological_rank": 69,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26954,7 +26849,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-14-sunday-morning-services-11-00-am-service-dc5658.md",
-      "chronological_rank": 74,
+      "chronological_rank": 73,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27027,7 +26922,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-21-sunday-morning-services-11-00-am-service-cda776.md",
-      "chronological_rank": 79,
+      "chronological_rank": 78,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27100,7 +26995,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-28-sunday-morning-services-11-00-am-service-38a6f5.md",
-      "chronological_rank": 83,
+      "chronological_rank": 82,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27173,7 +27068,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-04-sunday-morning-services-11-00-am-service-c48865.md",
-      "chronological_rank": 89,
+      "chronological_rank": 88,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27246,7 +27141,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-11-sunday-morning-services-11-00-am-service-2e823d.md",
-      "chronological_rank": 94,
+      "chronological_rank": 93,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27319,7 +27214,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-18-sunday-morning-services-11-00-am-service-7c364a.md",
-      "chronological_rank": 98,
+      "chronological_rank": 97,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27392,7 +27287,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-25-sunday-morning-services-11-00-am-service-7647e1.md",
-      "chronological_rank": 104,
+      "chronological_rank": 103,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27465,7 +27360,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-05-02-sunday-morning-services-11-00-am-service-03bbf0.md",
-      "chronological_rank": 109,
+      "chronological_rank": 108,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27538,7 +27433,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-13-sunday-morning-services-9-30-am-service-df44e2.md",
-      "chronological_rank": 6,
+      "chronological_rank": 5,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27611,7 +27506,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-20-sunday-morning-services-9-30-am-service-1bfe59.md",
-      "chronological_rank": 16,
+      "chronological_rank": 15,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27684,7 +27579,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2026-12-27-sunday-morning-services-9-30-am-service-5a6936.md",
-      "chronological_rank": 20,
+      "chronological_rank": 19,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27757,7 +27652,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-03-sunday-morning-services-9-30-am-service-2e7a40.md",
-      "chronological_rank": 25,
+      "chronological_rank": 24,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27830,7 +27725,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-10-sunday-morning-services-9-30-am-service-0c0f91.md",
-      "chronological_rank": 29,
+      "chronological_rank": 28,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27903,7 +27798,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-17-sunday-morning-services-9-30-am-service-2f9d83.md",
-      "chronological_rank": 34,
+      "chronological_rank": 33,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27976,7 +27871,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-24-sunday-morning-services-9-30-am-service-aa02da.md",
-      "chronological_rank": 41,
+      "chronological_rank": 40,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28049,7 +27944,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-31-sunday-morning-services-9-30-am-service-60da2d.md",
-      "chronological_rank": 45,
+      "chronological_rank": 44,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28122,7 +28017,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-07-sunday-morning-services-9-30-am-service-27d598.md",
-      "chronological_rank": 50,
+      "chronological_rank": 49,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28195,7 +28090,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-14-sunday-morning-services-9-30-am-service-f8a787.md",
-      "chronological_rank": 55,
+      "chronological_rank": 54,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28268,7 +28163,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-21-sunday-morning-services-9-30-am-service-8771ed.md",
-      "chronological_rank": 60,
+      "chronological_rank": 59,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28341,7 +28236,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-28-sunday-morning-services-9-30-am-service-baf9ef.md",
-      "chronological_rank": 64,
+      "chronological_rank": 63,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28414,7 +28309,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-07-sunday-morning-services-9-30-am-service-8998da.md",
-      "chronological_rank": 69,
+      "chronological_rank": 68,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28487,7 +28382,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-14-sunday-morning-services-9-30-am-service-50c32f.md",
-      "chronological_rank": 73,
+      "chronological_rank": 72,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28560,7 +28455,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-21-sunday-morning-services-9-30-am-service-eeeced.md",
-      "chronological_rank": 78,
+      "chronological_rank": 77,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28633,7 +28528,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-28-sunday-morning-services-9-30-am-service-633acb.md",
-      "chronological_rank": 82,
+      "chronological_rank": 81,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28706,7 +28601,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-04-sunday-morning-services-9-30-am-service-35b152.md",
-      "chronological_rank": 88,
+      "chronological_rank": 87,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28779,7 +28674,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-11-sunday-morning-services-9-30-am-service-c9e027.md",
-      "chronological_rank": 93,
+      "chronological_rank": 92,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28852,7 +28747,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-18-sunday-morning-services-9-30-am-service-85ebf7.md",
-      "chronological_rank": 97,
+      "chronological_rank": 96,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28925,7 +28820,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-25-sunday-morning-services-9-30-am-service-b0c5cd.md",
-      "chronological_rank": 103,
+      "chronological_rank": 102,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28998,7 +28893,80 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-05-02-sunday-morning-services-9-30-am-service-299f7b.md",
-      "chronological_rank": 108,
+      "chronological_rank": 107,
+      "routine_schedule_occurrence": true,
+      "retrieval_exclude_for_intents": [
+        "service_times",
+        "sunday_service_times",
+        "weekly_schedule"
+      ]
+    },
+    {
+      "id": "events.live.event-acd4d6d82df63869",
+      "record_type": "event",
+      "path": "knowledge/events/generated/2027-05-09-sunday-morning-services-9-30-am-service-f63869.md",
+      "title": "Sunday Morning Services: 9:30 AM Service",
+      "summary": "Join us in person or online!...",
+      "content": "Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!",
+      "priority": 20,
+      "category": [
+        "events",
+        "general_event"
+      ],
+      "intents": [
+        "event_details",
+        "upcoming_events",
+        "calendar",
+        "next_ministry_event",
+        "activity_availability"
+      ],
+      "tags": [
+        "event",
+        "calendar",
+        "upcoming",
+        "activity",
+        "general_event",
+        "Sunday Morning Services: 9:30 AM Service"
+      ],
+      "search_terms": [
+        "Sunday Morning Services: 9:30 AM Service",
+        "When is Sunday Morning Services: 9:30 AM Service?",
+        "Tell me about Sunday Morning Services: 9:30 AM Service",
+        "What are the details for Sunday Morning Services: 9:30 AM Service?",
+        "What is the menu for Sunday Morning Services: 9:30 AM Service?",
+        "How do I register for Sunday Morning Services: 9:30 AM Service?",
+        "Does Urbancrest have Sunday Morning Services: 9:30 AM Service?",
+        "Does Urbancrest offer Sunday Morning Services: 9:30 AM Service?",
+        "Do you have Sunday Morning Services: 9:30 AM Service?",
+        "Do you offer Sunday Morning Services: 9:30 AM Service?",
+        "Is there Sunday Morning Services: 9:30 AM Service at Urbancrest?",
+        "Can I participate in Sunday Morning Services: 9:30 AM Service?",
+        "Can I play Sunday Morning Services: 9:30 AM Service at Urbancrest?"
+      ],
+      "ministries": [
+        "churchwide"
+      ],
+      "audiences": [
+        "everyone"
+      ],
+      "resources": [],
+      "event_id": "event-acd4d6d82df63869",
+      "activity_aliases": [
+        "Sunday Morning Services: 9:30 AM Service"
+      ],
+      "event_category": "general_event",
+      "event_start": "2027-05-09T09:30:00-04:00",
+      "event_end": "2027-05-09T10:40:00-04:00",
+      "sort_start_utc": "2027-05-09T13:30:00Z",
+      "sort_end_utc": "2027-05-09T14:40:00Z",
+      "display_when": "Sunday, May 9, 2027, 9:30 AM to 10:40 AM",
+      "all_day": false,
+      "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
+      "planning_center_event_instance_id": "187438410",
+      "planning_center_event_time_id": "9127131",
+      "registration_available": false,
+      "knowledge_file": "knowledge/events/generated/2027-05-09-sunday-morning-services-9-30-am-service-f63869.md",
+      "chronological_rank": 111,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
