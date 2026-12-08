@@ -35,14 +35,14 @@ event_start: "2027-04-21T16:30:00-04:00"
 event_end: "2027-04-21T18:30:00-04:00"
 sort_start_utc: "2027-04-21T20:30:00Z"
 sort_end_utc: "2027-04-21T22:30:00Z"
-chronological_rank: 97
+chronological_rank: 98
 next_for_ministries: []
 next_for_audiences: []
 all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "185880439"
 planning_center_event_time_id: "16193422"
-last_generated: 2026-12-08T10:57:04.598847Z
+last_generated: 2026-12-08T21:57:01.121401Z
 ---
 
 # Monthly Baskets of Hope - Volunteers
