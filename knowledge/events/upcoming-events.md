@@ -16,7 +16,7 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-08T21:57:02.090112Z
+last_generated: 2026-12-08T23:34:39.002308Z
 ---
 
 # Upcoming Events
@@ -1100,14 +1100,6 @@ Detailed event file: `knowledge/events/generated/2027-05-02-sunday-morning-servi
 
 Detailed event file: `knowledge/events/generated/2027-05-05-wednesday-night-dinner-30e195.md`
 
-## Pickleball
-
-**Category:** General Event
-
-**When:** Thursday, May 6, 2027, 6 PM to 8 PM
-
-Detailed event file: `knowledge/events/generated/2027-05-06-pickleball-9b4156.md`
-
 ## Wednesday Night Dinner
 
 **Category:** Churchwide Program
@@ -1500,3 +1492,13 @@ Detailed event file: `knowledge/events/generated/2027-12-01-wednesday-night-dinn
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-12-04-men-s-breakfast-d70339.md`
+
+## Wednesday Night Dinner
+
+**Category:** Churchwide Program
+
+**When:** Wednesday, December 8, 2027, 5:30 PM to 6:15 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-12-08-wednesday-night-dinner-66c01c.md`

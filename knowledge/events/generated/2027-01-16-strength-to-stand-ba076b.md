@@ -45,7 +45,7 @@ location: "LaConte Center - 2986 Teaster Ln\nPigeon Forge, TN 37863"
 details_source: "planning_center_calendar_api"
 planning_center_event_instance_id: "229691378"
 planning_center_event_time_id: "31797247"
-last_generated: 2026-12-08T21:57:01.121401Z
+last_generated: 2026-12-08T23:34:37.944028Z
 ---
 
 # Strength to Stand
