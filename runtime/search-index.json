@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "urbancrest-knowledge",
   "repository_version": "1.0.0",
-  "generated_at": "2026-12-07T22:53:43.525668Z",
+  "generated_at": "2026-12-08T10:57:06.483570Z",
   "timezone": "America/New_York",
   "record_count": 517,
   "config": {
@@ -90,7 +90,7 @@
   },
   "freshness": {
     "calendar": {
-      "generated_at": "2026-12-07T22:53:41.983083Z",
+      "generated_at": "2026-12-08T10:57:05.479086Z",
       "max_age_hours": 48,
       "source_path": "registry/events-live.yaml",
       "heartbeat_field": "generated_at",
@@ -98,7 +98,7 @@
       "stale_behavior": "refuse_current_details_and_link_to_authoritative_destination"
     },
     "small_groups": {
-      "generated_at": "2026-12-07T22:53:40.896803Z",
+      "generated_at": "2026-12-08T10:57:04.598847Z",
       "max_age_hours": 48,
       "source_path": "registry/small-groups-live.yaml",
       "heartbeat_field": "generated_at",
@@ -17748,7 +17748,7 @@
       "path": "knowledge/events/generated/2026-12-16-christmas-baskets-of-hope-signup-2026-2077d0.md",
       "title": "Christmas Baskets of Hope Signup 2026",
       "summary": "Join us on Wednesday evening, December 16, at 5:30 PM for Hope at Christmas as we share a wonderful holiday meal together! At Urbancrest, we want to support anyone in the community who would benefit from receiving food around the holidays. If you'd like to receive a food box,...",
-      "content": "Join us on Wednesday evening, December 16, at 5:30 PM for Hope at Christmas as we share a wonderful holiday meal together!\n\nAt Urbancrest, we want to support anyone in the community who would benefit from receiving food around the holidays. If you'd like to receive a food box, please register here before December 7, 2026. Each registered household will receive one box of food.\n\nRegistration Info:\n\nEach household receiving a food basket must register individually. During the registration process, you must also let us know how many adults and children will be joining you. When you are asked to \"Select Attendees,\" please click \"add someone else\" for each person attending the meal with you and provide their basic information.\n\nIf you have any questions, please get in touch with our Hope Line at 49HOPE4 ( https://registrations.planningcenteronline.com/+15134946734 ) (513-494-6734) and leave a message.\nRegister: https://urbancrest.churchcenter.com/registrations/events/3976382\n\nDetails:\nJoin us on Wednesday evening, December 16, at 5:30 PM for Hope at Christmas as we share a wonderful holiday meal together!\n\nAt Urbancrest, we want to support anyone in the community who would benefit from receiving food around the holidays. If you'd like to receive a food box, please register here before December 7, 2026. Each registered household will receive one box of food. \n\nRegistration Info:\n\nEach household receiving a food basket must register individually. During the registration process, you must also let us know how many adults and children will be joining you. When you are asked to \"Select Attendees,\" please click \"add someone else\" for each person attending the meal with you and provide their basic information.\n\nIf you have any questions, please get in touch with our Hope Line at 49HOPE4 (513-494-6734) and leave a message.\n\nRegistration is open.",
+      "content": "Join us on Wednesday evening, December 16, at 5:30 PM for Hope at Christmas as we share a wonderful holiday meal together!\n\nAt Urbancrest, we want to support anyone in the community who would benefit from receiving food around the holidays. If you'd like to receive a food box, please register here before December 7, 2026. Each registered household will receive one box of food.\n\nRegistration Info:\n\nEach household receiving a food basket must register individually. During the registration process, you must also let us know how many adults and children will be joining you. When you are asked to \"Select Attendees,\" please click \"add someone else\" for each person attending the meal with you and provide their basic information.\n\nIf you have any questions, please get in touch with our Hope Line at 49HOPE4 ( https://registrations.planningcenteronline.com/+15134946734 ) (513-494-6734) and leave a message.\nRegister: https://urbancrest.churchcenter.com/registrations/events/3976382\n\nDetails:\nJoin us on Wednesday evening, December 16, at 5:30 PM for Hope at Christmas as we share a wonderful holiday meal together!\n\nAt Urbancrest, we want to support anyone in the community who would benefit from receiving food around the holidays. If you'd like to receive a food box, please register here before December 7, 2026. Each registered household will receive one box of food. \n\nRegistration Info:\n\nEach household receiving a food basket must register individually. During the registration process, you must also let us know how many adults and children will be joining you. When you are asked to \"Select Attendees,\" please click \"add someone else\" for each person attending the meal with you and provide their basic information.\n\nIf you have any questions, please get in touch with our Hope Line at 49HOPE4 (513-494-6734) and leave a message.\n\nRegistration is not currently open.",
       "priority": 80,
       "category": [
         "events",
@@ -17813,14 +17813,14 @@
         "latitude": "39.4747445",
         "longitude": "-84.1792958"
       },
-      "details": "Join us on Wednesday evening, December 16, at 5:30 PM for Hope at Christmas as we share a wonderful holiday meal together!\n\nAt Urbancrest, we want to support anyone in the community who would benefit from receiving food around the holidays. If you'd like to receive a food box, please register here before December 7, 2026. Each registered household will receive one box of food. \n\nRegistration Info:\n\nEach household receiving a food basket must register individually. During the registration process, you must also let us know how many adults and children will be joining you. When you are asked to \"Select Attendees,\" please click \"add someone else\" for each person attending the meal with you and provide their basic information.\n\nIf you have any questions, please get in touch with our Hope Line at 49HOPE4 (513-494-6734) and leave a message.\n\nRegistration is open.",
+      "details": "Join us on Wednesday evening, December 16, at 5:30 PM for Hope at Christmas as we share a wonderful holiday meal together!\n\nAt Urbancrest, we want to support anyone in the community who would benefit from receiving food around the holidays. If you'd like to receive a food box, please register here before December 7, 2026. Each registered household will receive one box of food. \n\nRegistration Info:\n\nEach household receiving a food basket must register individually. During the registration process, you must also let us know how many adults and children will be joining you. When you are asked to \"Select Attendees,\" please click \"add someone else\" for each person attending the meal with you and provide their basic information.\n\nIf you have any questions, please get in touch with our Hope Line at 49HOPE4 (513-494-6734) and leave a message.\n\nRegistration is not currently open.",
       "details_source": "planning_center_registrations_api",
       "planning_center_event_instance_id": "240710783",
       "planning_center_event_time_id": "33549745",
       "registration_url": "https://urbancrest.churchcenter.com/registrations/events/3976382/reservations/new",
       "registration_available": true,
-      "registration_open": true,
-      "registration_closed": false,
+      "registration_open": false,
+      "registration_closed": true,
       "registration_open_at": "2026-09-29T03:30:00Z",
       "registration_close_at": "2026-12-08T05:00:00Z",
       "registration_maximum_capacity": 160,

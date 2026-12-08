@@ -16,7 +16,7 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-07T22:53:41.983083Z
+last_generated: 2026-12-08T10:57:05.479086Z
 ---
 
 # Upcoming Events

@@ -1,10 +1,10 @@
 version: 1.5.4
-generated_at: '2026-12-07T22:53:41.983083Z'
+generated_at: '2026-12-08T10:57:05.479086Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api+registrations_api
 api_enrichment:
   enabled: true
-  target_instance_count: 286
+  target_instance_count: 285
   matched_instance_count: 285
   page_count: 9
   api_version: '2026-06-22'
@@ -422,7 +422,7 @@ events:
     If you have any questions, please get in touch with our Hope Line at 49HOPE4 (513-494-6734) and leave a message.
 
 
-    Registration is open.'
+    Registration is not currently open.'
   details_source: planning_center_registrations_api
   planning_center_event_instance_id: '240710783'
   planning_center_event_time_id: '33549745'
@@ -451,8 +451,8 @@ events:
   planning_center_signup_id: '3976382'
   planning_center_signup_time_id: '6677587'
   registration_available: true
-  registration_open: true
-  registration_closed: false
+  registration_open: false
+  registration_closed: true
   registration_at_maximum_capacity: null
   registration_open_at: '2026-09-29T03:30:00Z'
   registration_close_at: '2026-12-08T05:00:00Z'
