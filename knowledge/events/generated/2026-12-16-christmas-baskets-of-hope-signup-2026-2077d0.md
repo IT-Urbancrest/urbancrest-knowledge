@@ -35,9 +35,9 @@ event_start: "2026-12-16T17:30:00-05:00"
 event_end: "2026-12-16T20:00:00-05:00"
 sort_start_utc: "2026-12-16T22:30:00Z"
 sort_end_utc: "2026-12-17T01:00:00Z"
-chronological_rank: 8
-next_for_ministries: []
-next_for_audiences: []
+chronological_rank: 6
+next_for_ministries: ["kids"]
+next_for_audiences: ["children"]
 all_day: false
 registration_url: "https://urbancrest.churchcenter.com/registrations/events/3976382"
 info_url: "https://registrations.planningcenteronline.com/+15134946734"
@@ -46,7 +46,7 @@ location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 details_source: "planning_center_calendar_api"
 planning_center_event_instance_id: "240710783"
 planning_center_event_time_id: "33549745"
-last_generated: 2026-12-09T11:25:54.946094Z
+last_generated: 2026-12-10T03:03:56.295820Z
 ---
 
 # Christmas Baskets of Hope Signup 2026

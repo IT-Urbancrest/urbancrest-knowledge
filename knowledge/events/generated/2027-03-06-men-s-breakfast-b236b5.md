@@ -35,7 +35,7 @@ event_start: "2027-03-06T08:00:00-05:00"
 event_end: "2027-03-06T10:00:00-05:00"
 sort_start_utc: "2027-03-06T13:00:00Z"
 sort_end_utc: "2027-03-06T15:00:00Z"
-chronological_rank: 66
+chronological_rank: 64
 next_for_ministries: []
 next_for_audiences: []
 all_day: false
@@ -43,7 +43,7 @@ image_url: "https://images.planningcenterusercontent.com/v1/transform?bucket=res
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "182177829"
 planning_center_event_time_id: "30270334"
-last_generated: 2026-12-09T11:25:54.946094Z
+last_generated: 2026-12-10T03:03:56.295820Z
 ---
 
 # Men's Breakfast

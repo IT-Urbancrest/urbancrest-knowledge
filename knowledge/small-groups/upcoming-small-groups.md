@@ -16,21 +16,21 @@ tags: [small_groups, groups, calendar, recurring]
 resources:
   - small_groups.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-09T11:25:54.946094Z
+last_generated: 2026-12-10T03:03:56.295820Z
 ---
 
 # Upcoming Small Groups
 
 Each recurring Small Group appears once with its next meeting and future schedule.
 
-## Urbancrest Student Ministry
-
-**Next meeting:** Wednesday, December 9, 2026, 6:30 PM to 8:30 PM
-
-Detailed group file: `knowledge/small-groups/generated/urbancrest-student-ministry-6b61fc.md`
-
 ## Pursuit - Small Group
 
 **Next meeting:** Tuesday, December 15, 2026, 10:30 AM to 12 PM
 
 Detailed group file: `knowledge/small-groups/generated/pursuit-small-group-1a4d4c.md`
+
+## Urbancrest Student Ministry
+
+**Next meeting:** Wednesday, January 6, 2027, 6:30 PM to 8:30 PM
+
+Detailed group file: `knowledge/small-groups/generated/urbancrest-student-ministry-6b61fc.md`

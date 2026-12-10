@@ -16,35 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-09T11:25:56.049603Z
+last_generated: 2026-12-10T03:03:57.402135Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Wednesday Night Dinner
-
-**Category:** Churchwide Program
-
-**When:** Wednesday, December 9, 2026, 5:30 PM to 6:15 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-09-wednesday-night-dinner-6f6ed6.md`
-
-## Awana 2026-2027
-
-**Category:** Churchwide Program
-
-**When:** Wednesday, December 9, 2026, 6:15 PM to 7:30 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/3737699/reservations/new
-
-Detailed event file: `knowledge/events/generated/2026-12-09-awana-2026-2027-983471.md`
 
 ## Christmas Choir Rehearsal
 
@@ -128,7 +106,7 @@ Detailed event file: `knowledge/events/generated/2026-12-16-wednesday-night-dinn
 
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/3737699
+**Registration:** https://urbancrest.churchcenter.com/registrations/events/3737699/reservations/new
 
 Detailed event file: `knowledge/events/generated/2026-12-16-awana-2026-2027-a96a01.md`
 
@@ -391,6 +369,14 @@ Detailed event file: `knowledge/events/generated/2027-01-20-monthly-baskets-of-h
 
 Detailed event file: `knowledge/events/generated/2027-01-20-wednesday-night-dinner-c3c878.md`
 
+## Summit Set-up
+
+**Category:** Major Event
+
+**When:** Thursday, January 21, 2027
+
+Detailed event file: `knowledge/events/generated/2027-01-21-summit-set-up-c987e6.md`
+
 ## Pickleball
 
 **Category:** General Event
@@ -448,14 +434,6 @@ Detailed event file: `knowledge/events/generated/2027-01-24-sunday-morning-servi
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-01-27-wednesday-night-dinner-e92330.md`
-
-## Summit - Gym Set-up
-
-**Category:** Major Event
-
-**When:** Thursday, January 28, 2027
-
-Detailed event file: `knowledge/events/generated/2027-01-28-summit-gym-set-up-50aaa2.md`
 
 ## Sunday Morning Services: 9:30 AM Service
 
@@ -1099,6 +1077,24 @@ Detailed event file: `knowledge/events/generated/2027-05-02-sunday-morning-servi
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-05-05-wednesday-night-dinner-30e195.md`
+
+## Pickleball
+
+**Category:** General Event
+
+**When:** Thursday, May 6, 2027, 6 PM to 8 PM
+
+Detailed event file: `knowledge/events/generated/2027-05-06-pickleball-9b4156.md`
+
+## Sunday Morning Services: 9:30 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, May 9, 2027, 9:30 AM to 10:40 AM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-09-sunday-morning-services-9-30-am-service-f63869.md`
 
 ## Wednesday Night Dinner
 
