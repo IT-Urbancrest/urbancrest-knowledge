@@ -16,23 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-10T18:14:34.025684Z
+last_generated: 2026-12-11T09:15:52.644652Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Christmas Choir Rehearsal
-
-**Category:** Ministry Event
-
-**When:** Thursday, December 10, 2026, 5:30 PM to 6:30 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-10-christmas-choir-rehearsal-49f3f0.md`
 
 ## Youth Christmas Party
 
@@ -1095,6 +1085,16 @@ Detailed event file: `knowledge/events/generated/2027-05-06-pickleball-9b4156.md
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-05-09-sunday-morning-services-9-30-am-service-f63869.md`
+
+## Sunday Morning Services: 11:00 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, May 9, 2027, 11 AM to 12:10 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-09-sunday-morning-services-11-00-am-service-9434e0.md`
 
 ## Wednesday Night Dinner
 

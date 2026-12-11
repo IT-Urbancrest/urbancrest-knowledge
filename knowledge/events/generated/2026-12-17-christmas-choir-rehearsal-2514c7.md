@@ -35,14 +35,14 @@ event_start: "2026-12-17T17:30:00-05:00"
 event_end: "2026-12-17T18:30:00-05:00"
 sort_start_utc: "2026-12-17T22:30:00Z"
 sort_end_utc: "2026-12-17T23:30:00Z"
-chronological_rank: 9
-next_for_ministries: []
+chronological_rank: 8
+next_for_ministries: ["worship"]
 next_for_audiences: []
 all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "239644754"
 planning_center_event_time_id: "33357897"
-last_generated: 2026-12-10T18:14:33.073722Z
+last_generated: 2026-12-11T09:15:51.974311Z
 ---
 
 # Christmas Choir Rehearsal
