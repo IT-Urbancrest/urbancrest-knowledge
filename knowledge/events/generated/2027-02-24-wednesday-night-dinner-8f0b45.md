@@ -44,7 +44,7 @@ location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 details_source: "planning_center_calendar_api"
 planning_center_event_instance_id: "230122731"
 planning_center_event_time_id: "31870601"
-last_generated: 2026-12-12T02:34:27.207615Z
+last_generated: 2026-12-12T18:16:24.143433Z
 ---
 
 # Wednesday Night Dinner

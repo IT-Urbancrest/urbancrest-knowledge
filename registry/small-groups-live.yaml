@@ -1,11 +1,11 @@
 version: 1.4.3
-generated_at: '2026-12-12T02:34:27.207615Z'
+generated_at: '2026-12-12T18:16:24.143433Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api
 api_enrichment:
   enabled: true
-  target_instance_count: 285
-  matched_instance_count: 285
+  target_instance_count: 286
+  matched_instance_count: 286
   page_count: 10
   api_version: '2026-06-22'
 source_of_truth_for_small_group_intents: true
