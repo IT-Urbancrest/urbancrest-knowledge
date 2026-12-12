@@ -16,7 +16,7 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-11T09:15:52.644652Z
+last_generated: 2026-12-12T02:34:28.108165Z
 ---
 
 # Upcoming Events
@@ -424,6 +424,18 @@ Detailed event file: `knowledge/events/generated/2027-01-24-sunday-morning-servi
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-01-27-wednesday-night-dinner-e92330.md`
+
+## Engage: New Members Class - Winter 2027
+
+**Category:** Family Event
+
+**When:** Wednesday, January 27, 2027 at 6:30 PM - 8:00 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road
+Room 202
+Lebanon, OH 45036
+
+**Registration:** https://urbancrest.churchcenter.com/registrations/events/4089325/reservations/new
 
 ## Sunday Morning Services: 9:30 AM Service
 
@@ -1085,16 +1097,6 @@ Detailed event file: `knowledge/events/generated/2027-05-06-pickleball-9b4156.md
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-05-09-sunday-morning-services-9-30-am-service-f63869.md`
-
-## Sunday Morning Services: 11:00 AM Service
-
-**Category:** General Event
-
-**When:** Sunday, May 9, 2027, 11 AM to 12:10 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2027-05-09-sunday-morning-services-11-00-am-service-9434e0.md`
 
 ## Wednesday Night Dinner
 

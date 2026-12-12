@@ -41,7 +41,7 @@ next_for_audiences: []
 all_day: false
 planning_center_event_instance_id: "239078211"
 planning_center_event_time_id: "33269493"
-last_generated: 2026-12-11T09:15:51.974311Z
+last_generated: 2026-12-12T02:34:27.207615Z
 ---
 
 # Pickleball

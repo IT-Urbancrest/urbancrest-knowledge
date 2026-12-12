@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "urbancrest-knowledge",
   "repository_version": "1.0.0",
-  "generated_at": "2026-12-11T09:15:53.699135Z",
+  "generated_at": "2026-12-12T02:34:29.195689Z",
   "timezone": "America/New_York",
   "record_count": 518,
   "config": {
@@ -90,7 +90,7 @@
   },
   "freshness": {
     "calendar": {
-      "generated_at": "2026-12-11T09:15:52.644652Z",
+      "generated_at": "2026-12-12T02:34:28.108165Z",
       "max_age_hours": 48,
       "source_path": "registry/events-live.yaml",
       "heartbeat_field": "generated_at",
@@ -98,7 +98,7 @@
       "stale_behavior": "refuse_current_details_and_link_to_authoritative_destination"
     },
     "small_groups": {
-      "generated_at": "2026-12-11T09:15:51.974311Z",
+      "generated_at": "2026-12-12T02:34:27.207615Z",
       "max_age_hours": 48,
       "source_path": "registry/small-groups-live.yaml",
       "heartbeat_field": "generated_at",
@@ -5938,7 +5938,7 @@
       "planning_center_event_time_id": "34317650",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-27-easter-festival-106ab5.md",
-      "chronological_rank": 78,
+      "chronological_rank": 79,
       "routine_schedule_occurrence": false
     },
     {
@@ -6115,7 +6115,7 @@
       "planning_center_event_time_id": "31703048",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-07-missions-conference-f6a6f7.md",
-      "chronological_rank": 87,
+      "chronological_rank": 88,
       "routine_schedule_occurrence": false
     },
     {
@@ -17605,7 +17605,7 @@
       ],
       "image_url": "https://registrations-production.s3.amazonaws.com/uploads/event/logo/3763678/medium_image-1784563400067.jpeg",
       "knowledge_file": "knowledge/events/generated/2027-04-24-3v3-basketball-tournament-d9f0d6.md",
-      "chronological_rank": 99,
+      "chronological_rank": 100,
       "routine_schedule_occurrence": false
     },
     {
@@ -18359,6 +18359,116 @@
       "routine_schedule_occurrence": false
     },
     {
+      "id": "events.live.pc-registration-4089325-6e7c8c31b9d2",
+      "record_type": "event",
+      "path": "registry/events-live.yaml",
+      "title": "Engage: New Members Class - Winter 2027",
+      "summary": "Wondering how to become a member of Urbancrest? Want more information about what we believe? Maybe you're curious to hear the heartbeat and vision of our church? Attend our next Engage Class on Wednesday, January 27! The Engage Class is a gathering that allows individuals and...",
+      "content": "Wondering how to become a member of Urbancrest? Want more information about what we believe? Maybe you're curious to hear the heartbeat and vision of our church? Attend our next Engage Class on Wednesday, January 27!\n\nThe Engage Class is a gathering that allows individuals and families to explore and pray through becoming members of our church. This class is designed to have teaching, interaction, and a time to hear the vision for several of our ministries that you can get involved in!\n\nSign up to attend here, and reach out to Pastor Dave with any questions at dbickers@urbancrest.church.\n\nDetails:\nWondering how to become a member of Urbancrest? Want more information about what we believe? Maybe you're curious to hear the heartbeat and vision of our church? Attend our next Engage Class on Wednesday, January 27!\n\nThe Engage Class is a gathering that allows individuals and families to explore and pray through becoming members of our church. This class is designed to have teaching, interaction, and a time to hear the vision for several of our ministries that you can get involved in!\n\nSign up to attend here, and reach out to Pastor Dave with any questions at dbickers@urbancrest.church.\n\nRegistration is open.",
+      "priority": 80,
+      "category": [
+        "events",
+        "family_event"
+      ],
+      "intents": [
+        "event_details",
+        "upcoming_events",
+        "calendar",
+        "next_ministry_event",
+        "activity_availability"
+      ],
+      "tags": [
+        "event",
+        "calendar",
+        "upcoming",
+        "activity",
+        "family_event",
+        "Engage: New Members Class - Winter 2027"
+      ],
+      "search_terms": [
+        "Engage: New Members Class - Winter 2027",
+        "When is Engage: New Members Class - Winter 2027?",
+        "Tell me about Engage: New Members Class - Winter 2027",
+        "What are the details for Engage: New Members Class - Winter 2027?",
+        "What is the menu for Engage: New Members Class - Winter 2027?",
+        "How do I register for Engage: New Members Class - Winter 2027?",
+        "Does Urbancrest have Engage: New Members Class - Winter 2027?",
+        "Does Urbancrest offer Engage: New Members Class - Winter 2027?",
+        "Do you have Engage: New Members Class - Winter 2027?",
+        "Do you offer Engage: New Members Class - Winter 2027?",
+        "Is there Engage: New Members Class - Winter 2027 at Urbancrest?",
+        "Can I participate in Engage: New Members Class - Winter 2027?",
+        "Can I play Engage: New Members Class - Winter 2027 at Urbancrest?"
+      ],
+      "ministries": [
+        "family"
+      ],
+      "audiences": [
+        "families"
+      ],
+      "resources": [],
+      "event_id": "pc-registration-4089325-6e7c8c31b9d2",
+      "activity_aliases": [
+        "Engage: New Members Class - Winter 2027"
+      ],
+      "event_category": "family_event",
+      "event_start": "2027-01-27T23:30:00+00:00",
+      "event_end": "2027-01-28T01:00:00+00:00",
+      "sort_start_utc": "2027-01-27T23:30:00Z",
+      "sort_end_utc": "2027-01-28T01:00:00Z",
+      "display_when": "Wednesday, January 27, 2027 at 6:30 PM - 8:00 PM",
+      "all_day": false,
+      "location": "Urbancrest Church - 2634 Drake Road\nRoom 202\nLebanon, OH 45036",
+      "location_structured": {
+        "name": "Urbancrest Church",
+        "address": "2634 Drake Road\nRoom 202\nLebanon, OH 45036",
+        "latitude": "39.4747445",
+        "longitude": "-84.1792958"
+      },
+      "details": "Wondering how to become a member of Urbancrest? Want more information about what we believe? Maybe you're curious to hear the heartbeat and vision of our church? Attend our next Engage Class on Wednesday, January 27!\n\nThe Engage Class is a gathering that allows individuals and families to explore and pray through becoming members of our church. This class is designed to have teaching, interaction, and a time to hear the vision for several of our ministries that you can get involved in!\n\nSign up to attend here, and reach out to Pastor Dave with any questions at dbickers@urbancrest.church.\n\nRegistration is open.",
+      "details_source": "planning_center_registrations_api",
+      "registration_url": "https://urbancrest.churchcenter.com/registrations/events/4089325/reservations/new",
+      "registration_available": true,
+      "registration_open": true,
+      "registration_closed": false,
+      "registration_open_at": "2026-12-11T05:00:00Z",
+      "registration_categories": [
+        "Family",
+        "Special Events",
+        "New Here"
+      ],
+      "registration_options": [
+        {
+          "id": "9366960",
+          "name": "Adult",
+          "price_cents": 0,
+          "price_currency": "USD",
+          "price_currency_symbol": "$",
+          "price_formatted": "0",
+          "at_maximum_capacity": false,
+          "waitlist": false
+        },
+        {
+          "id": "9366961",
+          "name": "Child",
+          "price_cents": 0,
+          "price_currency": "USD",
+          "price_currency_symbol": "$",
+          "price_formatted": "0",
+          "at_maximum_capacity": false,
+          "waitlist": false
+        }
+      ],
+      "event_source": "planning_center_registrations_api",
+      "event_sources": [
+        "planning_center_registrations_api"
+      ],
+      "info_url": "https://urbancrest.churchcenter.com/registrations/events/4089325/reservations/new",
+      "image_url": "https://registrations.planningcenteronline.com/signups/4089325/logo",
+      "chronological_rank": 41,
+      "routine_schedule_occurrence": false
+    },
+    {
       "id": "events.live.event-148c0913d8d92171",
       "record_type": "event",
       "path": "knowledge/events/generated/2026-12-18-family-christmas-movie-night-d92171.md",
@@ -18595,7 +18705,7 @@
       "planning_center_event_time_id": "33518585",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-14-kid-min-breakfast-76640c.md",
-      "chronological_rank": 50,
+      "chronological_rank": 51,
       "routine_schedule_occurrence": false
     },
     {
@@ -18662,7 +18772,7 @@
       "planning_center_event_time_id": "33518662",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-04-kid-min-breakfast-68824b.md",
-      "chronological_rank": 84,
+      "chronological_rank": 85,
       "routine_schedule_occurrence": false
     },
     {
@@ -18907,7 +19017,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-02-06-men-s-breakfast-fa0b3e.md",
-      "chronological_rank": 45,
+      "chronological_rank": 46,
       "routine_schedule_occurrence": false
     },
     {
@@ -18976,7 +19086,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-03-06-men-s-breakfast-b236b5.md",
-      "chronological_rank": 64,
+      "chronological_rank": 65,
       "routine_schedule_occurrence": false
     },
     {
@@ -19045,7 +19155,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-04-03-men-s-breakfast-069bd4.md",
-      "chronological_rank": 83,
+      "chronological_rank": 84,
       "routine_schedule_occurrence": false
     },
     {
@@ -19114,7 +19224,7 @@
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e",
       "knowledge_file": "knowledge/events/generated/2027-05-01-men-s-breakfast-d1cfba.md",
-      "chronological_rank": 104,
+      "chronological_rank": 105,
       "routine_schedule_occurrence": false
     },
     {
@@ -20466,7 +20576,7 @@
       "path": "knowledge/events/generated/2026-12-16-wednesday-night-dinner-d35842.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -20521,7 +20631,7 @@
       "display_when": "Wednesday, December 16, 2026, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122721",
       "planning_center_event_time_id": "31870601",
@@ -20537,7 +20647,7 @@
       "path": "knowledge/events/generated/2027-01-06-wednesday-night-dinner-cd86db.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -20592,7 +20702,7 @@
       "display_when": "Wednesday, January 6, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122724",
       "planning_center_event_time_id": "31870601",
@@ -20608,7 +20718,7 @@
       "path": "knowledge/events/generated/2027-01-13-wednesday-night-dinner-ed64ec.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -20663,7 +20773,7 @@
       "display_when": "Wednesday, January 13, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122725",
       "planning_center_event_time_id": "31870601",
@@ -20679,7 +20789,7 @@
       "path": "knowledge/events/generated/2027-01-20-wednesday-night-dinner-c3c878.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -20734,7 +20844,7 @@
       "display_when": "Wednesday, January 20, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122726",
       "planning_center_event_time_id": "31870601",
@@ -20750,7 +20860,7 @@
       "path": "knowledge/events/generated/2027-01-27-wednesday-night-dinner-e92330.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -20805,7 +20915,7 @@
       "display_when": "Wednesday, January 27, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122727",
       "planning_center_event_time_id": "31870601",
@@ -20821,7 +20931,7 @@
       "path": "knowledge/events/generated/2027-02-03-wednesday-night-dinner-56372f.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -20876,14 +20986,14 @@
       "display_when": "Wednesday, February 3, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122728",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-02-03-wednesday-night-dinner-56372f.md",
-      "chronological_rank": 43,
+      "chronological_rank": 44,
       "routine_schedule_occurrence": false
     },
     {
@@ -20892,7 +21002,7 @@
       "path": "knowledge/events/generated/2027-02-10-wednesday-night-dinner-818c3d.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -20947,14 +21057,14 @@
       "display_when": "Wednesday, February 10, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122729",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-02-10-wednesday-night-dinner-818c3d.md",
-      "chronological_rank": 48,
+      "chronological_rank": 49,
       "routine_schedule_occurrence": false
     },
     {
@@ -20963,7 +21073,7 @@
       "path": "knowledge/events/generated/2027-02-17-wednesday-night-dinner-e2ee59.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21018,14 +21128,14 @@
       "display_when": "Wednesday, February 17, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122730",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-02-17-wednesday-night-dinner-e2ee59.md",
-      "chronological_rank": 54,
+      "chronological_rank": 55,
       "routine_schedule_occurrence": false
     },
     {
@@ -21034,7 +21144,7 @@
       "path": "knowledge/events/generated/2027-02-24-wednesday-night-dinner-8f0b45.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21089,14 +21199,14 @@
       "display_when": "Wednesday, February 24, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122731",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-02-24-wednesday-night-dinner-8f0b45.md",
-      "chronological_rank": 58,
+      "chronological_rank": 59,
       "routine_schedule_occurrence": false
     },
     {
@@ -21105,7 +21215,7 @@
       "path": "knowledge/events/generated/2027-03-03-wednesday-night-dinner-8fb3dd.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21160,14 +21270,14 @@
       "display_when": "Wednesday, March 3, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122732",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-03-wednesday-night-dinner-8fb3dd.md",
-      "chronological_rank": 62,
+      "chronological_rank": 63,
       "routine_schedule_occurrence": false
     },
     {
@@ -21176,7 +21286,7 @@
       "path": "knowledge/events/generated/2027-03-10-wednesday-night-dinner-48508a.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21231,14 +21341,14 @@
       "display_when": "Wednesday, March 10, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122733",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-10-wednesday-night-dinner-48508a.md",
-      "chronological_rank": 67,
+      "chronological_rank": 68,
       "routine_schedule_occurrence": false
     },
     {
@@ -21247,7 +21357,7 @@
       "path": "knowledge/events/generated/2027-03-17-wednesday-night-dinner-ab6c0d.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21302,14 +21412,14 @@
       "display_when": "Wednesday, March 17, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122734",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-17-wednesday-night-dinner-ab6c0d.md",
-      "chronological_rank": 72,
+      "chronological_rank": 73,
       "routine_schedule_occurrence": false
     },
     {
@@ -21318,7 +21428,7 @@
       "path": "knowledge/events/generated/2027-03-24-wednesday-night-dinner-46db45.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21373,14 +21483,14 @@
       "display_when": "Wednesday, March 24, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122735",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-24-wednesday-night-dinner-46db45.md",
-      "chronological_rank": 76,
+      "chronological_rank": 77,
       "routine_schedule_occurrence": false
     },
     {
@@ -21389,7 +21499,7 @@
       "path": "knowledge/events/generated/2027-03-31-wednesday-night-dinner-fc63a5.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21444,14 +21554,14 @@
       "display_when": "Wednesday, March 31, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122736",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-03-31-wednesday-night-dinner-fc63a5.md",
-      "chronological_rank": 81,
+      "chronological_rank": 82,
       "routine_schedule_occurrence": false
     },
     {
@@ -21460,7 +21570,7 @@
       "path": "knowledge/events/generated/2027-04-07-wednesday-night-dinner-8df64a.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21515,14 +21625,14 @@
       "display_when": "Wednesday, April 7, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122737",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-04-07-wednesday-night-dinner-8df64a.md",
-      "chronological_rank": 88,
+      "chronological_rank": 89,
       "routine_schedule_occurrence": false
     },
     {
@@ -21531,7 +21641,7 @@
       "path": "knowledge/events/generated/2027-04-14-wednesday-night-dinner-e2d05a.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21586,14 +21696,14 @@
       "display_when": "Wednesday, April 14, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122738",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-04-14-wednesday-night-dinner-e2d05a.md",
-      "chronological_rank": 92,
+      "chronological_rank": 93,
       "routine_schedule_occurrence": false
     },
     {
@@ -21602,7 +21712,7 @@
       "path": "knowledge/events/generated/2027-04-21-wednesday-night-dinner-0a84c3.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21657,14 +21767,14 @@
       "display_when": "Wednesday, April 21, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122739",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-04-21-wednesday-night-dinner-0a84c3.md",
-      "chronological_rank": 97,
+      "chronological_rank": 98,
       "routine_schedule_occurrence": false
     },
     {
@@ -21673,7 +21783,7 @@
       "path": "knowledge/events/generated/2027-04-28-wednesday-night-dinner-6a7394.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21728,14 +21838,14 @@
       "display_when": "Wednesday, April 28, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122740",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-04-28-wednesday-night-dinner-6a7394.md",
-      "chronological_rank": 102,
+      "chronological_rank": 103,
       "routine_schedule_occurrence": false
     },
     {
@@ -21744,7 +21854,7 @@
       "path": "knowledge/events/generated/2027-05-05-wednesday-night-dinner-30e195.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21799,14 +21909,14 @@
       "display_when": "Wednesday, May 5, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122741",
       "planning_center_event_time_id": "31870601",
       "registration_available": false,
       "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5",
       "knowledge_file": "knowledge/events/generated/2027-05-05-wednesday-night-dinner-30e195.md",
-      "chronological_rank": 107,
+      "chronological_rank": 108,
       "routine_schedule_occurrence": false
     },
     {
@@ -21815,7 +21925,7 @@
       "path": "knowledge/events/generated/2027-05-12-wednesday-night-dinner-e125ce.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21870,7 +21980,7 @@
       "display_when": "Wednesday, May 12, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122742",
       "planning_center_event_time_id": "31870601",
@@ -21886,7 +21996,7 @@
       "path": "knowledge/events/generated/2027-05-19-wednesday-night-dinner-0df29f.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -21941,7 +22051,7 @@
       "display_when": "Wednesday, May 19, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122743",
       "planning_center_event_time_id": "31870601",
@@ -21957,7 +22067,7 @@
       "path": "knowledge/events/generated/2027-05-26-wednesday-night-dinner-46fce3.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22012,7 +22122,7 @@
       "display_when": "Wednesday, May 26, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122744",
       "planning_center_event_time_id": "31870601",
@@ -22028,7 +22138,7 @@
       "path": "knowledge/events/generated/2027-06-02-wednesday-night-dinner-ba0347.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22083,7 +22193,7 @@
       "display_when": "Wednesday, June 2, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122745",
       "planning_center_event_time_id": "31870601",
@@ -22099,7 +22209,7 @@
       "path": "knowledge/events/generated/2027-06-09-wednesday-night-dinner-764b7d.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22154,7 +22264,7 @@
       "display_when": "Wednesday, June 9, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122746",
       "planning_center_event_time_id": "31870601",
@@ -22170,7 +22280,7 @@
       "path": "knowledge/events/generated/2027-06-16-wednesday-night-dinner-6fef1b.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22225,7 +22335,7 @@
       "display_when": "Wednesday, June 16, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122747",
       "planning_center_event_time_id": "31870601",
@@ -22241,7 +22351,7 @@
       "path": "knowledge/events/generated/2027-06-23-wednesday-night-dinner-8a9a7f.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22296,7 +22406,7 @@
       "display_when": "Wednesday, June 23, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122748",
       "planning_center_event_time_id": "31870601",
@@ -22312,7 +22422,7 @@
       "path": "knowledge/events/generated/2027-06-30-wednesday-night-dinner-34486c.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22367,7 +22477,7 @@
       "display_when": "Wednesday, June 30, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122749",
       "planning_center_event_time_id": "31870601",
@@ -22383,7 +22493,7 @@
       "path": "knowledge/events/generated/2027-07-07-wednesday-night-dinner-36b6bb.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22438,7 +22548,7 @@
       "display_when": "Wednesday, July 7, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122750",
       "planning_center_event_time_id": "31870601",
@@ -22454,7 +22564,7 @@
       "path": "knowledge/events/generated/2027-07-14-wednesday-night-dinner-e48c19.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22509,7 +22619,7 @@
       "display_when": "Wednesday, July 14, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122751",
       "planning_center_event_time_id": "31870601",
@@ -22525,7 +22635,7 @@
       "path": "knowledge/events/generated/2027-07-21-wednesday-night-dinner-f4b889.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22580,7 +22690,7 @@
       "display_when": "Wednesday, July 21, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122752",
       "planning_center_event_time_id": "31870601",
@@ -22596,7 +22706,7 @@
       "path": "knowledge/events/generated/2027-07-28-wednesday-night-dinner-7b2465.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22651,7 +22761,7 @@
       "display_when": "Wednesday, July 28, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122753",
       "planning_center_event_time_id": "31870601",
@@ -22667,7 +22777,7 @@
       "path": "knowledge/events/generated/2027-08-04-wednesday-night-dinner-c4767b.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22722,7 +22832,7 @@
       "display_when": "Wednesday, August 4, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122754",
       "planning_center_event_time_id": "31870601",
@@ -22738,7 +22848,7 @@
       "path": "knowledge/events/generated/2027-08-11-wednesday-night-dinner-19d9cb.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22793,7 +22903,7 @@
       "display_when": "Wednesday, August 11, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122755",
       "planning_center_event_time_id": "31870601",
@@ -22809,7 +22919,7 @@
       "path": "knowledge/events/generated/2027-08-18-wednesday-night-dinner-8ab9de.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22864,7 +22974,7 @@
       "display_when": "Wednesday, August 18, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122756",
       "planning_center_event_time_id": "31870601",
@@ -22880,7 +22990,7 @@
       "path": "knowledge/events/generated/2027-08-25-wednesday-night-dinner-11c5e0.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -22935,7 +23045,7 @@
       "display_when": "Wednesday, August 25, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122757",
       "planning_center_event_time_id": "31870601",
@@ -22951,7 +23061,7 @@
       "path": "knowledge/events/generated/2027-09-01-wednesday-night-dinner-a91f0f.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23006,7 +23116,7 @@
       "display_when": "Wednesday, September 1, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122758",
       "planning_center_event_time_id": "31870601",
@@ -23022,7 +23132,7 @@
       "path": "knowledge/events/generated/2027-09-08-wednesday-night-dinner-77f2fa.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23077,7 +23187,7 @@
       "display_when": "Wednesday, September 8, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122759",
       "planning_center_event_time_id": "31870601",
@@ -23093,7 +23203,7 @@
       "path": "knowledge/events/generated/2027-09-15-wednesday-night-dinner-61868d.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23148,7 +23258,7 @@
       "display_when": "Wednesday, September 15, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122760",
       "planning_center_event_time_id": "31870601",
@@ -23164,7 +23274,7 @@
       "path": "knowledge/events/generated/2027-09-22-wednesday-night-dinner-a81839.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23219,7 +23329,7 @@
       "display_when": "Wednesday, September 22, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122761",
       "planning_center_event_time_id": "31870601",
@@ -23235,7 +23345,7 @@
       "path": "knowledge/events/generated/2027-09-29-wednesday-night-dinner-4040f9.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23290,7 +23400,7 @@
       "display_when": "Wednesday, September 29, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122762",
       "planning_center_event_time_id": "31870601",
@@ -23306,7 +23416,7 @@
       "path": "knowledge/events/generated/2027-10-06-wednesday-night-dinner-7e1f00.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23361,7 +23471,7 @@
       "display_when": "Wednesday, October 6, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122763",
       "planning_center_event_time_id": "31870601",
@@ -23377,7 +23487,7 @@
       "path": "knowledge/events/generated/2027-10-13-wednesday-night-dinner-693da5.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23432,7 +23542,7 @@
       "display_when": "Wednesday, October 13, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122764",
       "planning_center_event_time_id": "31870601",
@@ -23448,7 +23558,7 @@
       "path": "knowledge/events/generated/2027-10-20-wednesday-night-dinner-13faac.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23503,7 +23613,7 @@
       "display_when": "Wednesday, October 20, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122765",
       "planning_center_event_time_id": "31870601",
@@ -23519,7 +23629,7 @@
       "path": "knowledge/events/generated/2027-10-27-wednesday-night-dinner-ad68f2.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23574,7 +23684,7 @@
       "display_when": "Wednesday, October 27, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122766",
       "planning_center_event_time_id": "31870601",
@@ -23590,7 +23700,7 @@
       "path": "knowledge/events/generated/2027-11-03-wednesday-night-dinner-da5bd1.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23645,7 +23755,7 @@
       "display_when": "Wednesday, November 3, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122767",
       "planning_center_event_time_id": "31870601",
@@ -23661,7 +23771,7 @@
       "path": "knowledge/events/generated/2027-11-10-wednesday-night-dinner-f7f281.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23716,7 +23826,7 @@
       "display_when": "Wednesday, November 10, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122768",
       "planning_center_event_time_id": "31870601",
@@ -23732,7 +23842,7 @@
       "path": "knowledge/events/generated/2027-11-17-wednesday-night-dinner-18fc0d.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23787,7 +23897,7 @@
       "display_when": "Wednesday, November 17, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122769",
       "planning_center_event_time_id": "31870601",
@@ -23803,7 +23913,7 @@
       "path": "knowledge/events/generated/2027-11-24-wednesday-night-dinner-85245b.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23858,7 +23968,7 @@
       "display_when": "Wednesday, November 24, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122770",
       "planning_center_event_time_id": "31870601",
@@ -23874,7 +23984,7 @@
       "path": "knowledge/events/generated/2027-12-01-wednesday-night-dinner-4d397d.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -23929,7 +24039,7 @@
       "display_when": "Wednesday, December 1, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122771",
       "planning_center_event_time_id": "31870601",
@@ -23945,7 +24055,7 @@
       "path": "knowledge/events/generated/2027-12-08-wednesday-night-dinner-66c01c.md",
       "title": "Wednesday Night Dinner",
       "summary": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.",
-      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "content": "Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.\n\nDetails:\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "priority": 60,
       "category": [
         "events",
@@ -24000,7 +24110,7 @@
       "display_when": "Wednesday, December 8, 2027, 5:30 PM to 6:15 PM",
       "all_day": false,
       "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "details": "December 2, 2026\nSloppy Joes\nTater Tots\nSalad Bar\nIce Cream Cups & Cookies\nDecember 9, 2026\nPizza\nSalad Bar\nBrownies\nDecember 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
+      "details": "December 16, 2026\nFried Chicken\nPotato Salad\nTater Tots\nBaked Beans\nCake",
       "details_source": "planning_center_calendar_api",
       "planning_center_event_instance_id": "230122772",
       "planning_center_event_time_id": "31870601",
@@ -24511,7 +24621,7 @@
       "planning_center_event_time_id": "16193422",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-17-monthly-baskets-of-hope-volunteers-dc8320.md",
-      "chronological_rank": 53,
+      "chronological_rank": 54,
       "routine_schedule_occurrence": false
     },
     {
@@ -24580,7 +24690,7 @@
       "planning_center_event_time_id": "16193422",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-17-monthly-baskets-of-hope-volunteers-8a5217.md",
-      "chronological_rank": 71,
+      "chronological_rank": 72,
       "routine_schedule_occurrence": false
     },
     {
@@ -24649,7 +24759,7 @@
       "planning_center_event_time_id": "16193422",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-21-monthly-baskets-of-hope-volunteers-ccfe7a.md",
-      "chronological_rank": 96,
+      "chronological_rank": 97,
       "routine_schedule_occurrence": false
     },
     {
@@ -25158,7 +25268,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-04-pickleball-64c442.md",
-      "chronological_rank": 44,
+      "chronological_rank": 45,
       "routine_schedule_occurrence": false
     },
     {
@@ -25235,7 +25345,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-11-pickleball-2a4a7c.md",
-      "chronological_rank": 49,
+      "chronological_rank": 50,
       "routine_schedule_occurrence": false
     },
     {
@@ -25312,7 +25422,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-18-pickleball-5d13c4.md",
-      "chronological_rank": 55,
+      "chronological_rank": 56,
       "routine_schedule_occurrence": false
     },
     {
@@ -25389,7 +25499,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-25-pickleball-3d291e.md",
-      "chronological_rank": 59,
+      "chronological_rank": 60,
       "routine_schedule_occurrence": false
     },
     {
@@ -25466,7 +25576,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-04-pickleball-dbc953.md",
-      "chronological_rank": 63,
+      "chronological_rank": 64,
       "routine_schedule_occurrence": false
     },
     {
@@ -25543,7 +25653,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-11-pickleball-fee25a.md",
-      "chronological_rank": 68,
+      "chronological_rank": 69,
       "routine_schedule_occurrence": false
     },
     {
@@ -25620,7 +25730,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-18-pickleball-3a28c7.md",
-      "chronological_rank": 73,
+      "chronological_rank": 74,
       "routine_schedule_occurrence": false
     },
     {
@@ -25697,7 +25807,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-25-pickleball-add5e5.md",
-      "chronological_rank": 77,
+      "chronological_rank": 78,
       "routine_schedule_occurrence": false
     },
     {
@@ -25774,7 +25884,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-01-pickleball-a6b78e.md",
-      "chronological_rank": 82,
+      "chronological_rank": 83,
       "routine_schedule_occurrence": false
     },
     {
@@ -25851,7 +25961,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-08-pickleball-1a0228.md",
-      "chronological_rank": 89,
+      "chronological_rank": 90,
       "routine_schedule_occurrence": false
     },
     {
@@ -25928,7 +26038,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-15-pickleball-ce4a55.md",
-      "chronological_rank": 93,
+      "chronological_rank": 94,
       "routine_schedule_occurrence": false
     },
     {
@@ -26005,7 +26115,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-22-pickleball-961739.md",
-      "chronological_rank": 98,
+      "chronological_rank": 99,
       "routine_schedule_occurrence": false
     },
     {
@@ -26082,7 +26192,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-29-pickleball-d3002a.md",
-      "chronological_rank": 103,
+      "chronological_rank": 104,
       "routine_schedule_occurrence": false
     },
     {
@@ -26159,7 +26269,7 @@
       "planning_center_event_time_id": "33269493",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-05-06-pickleball-9b4156.md",
-      "chronological_rank": 108,
+      "chronological_rank": 109,
       "routine_schedule_occurrence": false
     },
     {
@@ -26609,7 +26719,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-31-sunday-morning-services-11-00-am-service-113011.md",
-      "chronological_rank": 42,
+      "chronological_rank": 43,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26682,7 +26792,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-07-sunday-morning-services-11-00-am-service-281dc7.md",
-      "chronological_rank": 47,
+      "chronological_rank": 48,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26755,7 +26865,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-14-sunday-morning-services-11-00-am-service-77215c.md",
-      "chronological_rank": 52,
+      "chronological_rank": 53,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26828,7 +26938,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-21-sunday-morning-services-11-00-am-service-d9642b.md",
-      "chronological_rank": 57,
+      "chronological_rank": 58,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26901,7 +27011,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-28-sunday-morning-services-11-00-am-service-a03c95.md",
-      "chronological_rank": 61,
+      "chronological_rank": 62,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -26974,7 +27084,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-07-sunday-morning-services-11-00-am-service-5c5096.md",
-      "chronological_rank": 66,
+      "chronological_rank": 67,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27047,7 +27157,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-14-sunday-morning-services-11-00-am-service-dc5658.md",
-      "chronological_rank": 70,
+      "chronological_rank": 71,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27120,7 +27230,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-21-sunday-morning-services-11-00-am-service-cda776.md",
-      "chronological_rank": 75,
+      "chronological_rank": 76,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27193,7 +27303,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-28-sunday-morning-services-11-00-am-service-38a6f5.md",
-      "chronological_rank": 80,
+      "chronological_rank": 81,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27266,7 +27376,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-04-sunday-morning-services-11-00-am-service-c48865.md",
-      "chronological_rank": 86,
+      "chronological_rank": 87,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27339,7 +27449,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-11-sunday-morning-services-11-00-am-service-2e823d.md",
-      "chronological_rank": 91,
+      "chronological_rank": 92,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27412,7 +27522,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-18-sunday-morning-services-11-00-am-service-7c364a.md",
-      "chronological_rank": 95,
+      "chronological_rank": 96,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27485,7 +27595,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-25-sunday-morning-services-11-00-am-service-7647e1.md",
-      "chronological_rank": 101,
+      "chronological_rank": 102,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -27558,80 +27668,7 @@
       "planning_center_event_time_id": "9127132",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-05-02-sunday-morning-services-11-00-am-service-03bbf0.md",
-      "chronological_rank": 106,
-      "routine_schedule_occurrence": true,
-      "retrieval_exclude_for_intents": [
-        "service_times",
-        "sunday_service_times",
-        "weekly_schedule"
-      ]
-    },
-    {
-      "id": "events.live.event-1f1afea0fe9434e0",
-      "record_type": "event",
-      "path": "knowledge/events/generated/2027-05-09-sunday-morning-services-11-00-am-service-9434e0.md",
-      "title": "Sunday Morning Services: 11:00 AM Service",
-      "summary": "Join us in person or online!...",
-      "content": "Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!",
-      "priority": 20,
-      "category": [
-        "events",
-        "general_event"
-      ],
-      "intents": [
-        "event_details",
-        "upcoming_events",
-        "calendar",
-        "next_ministry_event",
-        "activity_availability"
-      ],
-      "tags": [
-        "event",
-        "calendar",
-        "upcoming",
-        "activity",
-        "general_event",
-        "Sunday Morning Services: 11:00 AM Service"
-      ],
-      "search_terms": [
-        "Sunday Morning Services: 11:00 AM Service",
-        "When is Sunday Morning Services: 11:00 AM Service?",
-        "Tell me about Sunday Morning Services: 11:00 AM Service",
-        "What are the details for Sunday Morning Services: 11:00 AM Service?",
-        "What is the menu for Sunday Morning Services: 11:00 AM Service?",
-        "How do I register for Sunday Morning Services: 11:00 AM Service?",
-        "Does Urbancrest have Sunday Morning Services: 11:00 AM Service?",
-        "Does Urbancrest offer Sunday Morning Services: 11:00 AM Service?",
-        "Do you have Sunday Morning Services: 11:00 AM Service?",
-        "Do you offer Sunday Morning Services: 11:00 AM Service?",
-        "Is there Sunday Morning Services: 11:00 AM Service at Urbancrest?",
-        "Can I participate in Sunday Morning Services: 11:00 AM Service?",
-        "Can I play Sunday Morning Services: 11:00 AM Service at Urbancrest?"
-      ],
-      "ministries": [
-        "churchwide"
-      ],
-      "audiences": [
-        "everyone"
-      ],
-      "resources": [],
-      "event_id": "event-1f1afea0fe9434e0",
-      "activity_aliases": [
-        "Sunday Morning Services: 11:00 AM Service"
-      ],
-      "event_category": "general_event",
-      "event_start": "2027-05-09T11:00:00-04:00",
-      "event_end": "2027-05-09T12:10:00-04:00",
-      "sort_start_utc": "2027-05-09T15:00:00Z",
-      "sort_end_utc": "2027-05-09T16:10:00Z",
-      "display_when": "Sunday, May 9, 2027, 11 AM to 12:10 PM",
-      "all_day": false,
-      "location": "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036",
-      "planning_center_event_instance_id": "187438410",
-      "planning_center_event_time_id": "9127132",
-      "registration_available": false,
-      "knowledge_file": "knowledge/events/generated/2027-05-09-sunday-morning-services-11-00-am-service-9434e0.md",
-      "chronological_rank": 110,
+      "chronological_rank": 107,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28215,7 +28252,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-01-31-sunday-morning-services-9-30-am-service-60da2d.md",
-      "chronological_rank": 41,
+      "chronological_rank": 42,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28288,7 +28325,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-07-sunday-morning-services-9-30-am-service-27d598.md",
-      "chronological_rank": 46,
+      "chronological_rank": 47,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28361,7 +28398,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-14-sunday-morning-services-9-30-am-service-f8a787.md",
-      "chronological_rank": 51,
+      "chronological_rank": 52,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28434,7 +28471,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-21-sunday-morning-services-9-30-am-service-8771ed.md",
-      "chronological_rank": 56,
+      "chronological_rank": 57,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28507,7 +28544,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-02-28-sunday-morning-services-9-30-am-service-baf9ef.md",
-      "chronological_rank": 60,
+      "chronological_rank": 61,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28580,7 +28617,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-07-sunday-morning-services-9-30-am-service-8998da.md",
-      "chronological_rank": 65,
+      "chronological_rank": 66,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28653,7 +28690,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-14-sunday-morning-services-9-30-am-service-50c32f.md",
-      "chronological_rank": 69,
+      "chronological_rank": 70,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28726,7 +28763,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-21-sunday-morning-services-9-30-am-service-eeeced.md",
-      "chronological_rank": 74,
+      "chronological_rank": 75,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28799,7 +28836,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-03-28-sunday-morning-services-9-30-am-service-633acb.md",
-      "chronological_rank": 79,
+      "chronological_rank": 80,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28872,7 +28909,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-04-sunday-morning-services-9-30-am-service-35b152.md",
-      "chronological_rank": 85,
+      "chronological_rank": 86,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -28945,7 +28982,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-11-sunday-morning-services-9-30-am-service-c9e027.md",
-      "chronological_rank": 90,
+      "chronological_rank": 91,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -29018,7 +29055,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-18-sunday-morning-services-9-30-am-service-85ebf7.md",
-      "chronological_rank": 94,
+      "chronological_rank": 95,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -29091,7 +29128,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-04-25-sunday-morning-services-9-30-am-service-b0c5cd.md",
-      "chronological_rank": 100,
+      "chronological_rank": 101,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -29164,7 +29201,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-05-02-sunday-morning-services-9-30-am-service-299f7b.md",
-      "chronological_rank": 105,
+      "chronological_rank": 106,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
@@ -29237,7 +29274,7 @@
       "planning_center_event_time_id": "9127131",
       "registration_available": false,
       "knowledge_file": "knowledge/events/generated/2027-05-09-sunday-morning-services-9-30-am-service-f63869.md",
-      "chronological_rank": 109,
+      "chronological_rank": 110,
       "routine_schedule_occurrence": true,
       "retrieval_exclude_for_intents": [
         "service_times",
