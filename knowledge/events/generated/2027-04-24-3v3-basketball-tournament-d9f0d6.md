@@ -35,15 +35,15 @@ event_start: "2027-04-24T12:00:00-04:00"
 event_end: "2027-04-24T19:00:00-04:00"
 sort_start_utc: "2027-04-24T16:00:00Z"
 sort_end_utc: "2027-04-24T23:00:00Z"
-chronological_rank: 98
-next_for_ministries: []
-next_for_audiences: []
+chronological_rank: 97
+next_for_ministries: ["students"]
+next_for_audiences: ["students"]
 all_day: false
 image_url: "https://registrations-production.s3.amazonaws.com/uploads/event/logo/3763678/medium_image-1784563400067.jpeg"
 location: "Lebanon High School - 1916 Drake Rd\nLebanon, OH 45036"
 planning_center_event_instance_id: "229172206"
 planning_center_event_time_id: "31705455"
-last_generated: 2026-12-12T18:16:24.143433Z
+last_generated: 2026-12-13T07:36:45.713556Z
 ---
 
 # 3V3 Basketball Tournament
