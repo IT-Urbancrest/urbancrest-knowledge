@@ -27,7 +27,7 @@ sort_end_utc: "2026-12-15T17:00:00Z"
 meeting_count_in_window: 53
 planning_center_event_instance_id: "239691739"
 planning_center_event_time_id: "33366261"
-last_generated: 2026-12-14T19:19:41.577664Z
+last_generated: 2026-12-15T15:31:23.242728Z
 ---
 
 # Pursuit - Small Group
