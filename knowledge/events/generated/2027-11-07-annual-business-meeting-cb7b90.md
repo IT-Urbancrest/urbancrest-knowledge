@@ -35,14 +35,14 @@ event_start: "2027-11-07T18:00:00-05:00"
 event_end: "2027-11-07T19:00:00-05:00"
 sort_start_utc: "2027-11-07T23:00:00Z"
 sort_end_utc: "2027-11-08T00:00:00Z"
-chronological_rank: 144
+chronological_rank: 143
 next_for_ministries: []
 next_for_audiences: []
 all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "239717460"
 planning_center_event_time_id: "33373905"
-last_generated: 2026-12-15T15:31:23.242728Z
+last_generated: 2026-12-16T08:35:52.277009Z
 ---
 
 # Annual Business Meeting
