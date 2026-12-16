@@ -1,10 +1,10 @@
 ---
-id: events.live.event-4d2cbf34ce2c23d4
+id: events.live.event-3e2ab0ceca4cc26d
 version: 1.4.3
 status: published
 priority: 50
 title: "Office Closed"
-summary: "Office Closed is scheduled for Thursday, December 31, 2026."
+summary: "Office Closed is scheduled for Thursday, December 31, 2026 through Friday, January 1, 2027."
 category: [events]
 event_category: "general_event"
 intent:
@@ -30,24 +30,24 @@ search_terms:
   - "How do I register for Office Closed?"
 resources:
   - events.live
-event_id: event-4d2cbf34ce2c23d4
+event_id: event-3e2ab0ceca4cc26d
 event_start: "2026-12-31"
-event_end: "2027-01-01"
+event_end: "2027-01-02"
 sort_start_utc: "2026-12-31T05:00:00Z"
-sort_end_utc: "2027-01-01T05:00:00Z"
-chronological_rank: 14
+sort_end_utc: "2027-01-02T05:00:00Z"
+chronological_rank: 13
 next_for_ministries: []
 next_for_audiences: []
 all_day: true
-planning_center_event_instance_id: "243728039"
-planning_center_event_time_id: "34103984"
-last_generated: 2026-12-16T08:35:52.277009Z
+planning_center_event_instance_id: "245855533"
+planning_center_event_time_id: "34499126"
+last_generated: 2026-12-16T19:28:12.704061Z
 ---
 
 # Office Closed
 
-Office Closed is scheduled for Thursday, December 31, 2026.
+Office Closed is scheduled for Thursday, December 31, 2026 through Friday, January 1, 2027.
 
-**When:** Thursday, December 31, 2026
+**When:** Thursday, December 31, 2026 through Friday, January 1, 2027
 
 This information is synchronized automatically from Urbancrest's live calendar.

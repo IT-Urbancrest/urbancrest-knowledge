@@ -1,10 +1,10 @@
 ---
-id: events.live.event-26f79e10111deea7
+id: events.live.event-7ddbeb5be86ed158
 version: 1.4.3
 status: published
 priority: 50
 title: "Office Closed"
-summary: "Office Closed is scheduled for Thursday, December 24, 2026."
+summary: "Office Closed is scheduled for Thursday, December 24, 2026 through Friday, December 25, 2026."
 category: [events]
 event_category: "general_event"
 intent:
@@ -30,24 +30,24 @@ search_terms:
   - "How do I register for Office Closed?"
 resources:
   - events.live
-event_id: event-26f79e10111deea7
+event_id: event-7ddbeb5be86ed158
 event_start: "2026-12-24"
-event_end: "2026-12-25"
+event_end: "2026-12-26"
 sort_start_utc: "2026-12-24T05:00:00Z"
-sort_end_utc: "2026-12-25T05:00:00Z"
-chronological_rank: 10
+sort_end_utc: "2026-12-26T05:00:00Z"
+chronological_rank: 9
 next_for_ministries: []
 next_for_audiences: []
 all_day: true
-planning_center_event_instance_id: "243728189"
-planning_center_event_time_id: "34104021"
-last_generated: 2026-12-16T08:35:52.277009Z
+planning_center_event_instance_id: "245855511"
+planning_center_event_time_id: "34499102"
+last_generated: 2026-12-16T19:28:12.704061Z
 ---
 
 # Office Closed
 
-Office Closed is scheduled for Thursday, December 24, 2026.
+Office Closed is scheduled for Thursday, December 24, 2026 through Friday, December 25, 2026.
 
-**When:** Thursday, December 24, 2026
+**When:** Thursday, December 24, 2026 through Friday, December 25, 2026
 
 This information is synchronized automatically from Urbancrest's live calendar.

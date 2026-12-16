@@ -16,7 +16,7 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-16T08:35:53.069216Z
+last_generated: 2026-12-16T19:28:13.525119Z
 ---
 
 # Upcoming Events
@@ -124,23 +124,13 @@ Lebanon, OH 45036
 
 **Registration:** https://urbancrest.churchcenter.com/registrations/events/4080774/reservations/new
 
-## Sunday Morning Services: 9:30 AM Family Service
-
-**Category:** Churchwide Program
-
-**When:** Sunday, December 20, 2026, 9:30 AM to 10:40 AM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-20-sunday-morning-services-9-30-am-family-service-83d14f.md`
-
 ## Office Closed
 
 **Category:** General Event
 
-**When:** Thursday, December 24, 2026
+**When:** Thursday, December 24, 2026 through Friday, December 25, 2026
 
-Detailed event file: `knowledge/events/generated/2026-12-24-office-closed-1deea7.md`
+Detailed event file: `knowledge/events/generated/2026-12-24-office-closed-6ed158.md`
 
 ## Christmas Eve Service
 
@@ -176,9 +166,9 @@ Detailed event file: `knowledge/events/generated/2026-12-27-sunday-morning-servi
 
 **Category:** General Event
 
-**When:** Thursday, December 31, 2026
+**When:** Thursday, December 31, 2026 through Friday, January 1, 2027
 
-Detailed event file: `knowledge/events/generated/2026-12-31-office-closed-2c23d4.md`
+Detailed event file: `knowledge/events/generated/2026-12-31-office-closed-4cc26d.md`
 
 ## New Year's Day
 
@@ -1093,6 +1083,16 @@ Detailed event file: `knowledge/events/generated/2027-05-12-wednesday-night-dinn
 **When:** Thursday, May 13, 2027, 6 PM to 8 PM
 
 Detailed event file: `knowledge/events/generated/2027-05-13-pickleball-fef5ee.md`
+
+## Sunday Morning Services: 9:30 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, May 16, 2027, 9:30 AM to 10:40 AM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-16-sunday-morning-services-9-30-am-service-aea05d.md`
 
 ## Wednesday Night Dinner
 

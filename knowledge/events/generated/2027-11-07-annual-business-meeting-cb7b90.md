@@ -42,7 +42,7 @@ all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "239717460"
 planning_center_event_time_id: "33373905"
-last_generated: 2026-12-16T08:35:52.277009Z
+last_generated: 2026-12-16T19:28:12.704061Z
 ---
 
 # Annual Business Meeting
