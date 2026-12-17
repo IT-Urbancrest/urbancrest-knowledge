@@ -35,9 +35,9 @@ event_start: "2026-12-18T18:30:00-05:00"
 event_end: "2026-12-18T20:00:00-05:00"
 sort_start_utc: "2026-12-18T23:30:00Z"
 sort_end_utc: "2026-12-19T01:00:00Z"
-chronological_rank: 6
+chronological_rank: 2
 next_for_ministries: ["missions"]
-next_for_audiences: []
+next_for_audiences: ["families"]
 all_day: false
 registration_url: "https://urbancrest.churchcenter.com/registrations/events/4013288"
 image_url: "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1794286800&key=uploads%2Fevent%2Flogo%2F4013288%2Fimage-1794239194185.jpeg&thumb=720x405%23&version=1794239237&signature=3867145ad1aefbfa6d4aa09aa69844b360b9c91010216d101de1e36a1ee893df"
@@ -45,7 +45,7 @@ location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 details_source: "planning_center_calendar_api"
 planning_center_event_instance_id: "243713033"
 planning_center_event_time_id: "34099864"
-last_generated: 2026-12-16T19:28:12.704061Z
+last_generated: 2026-12-17T01:47:07.176427Z
 ---
 
 # Family Christmas Movie Night

@@ -16,57 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-16T19:28:13.525119Z
+last_generated: 2026-12-17T01:47:07.809944Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Monthly Baskets of Hope - Volunteers
-
-**Category:** General Event
-
-**When:** Wednesday, December 16, 2026, 4:30 PM to 6:30 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-16-monthly-baskets-of-hope-volunteers-f08ec6.md`
-
-## Christmas Baskets of Hope Signup 2026
-
-**Category:** Ministry Event
-
-**When:** Wednesday, December 16, 2026, 5:30 PM to 8 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/3976382/reservations/new
-
-Detailed event file: `knowledge/events/generated/2026-12-16-christmas-baskets-of-hope-signup-2026-2077d0.md`
-
-## Wednesday Night Dinner
-
-**Category:** Churchwide Program
-
-**When:** Wednesday, December 16, 2026, 5:30 PM to 6:15 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2026-12-16-wednesday-night-dinner-d35842.md`
-
-## Awana 2026-2027
-
-**Category:** Churchwide Program
-
-**When:** Wednesday, December 16, 2026, 6:15 PM to 7:30 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/3737699/reservations/new
-
-Detailed event file: `knowledge/events/generated/2026-12-16-awana-2026-2027-a96a01.md`
 
 ## Christmas Choir Rehearsal
 
@@ -1094,6 +1050,26 @@ Detailed event file: `knowledge/events/generated/2027-05-13-pickleball-fef5ee.md
 
 Detailed event file: `knowledge/events/generated/2027-05-16-sunday-morning-services-9-30-am-service-aea05d.md`
 
+## Sunday Morning Services: 11:00 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, May 16, 2027, 11 AM to 12:10 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-16-sunday-morning-services-11-00-am-service-69e4d3.md`
+
+## Monthly Baskets of Hope - Volunteers
+
+**Category:** General Event
+
+**When:** Wednesday, May 19, 2027, 4:30 PM to 6:30 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-19-monthly-baskets-of-hope-volunteers-4035c6.md`
+
 ## Wednesday Night Dinner
 
 **Category:** Churchwide Program
@@ -1103,6 +1079,24 @@ Detailed event file: `knowledge/events/generated/2027-05-16-sunday-morning-servi
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-05-19-wednesday-night-dinner-0df29f.md`
+
+## Pickleball
+
+**Category:** General Event
+
+**When:** Thursday, May 20, 2027, 6 PM to 8 PM
+
+Detailed event file: `knowledge/events/generated/2027-05-20-pickleball-08b05f.md`
+
+## Sunday Morning Services: 9:30 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, May 23, 2027, 9:30 AM to 10:40 AM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-23-sunday-morning-services-9-30-am-service-2ba679.md`
 
 ## Wednesday Night Dinner
 

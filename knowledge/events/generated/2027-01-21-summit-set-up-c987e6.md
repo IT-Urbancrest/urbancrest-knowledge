@@ -35,13 +35,13 @@ event_start: "2027-01-21"
 event_end: "2027-01-22"
 sort_start_utc: "2027-01-21T05:00:00Z"
 sort_end_utc: "2027-01-22T05:00:00Z"
-chronological_rank: 29
+chronological_rank: 25
 next_for_ministries: []
 next_for_audiences: []
 all_day: true
 planning_center_event_instance_id: "245128604"
 planning_center_event_time_id: "34362665"
-last_generated: 2026-12-16T19:28:12.704061Z
+last_generated: 2026-12-17T01:47:07.176427Z
 ---
 
 # Summit Set-up
