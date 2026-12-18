@@ -68,6 +68,12 @@ links:
     - what_to_expect
     - first_visit
     priority: 100
+  campus_map:
+    label: View Campus Map
+    url: https://urbancrest.church/campus-map
+    intents:
+    - campus_map
+    priority: 100
   get_involved:
     label: Get Involved
     url: https://urbancrest.church/get-involved
