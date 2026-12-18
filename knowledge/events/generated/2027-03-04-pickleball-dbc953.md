@@ -35,13 +35,13 @@ event_start: "2027-03-04T18:00:00-05:00"
 event_end: "2027-03-04T20:00:00-05:00"
 sort_start_utc: "2027-03-04T23:00:00Z"
 sort_end_utc: "2027-03-05T01:00:00Z"
-chronological_rank: 54
+chronological_rank: 53
 next_for_ministries: []
 next_for_audiences: []
 all_day: false
 planning_center_event_instance_id: "239078208"
 planning_center_event_time_id: "33269493"
-last_generated: 2026-12-17T22:07:06.515632Z
+last_generated: 2026-12-18T05:26:02.073056Z
 ---
 
 # Pickleball
