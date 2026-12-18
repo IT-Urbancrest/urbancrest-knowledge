@@ -1,5 +1,5 @@
 version: 1.5.4
-generated_at: '2026-12-18T12:48:40.246493Z'
+generated_at: '2026-12-18T19:46:07.549940Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api+registrations_api
 api_enrichment:
@@ -5166,19 +5166,19 @@ registrations_api:
   enriched_existing_events: 7
   category_allowlist: []
   category_denylist: []
-  signup_count_received: 18
+  signup_count_received: 17
   relationship_linkage_counts:
-    next_signup_time_relationship_present: 18
+    next_signup_time_relationship_present: 17
     next_signup_time_with_linkage: 9
-    signup_times_relationship_present: 18
-    signup_times_with_linkage: 17
-    signup_location_relationship_present: 18
-    signup_location_with_linkage: 18
-    categories_relationship_present: 18
+    signup_times_relationship_present: 17
+    signup_times_with_linkage: 16
+    signup_location_relationship_present: 17
+    signup_location_with_linkage: 17
+    categories_relationship_present: 17
     categories_with_linkage: 15
-    selection_types_relationship_present: 18
-    selection_types_with_linkage: 18
-  skipped_signup_count: 9
+    selection_types_relationship_present: 17
+    selection_types_with_linkage: 17
+  skipped_signup_count: 8
   skipped_reasons:
-    no_current_or_future_signup_time_within_lookahead: 9
+    no_current_or_future_signup_time_within_lookahead: 8
   page_count: 1
