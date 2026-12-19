@@ -16,25 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-19T00:30:58.255176Z
+last_generated: 2026-12-19T09:15:08.819606Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Family Christmas Movie Night
-
-**Category:** Ministry Event
-
-**When:** Friday, December 18, 2026, 6:30 PM to 8 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/4013288/reservations/new
-
-Detailed event file: `knowledge/events/generated/2026-12-18-family-christmas-movie-night-d92171.md`
 
 ## Christmas Worship Rehearsal
 
@@ -1107,6 +1095,14 @@ Detailed event file: `knowledge/events/generated/2027-05-23-sunday-morning-servi
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-05-26-wednesday-night-dinner-46fce3.md`
+
+## Pickleball
+
+**Category:** General Event
+
+**When:** Thursday, May 27, 2027, 6 PM to 8 PM
+
+Detailed event file: `knowledge/events/generated/2027-05-27-pickleball-dd2832.md`
 
 ## Wednesday Night Dinner
 
