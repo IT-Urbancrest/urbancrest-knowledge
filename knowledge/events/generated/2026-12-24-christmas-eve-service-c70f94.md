@@ -45,7 +45,7 @@ location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 details_source: "planning_center_calendar_api"
 planning_center_event_instance_id: "245073630"
 planning_center_event_time_id: "34352485"
-last_generated: 2026-12-18T19:46:06.729375Z
+last_generated: 2026-12-19T00:30:57.437076Z
 ---
 
 # Christmas Eve Service
