@@ -35,13 +35,13 @@ event_start: "2027-01-24T08:00:00-05:00"
 event_end: "2027-01-24T12:00:00-05:00"
 sort_start_utc: "2027-01-24T13:00:00Z"
 sort_end_utc: "2027-01-24T17:00:00Z"
-chronological_rank: 25
+chronological_rank: 24
 next_for_ministries: ["kids"]
 next_for_audiences: ["children"]
 all_day: false
 planning_center_event_instance_id: "240522926"
 planning_center_event_time_id: "33518569"
-last_generated: 2026-12-20T12:20:01.573001Z
+last_generated: 2026-12-20T19:20:23.406561Z
 ---
 
 # Kid-Min Breakfast

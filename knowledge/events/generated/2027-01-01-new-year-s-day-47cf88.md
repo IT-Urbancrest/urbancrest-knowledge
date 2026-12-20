@@ -35,13 +35,13 @@ event_start: "2027-01-01"
 event_end: "2027-01-02"
 sort_start_utc: "2027-01-01T05:00:00Z"
 sort_end_utc: "2027-01-02T05:00:00Z"
-chronological_rank: 7
+chronological_rank: 6
 next_for_ministries: []
 next_for_audiences: []
 all_day: true
 planning_center_event_instance_id: "243728226"
 planning_center_event_time_id: "34104048"
-last_generated: 2026-12-20T12:20:01.573001Z
+last_generated: 2026-12-20T19:20:23.406561Z
 ---
 
 # New Year's Day

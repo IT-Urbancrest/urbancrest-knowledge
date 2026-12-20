@@ -16,37 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-20T12:20:02.554736Z
+last_generated: 2026-12-20T19:20:24.321307Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Christmas Choir
-
-**Category:** Ministry Event
-
-**When:** Sunday, December 20, 2026, 9:30 AM to 11 AM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/3953731/reservations/new
-
-Detailed event file: `knowledge/events/generated/2026-12-20-christmas-choir-7f0fe3.md`
-
-## Christmas Sunday Service (December 20th)
-
-**Category:** Kids Event
-
-**When:** Sunday, December 20, 2026 at 9:30 AM - 10:45 AM
-
-**Where:** Urbancrest Church - 2634 Drake Road
-Worship Center
-Lebanon, OH 45036
-
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/4080774/reservations/new
 
 ## Office Closed
 
@@ -1104,6 +1080,16 @@ Detailed event file: `knowledge/events/generated/2027-05-27-pickleball-dd2832.md
 
 Detailed event file: `knowledge/events/generated/2027-05-30-sunday-morning-services-9-30-am-service-17e531.md`
 
+## Sunday Morning Services: 11:00 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, May 30, 2027, 11 AM to 12:10 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-05-30-sunday-morning-services-11-00-am-service-147060.md`
+
 ## Wednesday Night Dinner
 
 **Category:** Churchwide Program
@@ -1123,6 +1109,16 @@ Detailed event file: `knowledge/events/generated/2027-06-02-wednesday-night-dinn
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-06-05-men-s-breakfast-456a52.md`
+
+## Sunday Morning Services: 9:30 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, June 6, 2027, 9:30 AM to 10:40 AM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-06-06-sunday-morning-services-9-30-am-service-a4f28d.md`
 
 ## Wednesday Night Dinner
 
