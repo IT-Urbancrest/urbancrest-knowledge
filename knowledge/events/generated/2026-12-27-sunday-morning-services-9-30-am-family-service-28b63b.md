@@ -42,7 +42,7 @@ all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "244919048"
 planning_center_event_time_id: "34317076"
-last_generated: 2026-12-20T19:20:23.406561Z
+last_generated: 2026-12-21T00:24:25.004460Z
 ---
 
 # Sunday Morning Services: 9:30 AM Family Service
