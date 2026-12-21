@@ -1,11 +1,11 @@
 version: 1.4.3
-generated_at: '2026-12-21T10:37:34.583208Z'
+generated_at: '2026-12-21T21:04:38.261575Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api
 api_enrichment:
   enabled: true
-  target_instance_count: 280
-  matched_instance_count: 280
+  target_instance_count: 279
+  matched_instance_count: 279
   page_count: 10
   api_version: '2026-06-22'
 source_of_truth_for_small_group_intents: true
@@ -15,7 +15,7 @@ lookahead_days: 365
 max_series: 100
 max_occurrences_per_series: 12
 group_count: 2
-source_occurrence_count: 102
+source_occurrence_count: 103
 groups:
 - id: group-95131c638f1a4d4c
   source_uids:
@@ -71,6 +71,7 @@ groups:
   - ET-33366261-239691789@resources.planningcenteronline.com
   - ET-33366261-239691790@resources.planningcenteronline.com
   - ET-33366261-239691791@resources.planningcenteronline.com
+  - ET-33366261-239691792@resources.planningcenteronline.com
   title: Pursuit - Small Group
   summary: Bob Woods
   description: Bob Woods
@@ -157,7 +158,7 @@ groups:
     sort_end_utc: '2027-03-09T17:00:00Z'
     display_when: Tuesday, March 9, 2027, 10:30 AM to 12 PM
     all_day: false
-  meeting_count_in_window: 52
+  meeting_count_in_window: 53
   knowledge_file: knowledge/small-groups/generated/pursuit-small-group-1a4d4c.md
 - id: group-d8ef73afd66b61fc
   source_uids:

@@ -24,10 +24,10 @@ next_meeting_start: "2026-12-22T10:30:00-05:00"
 next_meeting_end: "2026-12-22T12:00:00-05:00"
 sort_start_utc: "2026-12-22T15:30:00Z"
 sort_end_utc: "2026-12-22T17:00:00Z"
-meeting_count_in_window: 52
+meeting_count_in_window: 53
 planning_center_event_instance_id: "239691740"
 planning_center_event_time_id: "33366261"
-last_generated: 2026-12-21T10:37:34.583208Z
+last_generated: 2026-12-21T21:04:38.261575Z
 ---
 
 # Pursuit - Small Group
