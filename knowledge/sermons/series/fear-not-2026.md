@@ -1,6 +1,6 @@
 ---
 id: sermons.series.fear_not_2026
-version: 1.0
+version: 1.1
 status: published
 priority: 92
 title: "Fear Not"
@@ -55,15 +55,18 @@ next_steps:
   - action_link.messages
 related:
   - sermons.2026_11_29
-last_updated: '2026-11-30'
+  - sermons.2026_12_06
+  - sermons.2026_12_13
+  - sermons.2026_12_20
+last_updated: '2026-12-21'
 series_id: fear_not_2026
-series_status: current
+series_status: completed
 start_date: '2026-11-29'
 end_date: '2026-12-20'
 authoritative: true
 authoritative_for:
   - sermon_series
-answer_guidance: "Use this record for the Christmas 2026 series, not the earlier series with the same name. Future weeks are planned themes, not summaries of delivered sermons. Use dedicated beliefs articles for official doctrine."
+answer_guidance: "Use this record for the Christmas 2026 series, not the earlier series with the same name. For details on each message, use its individual sermon article. Use dedicated beliefs articles for official doctrine."
 ---
 
 # Fear Not
@@ -78,7 +81,7 @@ Christmas is a season of hope, joy, and celebration, but for many of us, it can 
 
 Throughout the biblical account of Jesus' birth, we encounter people whose lives were interrupted by unexpected news, seemingly impossible circumstances, and uncertain futures. Yet in the midst of their fears, God delivered a reassuring message: Fear not.
 
-In this four-week Christmas series, we explore the stories of Joseph, Mary, Zechariah, and the shepherds, discovering how the truth of Christmas speaks directly into the fears we face today.
+This four-week Christmas series explored the stories of Joseph, Mary, Zechariah, and the shepherds, showing how the truth of Christmas speaks to the fears we face today.
 
 Because Jesus is Emmanuel, God with us, we can trust Him even when we do not understand our circumstances, know what comes next, or see how He is working.
 
@@ -124,7 +127,7 @@ Zechariah's story invites us to consider how we respond to God's promises after 
 Luke 2:8–20  
 *The Fear of the Unexpected*
 
-The shepherds' encounter with the angels reminds us that God's unexpected interruptions can bring good news of great joy.
+The shepherds went from fear to joy when they heard that Jesus had been born. They went to Bethlehem, shared what they had heard, and returned praising God. Their response shows what it can look like to take a step of faith when life changes unexpectedly.
 
 ## Watch the Series
 
