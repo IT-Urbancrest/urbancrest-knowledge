@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "urbancrest-knowledge",
   "repository_version": "1.0.0",
-  "generated_at": "2026-12-23T10:04:14.206704Z",
+  "generated_at": "2026-12-23T19:00:20.610439Z",
   "timezone": "America/New_York",
   "record_count": 522,
   "config": {
@@ -90,7 +90,7 @@
   },
   "freshness": {
     "calendar": {
-      "generated_at": "2026-12-23T10:04:12.930578Z",
+      "generated_at": "2026-12-23T19:00:19.559984Z",
       "max_age_hours": 48,
       "source_path": "registry/events-live.yaml",
       "heartbeat_field": "generated_at",
@@ -98,7 +98,7 @@
       "stale_behavior": "refuse_current_details_and_link_to_authoritative_destination"
     },
     "small_groups": {
-      "generated_at": "2026-12-23T10:04:11.867511Z",
+      "generated_at": "2026-12-23T19:00:18.716698Z",
       "max_age_hours": 48,
       "source_path": "registry/small-groups-live.yaml",
       "heartbeat_field": "generated_at",
@@ -17913,8 +17913,8 @@
       "record_type": "event",
       "path": "knowledge/events/generated/2026-12-24-christmas-eve-service-c70f94.md",
       "title": "Christmas Eve Service",
-      "summary": "Join us at Urbancrest Church on December 24 at 5:00 PM for our Christmas Eve candlelight service. We’ll gather to celebrate the birth of Jesus and remember the hope He brings. Whether Christmas Eve at Urbancrest is a tradition for you or this is your first time with us, we’d...",
-      "content": "Join us at Urbancrest Church on December 24 at 5:00 PM for our Christmas Eve candlelight service. We’ll gather to celebrate the birth of Jesus and remember the hope He brings. Whether Christmas Eve at Urbancrest is a tradition for you or this is your first time with us, we’d love to spend the evening with you.\nRegister: https://urbancrest.churchcenter.com/registrations/events/4080744\n\nDetails:\nJoin us at Urbancrest Church on December 24 at 5:00 PM for our Christmas Eve candlelight service. We’ll gather to celebrate the birth of Jesus and remember the hope He brings. Whether Christmas Eve at Urbancrest is a tradition for you or this is your first time with us, we’d love to spend the evening with you.\n\nRegistration is open.",
+      "summary": "Join us in-person or online at Urbancrest Church on December 24 at 5:00 PM for our Christmas Eve candlelight service. We’ll gather to celebrate the birth of Jesus and remember the hope He brings. Whether Christmas Eve at Urbancrest is a tradition for you or this is your first...",
+      "content": "Join us in-person or online at Urbancrest Church on December 24 at 5:00 PM for our Christmas Eve candlelight service. We’ll gather to celebrate the birth of Jesus and remember the hope He brings. Whether Christmas Eve at Urbancrest is a tradition for you or this is your first time with us, we’d love to spend the evening with you.\n\nWatch at urbancrest.church/messages ( https://urbancrest.church/messages ), on Facebook ( https://www.facebook.com/urbancrestchurch ), or on YouTube ( https://www.youtube.com/@urbancrestchurch )\nRegister: https://urbancrest.churchcenter.com/registrations/events/4080744\n\nDetails:\nJoin us in-person or online at Urbancrest Church on December 24 at 5:00 PM for our Christmas Eve candlelight service. We’ll gather to celebrate the birth of Jesus and remember the hope He brings. Whether Christmas Eve at Urbancrest is a tradition for you or this is your first time with us, we’d love to spend the evening with you.\n\nWatch at urbancrest.church/messages , on Facebook , or on YouTube\n\nRegistration is open.",
       "priority": 80,
       "category": [
         "events",
@@ -17977,7 +17977,7 @@
         "latitude": "39.4747445",
         "longitude": "-84.1792958"
       },
-      "details": "Join us at Urbancrest Church on December 24 at 5:00 PM for our Christmas Eve candlelight service. We’ll gather to celebrate the birth of Jesus and remember the hope He brings. Whether Christmas Eve at Urbancrest is a tradition for you or this is your first time with us, we’d love to spend the evening with you.\n\nRegistration is open.",
+      "details": "Join us in-person or online at Urbancrest Church on December 24 at 5:00 PM for our Christmas Eve candlelight service. We’ll gather to celebrate the birth of Jesus and remember the hope He brings. Whether Christmas Eve at Urbancrest is a tradition for you or this is your first time with us, we’d love to spend the evening with you.\n\nWatch at urbancrest.church/messages , on Facebook , or on YouTube\n\nRegistration is open.",
       "details_source": "planning_center_registrations_api",
       "planning_center_event_instance_id": "245073630",
       "planning_center_event_time_id": "34352485",
@@ -18008,7 +18008,8 @@
         "planning_center_calendar_api",
         "planning_center_registrations_api"
       ],
-      "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1796835600&key=uploads%2Fevent%2Flogo%2F4080744%2Fimage-1796762364642.jpeg&thumb=720x405%23&version=1796762730&signature=73181dc65bbce10b6cba3dd6f2e67ab148c8820062bba9a42caa6e0fe9d7cd89",
+      "info_url": "https://urbancrest.church/messages",
+      "image_url": "https://images.planningcenterusercontent.com/v1/transform?bucket=registrations-production&expires_at=1798131600&key=uploads%2Fevent%2Flogo%2F4080744%2Fimage-1796762364642.jpeg&thumb=720x405%23&version=1798046463&signature=1ec49c49ba676968f9bc905622a37ca48ed64b24e170c3eaee700c78b9cbb930",
       "knowledge_file": "knowledge/events/generated/2026-12-24-christmas-eve-service-c70f94.md",
       "chronological_rank": 2,
       "routine_schedule_occurrence": false
