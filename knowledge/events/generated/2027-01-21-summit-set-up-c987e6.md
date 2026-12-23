@@ -41,7 +41,7 @@ next_for_audiences: []
 all_day: true
 planning_center_event_instance_id: "245128604"
 planning_center_event_time_id: "34362665"
-last_generated: 2026-12-22T19:20:49.371799Z
+last_generated: 2026-12-23T01:25:13.656702Z
 ---
 
 # Summit Set-up
