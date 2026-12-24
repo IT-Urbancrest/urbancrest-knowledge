@@ -16,7 +16,7 @@ tags: [small_groups, groups, calendar, recurring]
 resources:
   - small_groups.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-23T19:00:18.716698Z
+last_generated: 2026-12-24T01:29:30.159277Z
 ---
 
 # Upcoming Small Groups
