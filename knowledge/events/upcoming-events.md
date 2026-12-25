@@ -16,7 +16,7 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-24T18:45:18.381207Z
+last_generated: 2026-12-25T01:20:57.095151Z
 ---
 
 # Upcoming Events
@@ -31,18 +31,6 @@ Events are listed in ascending chronological order.
 **When:** Thursday, December 24, 2026 through Friday, December 25, 2026
 
 Detailed event file: `knowledge/events/generated/2026-12-24-office-closed-6ed158.md`
-
-## Christmas Eve Service
-
-**Category:** General Event
-
-**When:** Thursday, December 24, 2026, 5 PM to 6 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-**Registration:** https://urbancrest.churchcenter.com/registrations/events/4080744/reservations/new
-
-Detailed event file: `knowledge/events/generated/2026-12-24-christmas-eve-service-c70f94.md`
 
 ## Christmas
 
@@ -1109,6 +1097,16 @@ Detailed event file: `knowledge/events/generated/2027-06-02-wednesday-night-dinn
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-06-05-men-s-breakfast-456a52.md`
+
+## Sunday Morning Services: 9:30 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, June 6, 2027, 9:30 AM to 10:40 AM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-06-06-sunday-morning-services-9-30-am-service-a4f28d.md`
 
 ## Wednesday Night Dinner
 
