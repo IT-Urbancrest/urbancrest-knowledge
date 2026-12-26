@@ -16,29 +16,13 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-26T01:12:16.281235Z
+last_generated: 2026-12-26T10:02:18.915678Z
 ---
 
 # Upcoming Events
 
 This index combines Urbancrest's live calendar with public Planning Center Registrations events.
 Events are listed in ascending chronological order.
-
-## Office Closed
-
-**Category:** General Event
-
-**When:** Thursday, December 24, 2026 through Friday, December 25, 2026
-
-Detailed event file: `knowledge/events/generated/2026-12-24-office-closed-6ed158.md`
-
-## Christmas
-
-**Category:** General Event
-
-**When:** Friday, December 25, 2026
-
-Detailed event file: `knowledge/events/generated/2026-12-25-christmas-e8c340.md`
 
 ## Sunday Morning Services: 9:30 AM Family Service
 
@@ -1108,6 +1092,16 @@ Detailed event file: `knowledge/events/generated/2027-06-05-men-s-breakfast-456a
 
 Detailed event file: `knowledge/events/generated/2027-06-06-sunday-morning-services-9-30-am-service-a4f28d.md`
 
+## Sunday Morning Services: 11:00 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, June 6, 2027, 11 AM to 12:10 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-06-06-sunday-morning-services-11-00-am-service-e4a4da.md`
+
 ## Wednesday Night Dinner
 
 **Category:** Churchwide Program
@@ -1117,6 +1111,16 @@ Detailed event file: `knowledge/events/generated/2027-06-06-sunday-morning-servi
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-06-09-wednesday-night-dinner-764b7d.md`
+
+## Sunday Morning Services: 9:30 AM Service
+
+**Category:** General Event
+
+**When:** Sunday, June 13, 2027, 9:30 AM to 10:40 AM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-06-13-sunday-morning-services-9-30-am-service-496036.md`
 
 ## Wednesday Night Dinner
 

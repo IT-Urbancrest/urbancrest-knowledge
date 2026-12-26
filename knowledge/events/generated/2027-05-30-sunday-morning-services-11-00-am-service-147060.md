@@ -35,14 +35,14 @@ event_start: "2027-05-30T11:00:00-04:00"
 event_end: "2027-05-30T12:10:00-04:00"
 sort_start_utc: "2027-05-30T15:00:00Z"
 sort_end_utc: "2027-05-30T16:10:00Z"
-chronological_rank: 109
+chronological_rank: 107
 next_for_ministries: []
 next_for_audiences: []
 all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "189178218"
 planning_center_event_time_id: "9127132"
-last_generated: 2026-12-26T01:12:15.436517Z
+last_generated: 2026-12-26T10:02:18.095826Z
 ---
 
 # Sunday Morning Services: 11:00 AM Service
