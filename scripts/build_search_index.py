@@ -240,6 +240,7 @@ def markdown_records() -> list[dict[str, Any]]:
             "open_role": metadata.get("open_role"),
             "review_trigger": metadata.get("review_trigger"),
             "answer_guidance": metadata.get("answer_guidance"),
+            "retirement_date": str(metadata.get("retirement_date")) if metadata.get("retirement_date") is not None else None,
             "confidence": metadata.get("confidence"),
             "authoritative": metadata.get("authoritative"),
             "authoritative_for": as_list(metadata.get("authoritative_for")),
