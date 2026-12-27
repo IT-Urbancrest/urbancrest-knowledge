@@ -33,6 +33,6 @@ Every record includes:
 - `audiences`
 - `resources`
 
-Specialized records may also include fields such as `staff_key`, `action_key`, `sort_start_utc`, `sort_end_utc`, `event_start`, `event_end`, `next_meeting`, `registration_url`, and `knowledge_file`.
+Specialized records may also include fields such as `staff_key`, `action_key`, `sort_start_utc`, `sort_end_utc`, `event_start`, `event_end`, `next_meeting`, `registration_url`, and `knowledge_file`, and `retirement_date` (ISO local calendar date for an explicitly confirmed retirement).
 
 The Base44 runtime should search this compiled file and send only the best matching records to the language model.

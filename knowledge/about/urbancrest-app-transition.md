@@ -1,10 +1,10 @@
 ---
 id: about.urbancrest_app_transition
-version: "1.1"
+version: "1.2"
 status: published
 priority: 100
 title: "What’s replacing the Urbancrest App?"
-summary: "The Urbancrest mobile app, Urbancrest Roku Channel, and Urbancrest Apple TV app are being retired. Use urbancrest.church and Church Center on phones or computers, and the YouTube app to watch on your TV. Giving, check-in, and event signups in Church Center are unchanged."
+summary: "January 8, 2027 is the confirmed retirement date for the Urbancrest mobile app, Urbancrest Roku Channel, and Urbancrest Apple TV app. Use urbancrest.church and Church Center on phones or computers, and the YouTube app to watch on your TV. Giving, check-in, and event signups in Church Center are unchanged."
 category: [about]
 intent:
   primary: visitor_info
@@ -49,15 +49,16 @@ resources:
   - action_link.facebook
 next_steps: []
 related: [about.livestream]
-last_updated: "2026-12-07"
+last_updated: "2026-12-27"
+retirement_date: "2027-01-08"
 authoritative: true
 authoritative_for: [urbancrest_app_transition]
-answer_guidance: "Retirement covers all three old Urbancrest apps. For Roku, Apple TV, or smart TV, direct people to the YouTube app, Urbancrest Church or @urbancrestchurch, then Live. YouTube, Facebook, and urbancrest.church/messages remain options. Giving, check-in, and event signups already use Church Center, not Subsplash; do not imply that people must migrate their account, gifts, or registrations. No retirement date is listed in this article; if asked when it will stop working, say you don’t have a confirmed date, and give the replacement options. Say the apps are being retired, not that they already stopped working. Do not say the archive migration is complete. For Church Center questions, give https://urbancrest.churchcenter.com/home rather than the general Events link. Use visible Urbancrest site paths for Messages, Follow Along, and Events."
+answer_guidance: "Retirement covers all three old Urbancrest apps. For Roku, Apple TV, or smart TV, direct people to the YouTube app, Urbancrest Church or @urbancrestchurch, then Live. YouTube, Facebook, and urbancrest.church/messages remain options. Giving, check-in, and event signups already use Church Center, not Subsplash; do not imply that people must migrate their account, gifts, or registrations. The confirmed retirement date is January 8, 2027. Before that date, say the apps are being retired on January 8, 2027; afterward, describe the retirement as past. Do not claim a specific shutdown time. Do not say the archive migration is complete. For Church Center questions, give https://urbancrest.churchcenter.com/home rather than the general Events link. Use visible Urbancrest site paths for Messages, Follow Along, and Events."
 ---
 
 # What’s replacing the Urbancrest App?
 
-Urbancrest Church is retiring the Urbancrest mobile app, the Urbancrest Roku Channel, and the Urbancrest Apple TV app. The things you used the mobile app for are still available on the Urbancrest website or in Church Center.
+**January 8, 2027** is the confirmed retirement date for the Urbancrest mobile app, the Urbancrest Roku Channel, and the Urbancrest Apple TV app. The things you used the mobile app for are still available on the Urbancrest website or in Church Center.
 
 - **On a phone or computer:** Go to [urbancrest.church/messages](https://urbancrest.church/messages) to watch live or find a past sermon, [urbancrest.church/follow-along](https://urbancrest.church/follow-along) for sermon notes, and [urbancrest.church/events](https://urbancrest.church/events) to see what’s coming up.
 - **On a TV:** Open the YouTube app on your Roku, Apple TV, or smart TV. Search for **Urbancrest Church** or **@urbancrestchurch** and select **Live** for current and past livestreams. You can still watch the Sunday 9:30 AM service on [YouTube](https://www.youtube.com/@urbancrestchurch), Facebook, or [urbancrest.church/messages](https://urbancrest.church/messages).
