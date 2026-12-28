@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "urbancrest-knowledge",
   "repository_version": "1.0.0",
-  "generated_at": "2026-12-28T11:33:47.247552Z",
+  "generated_at": "2026-12-28T16:41:04.646916Z",
   "timezone": "America/New_York",
   "record_count": 522,
   "config": {
@@ -8867,8 +8867,8 @@
       "record_type": "knowledge",
       "path": "knowledge/about/urbancrest-app-transition.md",
       "title": "What’s replacing the Urbancrest App?",
-      "summary": "January 8, 2027 is the confirmed retirement date for the Urbancrest mobile app, Urbancrest Roku Channel, and Urbancrest Apple TV app. Use urbancrest.church and Church Center on phones or computers, and the YouTube app to watch on your TV. Giving, check-in, and event signups in Church Center are unchanged.",
-      "content": "# What’s replacing the Urbancrest App?\n\n**January 8, 2027** is the confirmed retirement date for the Urbancrest mobile app, the Urbancrest Roku Channel, and the Urbancrest Apple TV app. The things you used the mobile app for are still available on the Urbancrest website or in Church Center.\n\n- **On a phone or computer:** Go to [urbancrest.church/messages](https://urbancrest.church/messages) to watch live or find a past sermon, [urbancrest.church/follow-along](https://urbancrest.church/follow-along) for sermon notes, and [urbancrest.church/events](https://urbancrest.church/events) to see what’s coming up.\n- **On a TV:** Open the YouTube app on your Roku, Apple TV, or smart TV. Search for **Urbancrest Church** or **@urbancrestchurch** and select **Live** for current and past livestreams. You can still watch the Sunday 9:30 AM service on [YouTube](https://www.youtube.com/@urbancrestchurch), Facebook, or [urbancrest.church/messages](https://urbancrest.church/messages).\n- **Giving, check-in, and event signups:** Keep using [Church Center](https://urbancrest.churchcenter.com/home) in the app or in your browser. These services were already in Church Center, not Subsplash. Your account, recurring gifts, and existing registrations aren’t affected.\n\nIf you need help finding a message or watching on your TV, call the church office at 513-932-4405.",
+      "summary": "January 8, 2027 is the confirmed retirement date for the Urbancrest mobile app, Urbancrest Roku Channel, and Urbancrest Apple TV app. Use urbancrest.church and Church Center on phones or computers, and the YouTube app to watch on your TV. Giving, check-in, and event signups in Church Center are unchanged. Visit https://urbancrest.church/app-transition for links and help.",
+      "content": "# What’s replacing the Urbancrest App?\n\n**January 8, 2027** is the confirmed retirement date for the Urbancrest mobile app, the Urbancrest Roku Channel, and the Urbancrest Apple TV app. The things you used the mobile app for are still available on the Urbancrest website or in Church Center. Visit [urbancrest.church/app-transition](https://urbancrest.church/app-transition) for all the links and information you need to stay connected.\n\n- **On a phone or computer:** Go to [urbancrest.church/messages](https://urbancrest.church/messages) to watch live or find a past sermon, [urbancrest.church/follow-along](https://urbancrest.church/follow-along) for sermon notes, and [urbancrest.church/events](https://urbancrest.church/events) to see what’s coming up.\n- **On a TV:** Open the YouTube app on your Roku, Apple TV, or smart TV. Search for **Urbancrest Church** or **@urbancrestchurch** and select **Live** for current and past livestreams. You can still watch the Sunday 9:30 AM service on [YouTube](https://www.youtube.com/@urbancrestchurch), Facebook, or [urbancrest.church/messages](https://urbancrest.church/messages).\n- **Giving, check-in, and event signups:** Keep using [Church Center](https://urbancrest.churchcenter.com/home) in the app or in your browser. These services were already in Church Center, not Subsplash. Your account, recurring gifts, and existing registrations aren’t affected.\n\nIf you need help finding a message or watching on your TV, call the church office at 513-932-4405.",
       "priority": 100,
       "category": [
         "about"
@@ -8923,6 +8923,7 @@
         "member"
       ],
       "resources": [
+        "https://urbancrest.church/app-transition",
         "action_link.messages",
         "https://urbancrest.church/follow-along",
         "action_link.events",
@@ -8931,7 +8932,7 @@
         "action_link.facebook"
       ],
       "status": "published",
-      "answer_guidance": "Retirement covers all three old Urbancrest apps. For Roku, Apple TV, or smart TV, direct people to the YouTube app, Urbancrest Church or @urbancrestchurch, then Live. YouTube, Facebook, and urbancrest.church/messages remain options. Giving, check-in, and event signups already use Church Center, not Subsplash; do not imply that people must migrate their account, gifts, or registrations. The confirmed retirement date is January 8, 2027. Before that date, say the apps are being retired on January 8, 2027; afterward, describe the retirement as past. Do not claim a specific shutdown time. Do not say the archive migration is complete. For Church Center questions, give https://urbancrest.churchcenter.com/home rather than the general Events link. Use visible Urbancrest site paths for Messages, Follow Along, and Events.",
+      "answer_guidance": "Retirement covers all three old Urbancrest apps. For Roku, Apple TV, or smart TV, direct people to the YouTube app, Urbancrest Church or @urbancrestchurch, then Live. YouTube, Facebook, and urbancrest.church/messages remain options. Giving, check-in, and event signups already use Church Center, not Subsplash; do not imply that people must migrate their account, gifts, or registrations. The confirmed retirement date is January 8, 2027. Before that date, say the apps are being retired on January 8, 2027; afterward, describe the retirement as past. Do not claim a specific shutdown time. Do not say the archive migration is complete. For Church Center questions, give https://urbancrest.churchcenter.com/home rather than the general Events link. Use visible Urbancrest site paths for Messages, Follow Along, and Events. Include https://urbancrest.church/app-transition as the main resource for the retirement notice and all replacement options.",
       "retirement_date": "2027-01-08",
       "confidence": "high",
       "authoritative": true,
