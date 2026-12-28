@@ -1,5 +1,5 @@
 version: 1.5.4
-generated_at: '2026-12-28T11:33:46.374304Z'
+generated_at: '2026-12-28T22:29:52.939967Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api+registrations_api
 api_enrichment:
@@ -100,7 +100,7 @@ events:
 - id: event-c51ec25d112e7a40
   uid: ET-9127131-175628418@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-03T09:30:00-05:00'
   end: '2027-01-03T10:40:00-05:00'
   sort_start_utc: '2027-01-03T14:30:00Z'
@@ -108,8 +108,8 @@ events:
   display_when: Sunday, January 3, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '175628418'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -127,7 +127,7 @@ events:
 - id: event-f8245a05399b4cbb
   uid: ET-9127132-175628418@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-03T11:00:00-05:00'
   end: '2027-01-03T12:10:00-05:00'
   sort_start_utc: '2027-01-03T16:00:00Z'
@@ -135,8 +135,8 @@ events:
   display_when: Sunday, January 3, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '175628418'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -163,17 +163,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122724'
   planning_center_event_time_id: '31870601'
@@ -218,7 +242,7 @@ events:
 - id: event-13e951b12e0c0f91
   uid: ET-9127131-176633358@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-10T09:30:00-05:00'
   end: '2027-01-10T10:40:00-05:00'
   sort_start_utc: '2027-01-10T14:30:00Z'
@@ -226,8 +250,8 @@ events:
   display_when: Sunday, January 10, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '176633358'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -245,7 +269,7 @@ events:
 - id: event-8ce7cdb25e73fa11
   uid: ET-9127132-176633358@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-10T11:00:00-05:00'
   end: '2027-01-10T12:10:00-05:00'
   sort_start_utc: '2027-01-10T16:00:00Z'
@@ -253,8 +277,8 @@ events:
   display_when: Sunday, January 10, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '176633358'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -281,17 +305,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122725'
   planning_center_event_time_id: '31870601'
@@ -429,7 +477,7 @@ events:
 - id: event-d5c0f7f0982f9d83
   uid: ET-9127131-177521381@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-17T09:30:00-05:00'
   end: '2027-01-17T10:40:00-05:00'
   sort_start_utc: '2027-01-17T14:30:00Z'
@@ -437,8 +485,8 @@ events:
   display_when: Sunday, January 17, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '177521381'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -456,7 +504,7 @@ events:
 - id: event-1172ad7814f8161b
   uid: ET-9127132-177521381@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-17T11:00:00-05:00'
   end: '2027-01-17T12:10:00-05:00'
   sort_start_utc: '2027-01-17T16:00:00Z'
@@ -464,8 +512,8 @@ events:
   display_when: Sunday, January 17, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '177521381'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -521,17 +569,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122726'
   planning_center_event_time_id: '31870601'
@@ -724,7 +796,7 @@ events:
 - id: event-7512e85b88aa02da
   uid: ET-9127131-178227939@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-24T09:30:00-05:00'
   end: '2027-01-24T10:40:00-05:00'
   sort_start_utc: '2027-01-24T14:30:00Z'
@@ -732,8 +804,8 @@ events:
   display_when: Sunday, January 24, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '178227939'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -751,7 +823,7 @@ events:
 - id: event-e1e1c322bf8af7a9
   uid: ET-9127132-178227939@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-24T11:00:00-05:00'
   end: '2027-01-24T12:10:00-05:00'
   sort_start_utc: '2027-01-24T16:00:00Z'
@@ -759,8 +831,8 @@ events:
   display_when: Sunday, January 24, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '178227939'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -787,17 +859,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122727'
   planning_center_event_time_id: '31870601'
@@ -912,7 +1008,7 @@ events:
 - id: event-3c9f79564660da2d
   uid: ET-9127131-178993062@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-31T09:30:00-05:00'
   end: '2027-01-31T10:40:00-05:00'
   sort_start_utc: '2027-01-31T14:30:00Z'
@@ -920,8 +1016,8 @@ events:
   display_when: Sunday, January 31, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '178993062'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -939,7 +1035,7 @@ events:
 - id: event-40df3dfd64113011
   uid: ET-9127132-178993062@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-01-31T11:00:00-05:00'
   end: '2027-01-31T12:10:00-05:00'
   sort_start_utc: '2027-01-31T16:00:00Z'
@@ -947,8 +1043,8 @@ events:
   display_when: Sunday, January 31, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '178993062'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -975,17 +1071,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122728'
   planning_center_event_time_id: '31870601'
@@ -1058,7 +1178,7 @@ events:
 - id: event-9245959a1a27d598
   uid: ET-9127131-179714951@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-02-07T09:30:00-05:00'
   end: '2027-02-07T10:40:00-05:00'
   sort_start_utc: '2027-02-07T14:30:00Z'
@@ -1066,8 +1186,8 @@ events:
   display_when: Sunday, February 7, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '179714951'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -1085,7 +1205,7 @@ events:
 - id: event-80cddbc045281dc7
   uid: ET-9127132-179714951@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-02-07T11:00:00-05:00'
   end: '2027-02-07T12:10:00-05:00'
   sort_start_utc: '2027-02-07T16:00:00Z'
@@ -1093,8 +1213,8 @@ events:
   display_when: Sunday, February 7, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '179714951'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -1121,17 +1241,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122729'
   planning_center_event_time_id: '31870601'
@@ -1201,7 +1345,7 @@ events:
 - id: event-7f32cce953f8a787
   uid: ET-9127131-180379779@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-02-14T09:30:00-05:00'
   end: '2027-02-14T10:40:00-05:00'
   sort_start_utc: '2027-02-14T14:30:00Z'
@@ -1209,8 +1353,8 @@ events:
   display_when: Sunday, February 14, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '180379779'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -1228,7 +1372,7 @@ events:
 - id: event-493a661b5e77215c
   uid: ET-9127132-180379779@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-02-14T11:00:00-05:00'
   end: '2027-02-14T12:10:00-05:00'
   sort_start_utc: '2027-02-14T16:00:00Z'
@@ -1236,8 +1380,8 @@ events:
   display_when: Sunday, February 14, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '180379779'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -1291,17 +1435,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122730'
   planning_center_event_time_id: '31870601'
@@ -1346,7 +1514,7 @@ events:
 - id: event-b11ad1db558771ed
   uid: ET-9127131-181029215@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-02-21T09:30:00-05:00'
   end: '2027-02-21T10:40:00-05:00'
   sort_start_utc: '2027-02-21T14:30:00Z'
@@ -1354,8 +1522,8 @@ events:
   display_when: Sunday, February 21, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '181029215'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -1373,7 +1541,7 @@ events:
 - id: event-ebebc23210d9642b
   uid: ET-9127132-181029215@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-02-21T11:00:00-05:00'
   end: '2027-02-21T12:10:00-05:00'
   sort_start_utc: '2027-02-21T16:00:00Z'
@@ -1381,8 +1549,8 @@ events:
   display_when: Sunday, February 21, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '181029215'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -1409,17 +1577,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122731'
   planning_center_event_time_id: '31870601'
@@ -1464,7 +1656,7 @@ events:
 - id: event-20f969f770baf9ef
   uid: ET-9127131-181712614@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-02-28T09:30:00-05:00'
   end: '2027-02-28T10:40:00-05:00'
   sort_start_utc: '2027-02-28T14:30:00Z'
@@ -1472,8 +1664,8 @@ events:
   display_when: Sunday, February 28, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '181712614'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -1491,7 +1683,7 @@ events:
 - id: event-9c5ca13356a03c95
   uid: ET-9127132-181712614@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-02-28T11:00:00-05:00'
   end: '2027-02-28T12:10:00-05:00'
   sort_start_utc: '2027-02-28T16:00:00Z'
@@ -1499,8 +1691,8 @@ events:
   display_when: Sunday, February 28, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '181712614'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -1527,17 +1719,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122732'
   planning_center_event_time_id: '31870601'
@@ -1610,7 +1826,7 @@ events:
 - id: event-a000b91a438998da
   uid: ET-9127131-182308661@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-03-07T09:30:00-05:00'
   end: '2027-03-07T10:40:00-05:00'
   sort_start_utc: '2027-03-07T14:30:00Z'
@@ -1618,8 +1834,8 @@ events:
   display_when: Sunday, March 7, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '182308661'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -1637,7 +1853,7 @@ events:
 - id: event-3f49f804aa5c5096
   uid: ET-9127132-182308661@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-03-07T11:00:00-05:00'
   end: '2027-03-07T12:10:00-05:00'
   sort_start_utc: '2027-03-07T16:00:00Z'
@@ -1645,8 +1861,8 @@ events:
   display_when: Sunday, March 7, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '182308661'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -1673,17 +1889,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122733'
   planning_center_event_time_id: '31870601'
@@ -1728,7 +1968,7 @@ events:
 - id: event-c9e9315d0850c32f
   uid: ET-9127131-182961871@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-03-14T09:30:00-04:00'
   end: '2027-03-14T10:40:00-04:00'
   sort_start_utc: '2027-03-14T13:30:00Z'
@@ -1736,8 +1976,8 @@ events:
   display_when: Sunday, March 14, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '182961871'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -1755,7 +1995,7 @@ events:
 - id: event-8d702125d3dc5658
   uid: ET-9127132-182961871@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-03-14T11:00:00-04:00'
   end: '2027-03-14T12:10:00-04:00'
   sort_start_utc: '2027-03-14T15:00:00Z'
@@ -1763,8 +2003,8 @@ events:
   display_when: Sunday, March 14, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '182961871'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -1818,17 +2058,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122734'
   planning_center_event_time_id: '31870601'
@@ -1873,7 +2137,7 @@ events:
 - id: event-dd834c31d9eeeced
   uid: ET-9127131-183553242@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-03-21T09:30:00-04:00'
   end: '2027-03-21T10:40:00-04:00'
   sort_start_utc: '2027-03-21T13:30:00Z'
@@ -1881,8 +2145,8 @@ events:
   display_when: Sunday, March 21, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '183553242'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -1900,7 +2164,7 @@ events:
 - id: event-9381cc59afcda776
   uid: ET-9127132-183553242@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-03-21T11:00:00-04:00'
   end: '2027-03-21T12:10:00-04:00'
   sort_start_utc: '2027-03-21T15:00:00Z'
@@ -1908,8 +2172,8 @@ events:
   display_when: Sunday, March 21, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '183553242'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -1936,17 +2200,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122735'
   planning_center_event_time_id: '31870601'
@@ -2019,7 +2307,7 @@ events:
 - id: event-acfbcb89b5633acb
   uid: ET-9127131-184127575@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-03-28T09:30:00-04:00'
   end: '2027-03-28T10:40:00-04:00'
   sort_start_utc: '2027-03-28T13:30:00Z'
@@ -2027,8 +2315,8 @@ events:
   display_when: Sunday, March 28, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '184127575'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -2046,7 +2334,7 @@ events:
 - id: event-1a678a2a2838a6f5
   uid: ET-9127132-184127575@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-03-28T11:00:00-04:00'
   end: '2027-03-28T12:10:00-04:00'
   sort_start_utc: '2027-03-28T15:00:00Z'
@@ -2054,8 +2342,8 @@ events:
   display_when: Sunday, March 28, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '184127575'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -2082,17 +2370,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122736'
   planning_center_event_time_id: '31870601'
@@ -2190,7 +2502,7 @@ events:
 - id: event-222273885b35b152
   uid: ET-9127131-184709693@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-04-04T09:30:00-04:00'
   end: '2027-04-04T10:40:00-04:00'
   sort_start_utc: '2027-04-04T13:30:00Z'
@@ -2198,8 +2510,8 @@ events:
   display_when: Sunday, April 4, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '184709693'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -2217,7 +2529,7 @@ events:
 - id: event-8e5f59ce44c48865
   uid: ET-9127132-184709693@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-04-04T11:00:00-04:00'
   end: '2027-04-04T12:10:00-04:00'
   sort_start_utc: '2027-04-04T15:00:00Z'
@@ -2225,8 +2537,8 @@ events:
   display_when: Sunday, April 4, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '184709693'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -2280,17 +2592,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122737'
   planning_center_event_time_id: '31870601'
@@ -2335,7 +2671,7 @@ events:
 - id: event-87acf1cfecc9e027
   uid: ET-9127131-185242406@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-04-11T09:30:00-04:00'
   end: '2027-04-11T10:40:00-04:00'
   sort_start_utc: '2027-04-11T13:30:00Z'
@@ -2343,8 +2679,8 @@ events:
   display_when: Sunday, April 11, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '185242406'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -2362,7 +2698,7 @@ events:
 - id: event-a3f8e2c7742e823d
   uid: ET-9127132-185242406@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-04-11T11:00:00-04:00'
   end: '2027-04-11T12:10:00-04:00'
   sort_start_utc: '2027-04-11T15:00:00Z'
@@ -2370,8 +2706,8 @@ events:
   display_when: Sunday, April 11, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '185242406'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -2398,17 +2734,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122738'
   planning_center_event_time_id: '31870601'
@@ -2453,7 +2813,7 @@ events:
 - id: event-c9be2afca785ebf7
   uid: ET-9127131-185783916@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-04-18T09:30:00-04:00'
   end: '2027-04-18T10:40:00-04:00'
   sort_start_utc: '2027-04-18T13:30:00Z'
@@ -2461,8 +2821,8 @@ events:
   display_when: Sunday, April 18, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '185783916'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -2480,7 +2840,7 @@ events:
 - id: event-2c7929ef967c364a
   uid: ET-9127132-185783916@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-04-18T11:00:00-04:00'
   end: '2027-04-18T12:10:00-04:00'
   sort_start_utc: '2027-04-18T15:00:00Z'
@@ -2488,8 +2848,8 @@ events:
   display_when: Sunday, April 18, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '185783916'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -2543,17 +2903,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122739'
   planning_center_event_time_id: '31870601'
@@ -2671,7 +3055,7 @@ events:
 - id: event-46238cc66ab0c5cd
   uid: ET-9127131-186242941@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-04-25T09:30:00-04:00'
   end: '2027-04-25T10:40:00-04:00'
   sort_start_utc: '2027-04-25T13:30:00Z'
@@ -2679,8 +3063,8 @@ events:
   display_when: Sunday, April 25, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '186242941'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -2698,7 +3082,7 @@ events:
 - id: event-cd215304e97647e1
   uid: ET-9127132-186242941@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-04-25T11:00:00-04:00'
   end: '2027-04-25T12:10:00-04:00'
   sort_start_utc: '2027-04-25T15:00:00Z'
@@ -2706,8 +3090,8 @@ events:
   display_when: Sunday, April 25, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '186242941'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -2734,17 +3118,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122740'
   planning_center_event_time_id: '31870601'
@@ -2817,7 +3225,7 @@ events:
 - id: event-478743deab299f7b
   uid: ET-9127131-186833876@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-02T09:30:00-04:00'
   end: '2027-05-02T10:40:00-04:00'
   sort_start_utc: '2027-05-02T13:30:00Z'
@@ -2825,8 +3233,8 @@ events:
   display_when: Sunday, May 2, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '186833876'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -2844,7 +3252,7 @@ events:
 - id: event-bdce38374803bbf0
   uid: ET-9127132-186833876@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-02T11:00:00-04:00'
   end: '2027-05-02T12:10:00-04:00'
   sort_start_utc: '2027-05-02T15:00:00Z'
@@ -2852,8 +3260,8 @@ events:
   display_when: Sunday, May 2, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '186833876'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -2880,17 +3288,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122741'
   planning_center_event_time_id: '31870601'
@@ -2935,7 +3367,7 @@ events:
 - id: event-acd4d6d82df63869
   uid: ET-9127131-187438410@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-09T09:30:00-04:00'
   end: '2027-05-09T10:40:00-04:00'
   sort_start_utc: '2027-05-09T13:30:00Z'
@@ -2943,8 +3375,8 @@ events:
   display_when: Sunday, May 9, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '187438410'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -2962,7 +3394,7 @@ events:
 - id: event-1f1afea0fe9434e0
   uid: ET-9127132-187438410@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-09T11:00:00-04:00'
   end: '2027-05-09T12:10:00-04:00'
   sort_start_utc: '2027-05-09T15:00:00Z'
@@ -2970,8 +3402,8 @@ events:
   display_when: Sunday, May 9, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '187438410'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -2998,17 +3430,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122742'
   planning_center_event_time_id: '31870601'
@@ -3053,7 +3509,7 @@ events:
 - id: event-42d9be0082aea05d
   uid: ET-9127131-187978016@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-16T09:30:00-04:00'
   end: '2027-05-16T10:40:00-04:00'
   sort_start_utc: '2027-05-16T13:30:00Z'
@@ -3061,8 +3517,8 @@ events:
   display_when: Sunday, May 16, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '187978016'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -3080,7 +3536,7 @@ events:
 - id: event-92d99abb5f69e4d3
   uid: ET-9127132-187978016@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-16T11:00:00-04:00'
   end: '2027-05-16T12:10:00-04:00'
   sort_start_utc: '2027-05-16T15:00:00Z'
@@ -3088,8 +3544,8 @@ events:
   display_when: Sunday, May 16, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '187978016'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -3143,17 +3599,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122743'
   planning_center_event_time_id: '31870601'
@@ -3198,7 +3678,7 @@ events:
 - id: event-3d58ba0cb92ba679
   uid: ET-9127131-188635611@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-23T09:30:00-04:00'
   end: '2027-05-23T10:40:00-04:00'
   sort_start_utc: '2027-05-23T13:30:00Z'
@@ -3206,8 +3686,8 @@ events:
   display_when: Sunday, May 23, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '188635611'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -3225,7 +3705,7 @@ events:
 - id: event-a89136cb1ae6f2e2
   uid: ET-9127132-188635611@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-23T11:00:00-04:00'
   end: '2027-05-23T12:10:00-04:00'
   sort_start_utc: '2027-05-23T15:00:00Z'
@@ -3233,8 +3713,8 @@ events:
   display_when: Sunday, May 23, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '188635611'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -3261,17 +3741,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122744'
   planning_center_event_time_id: '31870601'
@@ -3316,7 +3820,7 @@ events:
 - id: event-2cf7cff8f017e531
   uid: ET-9127131-189178218@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-30T09:30:00-04:00'
   end: '2027-05-30T10:40:00-04:00'
   sort_start_utc: '2027-05-30T13:30:00Z'
@@ -3324,8 +3828,8 @@ events:
   display_when: Sunday, May 30, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '189178218'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -3343,7 +3847,7 @@ events:
 - id: event-2fb0dd88f7147060
   uid: ET-9127132-189178218@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-05-30T11:00:00-04:00'
   end: '2027-05-30T12:10:00-04:00'
   sort_start_utc: '2027-05-30T15:00:00Z'
@@ -3351,8 +3855,8 @@ events:
   display_when: Sunday, May 30, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '189178218'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -3379,17 +3883,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122745'
   planning_center_event_time_id: '31870601'
@@ -3437,7 +3965,7 @@ events:
 - id: event-cc0db7230ba4f28d
   uid: ET-9127131-189755211@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-06-06T09:30:00-04:00'
   end: '2027-06-06T10:40:00-04:00'
   sort_start_utc: '2027-06-06T13:30:00Z'
@@ -3445,8 +3973,8 @@ events:
   display_when: Sunday, June 6, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '189755211'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -3464,7 +3992,7 @@ events:
 - id: event-1f08ae19eae4a4da
   uid: ET-9127132-189755211@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-06-06T11:00:00-04:00'
   end: '2027-06-06T12:10:00-04:00'
   sort_start_utc: '2027-06-06T15:00:00Z'
@@ -3472,8 +4000,8 @@ events:
   display_when: Sunday, June 6, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '189755211'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -3500,17 +4028,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122746'
   planning_center_event_time_id: '31870601'
@@ -3530,7 +4082,7 @@ events:
 - id: event-d60c39df43496036
   uid: ET-9127131-190366385@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 9:30 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-06-13T09:30:00-04:00'
   end: '2027-06-13T10:40:00-04:00'
   sort_start_utc: '2027-06-13T13:30:00Z'
@@ -3538,8 +4090,8 @@ events:
   display_when: Sunday, June 13, 2027, 9:30 AM to 10:40 AM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '190366385'
   planning_center_event_time_id: '9127131'
   ministries:
@@ -3557,7 +4109,7 @@ events:
 - id: event-db9e972ff7c9a5ea
   uid: ET-9127132-190366385@resources.planningcenteronline.com
   title: 'Sunday Morning Services: 11:00 AM Service'
-  summary: Join us in person or online!...
+  summary: Join us in person or online.
   start: '2027-06-13T11:00:00-04:00'
   end: '2027-06-13T12:10:00-04:00'
   sort_start_utc: '2027-06-13T15:00:00Z'
@@ -3565,8 +4117,8 @@ events:
   display_when: Sunday, June 13, 2027, 11 AM to 12:10 PM
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-  description: Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your
-    smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+  description: Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon
+    notes at urbancrest.church/follow-along.
   planning_center_event_instance_id: '190366385'
   planning_center_event_time_id: '9127132'
   ministries:
@@ -3593,17 +4145,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122747'
   planning_center_event_time_id: '31870601'
@@ -3727,17 +4303,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122748'
   planning_center_event_time_id: '31870601'
@@ -3766,17 +4366,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122749'
   planning_center_event_time_id: '31870601'
@@ -3833,17 +4457,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122750'
   planning_center_event_time_id: '31870601'
@@ -3872,17 +4520,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122751'
   planning_center_event_time_id: '31870601'
@@ -3911,17 +4583,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122752'
   planning_center_event_time_id: '31870601'
@@ -3950,17 +4646,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122753'
   planning_center_event_time_id: '31870601'
@@ -3989,17 +4709,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122754'
   planning_center_event_time_id: '31870601'
@@ -4056,17 +4800,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122755'
   planning_center_event_time_id: '31870601'
@@ -4095,17 +4863,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122756'
   planning_center_event_time_id: '31870601'
@@ -4134,17 +4926,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122757'
   planning_center_event_time_id: '31870601'
@@ -4173,17 +4989,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122758'
   planning_center_event_time_id: '31870601'
@@ -4240,17 +5080,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122759'
   planning_center_event_time_id: '31870601'
@@ -4279,17 +5143,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122760'
   planning_center_event_time_id: '31870601'
@@ -4318,17 +5206,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122761'
   planning_center_event_time_id: '31870601'
@@ -4357,17 +5269,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122762'
   planning_center_event_time_id: '31870601'
@@ -4424,17 +5360,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122763'
   planning_center_event_time_id: '31870601'
@@ -4463,17 +5423,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122764'
   planning_center_event_time_id: '31870601'
@@ -4502,17 +5486,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122765'
   planning_center_event_time_id: '31870601'
@@ -4541,17 +5549,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122766'
   planning_center_event_time_id: '31870601'
@@ -4580,17 +5612,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122767'
   planning_center_event_time_id: '31870601'
@@ -4675,17 +5731,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122768'
   planning_center_event_time_id: '31870601'
@@ -4714,17 +5794,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122769'
   planning_center_event_time_id: '31870601'
@@ -4753,17 +5857,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122770'
   planning_center_event_time_id: '31870601'
@@ -4792,17 +5920,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122771'
   planning_center_event_time_id: '31870601'
@@ -4859,17 +6011,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122772'
   planning_center_event_time_id: '31870601'
@@ -4898,17 +6074,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122773'
   planning_center_event_time_id: '31870601'
@@ -4937,17 +6137,41 @@ events:
   all_day: false
   location: Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
   description: Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM each Wednesday.
-  details: 'December 16, 2026
+  details: 'January 6, 2027
 
-    Fried Chicken
+    Taco Bar
 
-    Potato Salad
+    Ice Cream Bars
 
-    Tater Tots
+    January 13, 2027
 
-    Baked Beans
+    Chicken & Noodles
 
-    Cake'
+    Mashed Potatoes
+
+    Green Beans
+
+    Salad Bar
+
+    Ice Cream Cups & Cookies 
+
+    January 20, 2027
+
+    Soup Beans & Chili
+
+    Salad Bar
+
+    Corn Bread
+
+    Brownies
+
+    January 27, 2027
+
+    Lasagna
+
+    Salad Bar
+
+    Ice Cream Bars'
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122774'
   planning_center_event_time_id: '31870601'

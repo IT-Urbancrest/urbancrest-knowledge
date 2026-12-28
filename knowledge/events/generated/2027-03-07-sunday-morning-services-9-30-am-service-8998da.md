@@ -4,7 +4,7 @@ version: 1.4.3
 status: published
 priority: 50
 title: "Sunday Morning Services: 9:30 AM Service"
-summary: "Join us in person or online!..."
+summary: "Join us in person or online."
 category: [events]
 event_category: "general_event"
 intent:
@@ -42,17 +42,17 @@ all_day: false
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "182308661"
 planning_center_event_time_id: "9127131"
-last_generated: 2026-12-28T11:33:45.470752Z
+last_generated: 2026-12-28T22:29:52.067737Z
 ---
 
 # Sunday Morning Services: 9:30 AM Service
 
-Join us in person or online!...
+Join us in person or online.
 
 **When:** Sunday, March 7, 2027, 9:30 AM to 10:40 AM
 
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
-Join us in person or online! For the best online experience, we recommend watching on the YouTube app on your smart TV or smart device, and following along with the message in the Urbancrest app on your mobile phone or tablet!
+Join us in person or online. Watch at urbancrest.church/messages or on the YouTube app on your TV. Find sermon notes at urbancrest.church/follow-along.
 
 This information is synchronized automatically from Urbancrest's live calendar.

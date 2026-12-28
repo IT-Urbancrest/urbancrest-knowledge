@@ -44,7 +44,7 @@ location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 details_source: "planning_center_calendar_api"
 planning_center_event_instance_id: "230122725"
 planning_center_event_time_id: "31870601"
-last_generated: 2026-12-28T11:33:45.470752Z
+last_generated: 2026-12-28T22:29:52.067737Z
 ---
 
 # Wednesday Night Dinner
@@ -59,12 +59,24 @@ Free dinner for everyone in the gymnasium at Urbancrest from 5:30 PM to 6:15 PM 
 
 ## Details
 
-December 16, 2026
-Fried Chicken
-Potato Salad
-Tater Tots
-Baked Beans
-Cake
+January 6, 2027
+Taco Bar
+Ice Cream Bars
+January 13, 2027
+Chicken & Noodles
+Mashed Potatoes
+Green Beans
+Salad Bar
+Ice Cream Cups & Cookies 
+January 20, 2027
+Soup Beans & Chili
+Salad Bar
+Corn Bread
+Brownies
+January 27, 2027
+Lasagna
+Salad Bar
+Ice Cream Bars
 
 **Event image:** https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
 
