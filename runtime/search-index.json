@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "repository": "urbancrest-knowledge",
   "repository_version": "1.0.0",
-  "generated_at": "2026-12-28T22:29:53.848678Z",
+  "generated_at": "2026-12-29T07:10:43.681313Z",
   "timezone": "America/New_York",
   "record_count": 524,
   "config": {
@@ -90,7 +90,7 @@
   },
   "freshness": {
     "calendar": {
-      "generated_at": "2026-12-28T22:29:52.939967Z",
+      "generated_at": "2026-12-29T07:10:42.771761Z",
       "max_age_hours": 48,
       "source_path": "registry/events-live.yaml",
       "heartbeat_field": "generated_at",
@@ -98,7 +98,7 @@
       "stale_behavior": "refuse_current_details_and_link_to_authoritative_destination"
     },
     "small_groups": {
-      "generated_at": "2026-12-28T22:29:52.067737Z",
+      "generated_at": "2026-12-29T07:10:41.853419Z",
       "max_age_hours": 48,
       "source_path": "registry/small-groups-live.yaml",
       "heartbeat_field": "generated_at",
