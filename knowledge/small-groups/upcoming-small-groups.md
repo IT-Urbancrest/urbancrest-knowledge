@@ -16,7 +16,7 @@ tags: [small_groups, groups, calendar, recurring]
 resources:
   - small_groups.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-29T07:10:41.853419Z
+last_generated: 2026-12-29T17:17:01.793252Z
 ---
 
 # Upcoming Small Groups
@@ -25,7 +25,7 @@ Each recurring Small Group appears once with its next meeting and future schedul
 
 ## Pursuit - Small Group
 
-**Next meeting:** Tuesday, December 29, 2026, 10:30 AM to 12 PM
+**Next meeting:** Tuesday, January 5, 2027, 10:30 AM to 12 PM
 
 Detailed group file: `knowledge/small-groups/generated/pursuit-small-group-1a4d4c.md`
 
