@@ -16,7 +16,7 @@ tags: [events, calendar, registrations, upcoming, schedule]
 resources:
   - events.live
 calendar_sort_order: sort_start_utc_ascending
-last_generated: 2026-12-29T17:17:02.809325Z
+last_generated: 2026-12-29T23:40:39.472486Z
 ---
 
 # Upcoming Events
@@ -1112,16 +1112,6 @@ Detailed event file: `knowledge/events/generated/2027-06-09-wednesday-night-dinn
 
 Detailed event file: `knowledge/events/generated/2027-06-13-sunday-morning-services-9-30-am-service-496036.md`
 
-## Sunday Morning Services: 11:00 AM Service
-
-**Category:** General Event
-
-**When:** Sunday, June 13, 2027, 11 AM to 12:10 PM
-
-**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
-
-Detailed event file: `knowledge/events/generated/2027-06-13-sunday-morning-services-11-00-am-service-c9a5ea.md`
-
 ## Wednesday Night Dinner
 
 **Category:** Churchwide Program
@@ -1484,3 +1474,13 @@ Detailed event file: `knowledge/events/generated/2027-12-15-wednesday-night-dinn
 **Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
 
 Detailed event file: `knowledge/events/generated/2027-12-22-wednesday-night-dinner-106837.md`
+
+## Wednesday Night Dinner
+
+**Category:** Churchwide Program
+
+**When:** Wednesday, December 29, 2027, 5:30 PM to 6:15 PM
+
+**Where:** Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036
+
+Detailed event file: `knowledge/events/generated/2027-12-29-wednesday-night-dinner-330db1.md`
