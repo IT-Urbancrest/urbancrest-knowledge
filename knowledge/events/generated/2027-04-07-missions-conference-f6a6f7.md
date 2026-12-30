@@ -42,7 +42,7 @@ all_day: true
 location: "Urbancrest Church - 2634 Drake Road, Lebanon, OH 45036"
 planning_center_event_instance_id: "229161073"
 planning_center_event_time_id: "31703048"
-last_generated: 2026-12-30T17:01:14.098481Z
+last_generated: 2026-12-30T23:39:01.500555Z
 ---
 
 # Missions Conference
