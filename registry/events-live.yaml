@@ -1,5 +1,5 @@
 version: 1.5.4
-generated_at: '2026-12-31T06:24:50.511660Z'
+generated_at: '2026-12-31T17:13:39.616812Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api+registrations_api
 api_enrichment:
@@ -4254,7 +4254,7 @@ events:
     price_currency_symbol: $
     price_formatted: '385'
     maximum_capacity: 30
-    available_capacity: 20
+    available_capacity: 19
     at_maximum_capacity: false
     waitlist: true
   location_structured:
