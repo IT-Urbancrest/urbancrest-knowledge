@@ -28,7 +28,7 @@ meeting_count_in_window: 52
 image_url: "https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2F6pbrc92y0shnmekrwvuppv5d9k1y&thumb=960x540%23&signature=65a089a1e52a43084f0796a1331394d54d46de5c3e62d5919640ee9d2055cb39"
 planning_center_event_instance_id: "175918480"
 planning_center_event_time_id: "25282532"
-last_generated: 2027-01-01T06:57:22.730588Z
+last_generated: 2027-01-01T17:26:54.944114Z
 ---
 
 # Urbancrest Student Ministry
