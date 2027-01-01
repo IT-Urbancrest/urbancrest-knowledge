@@ -1,11 +1,11 @@
 version: 1.5.4
-generated_at: '2026-12-31T23:38:08.619399Z'
+generated_at: '2027-01-01T06:57:23.547962Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api+registrations_api
 api_enrichment:
   enabled: true
   target_instance_count: 279
-  matched_instance_count: 279
+  matched_instance_count: 278
   page_count: 10
   api_version: '2026-06-22'
 source_of_truth_for_calendar_intents: true
@@ -82,7 +82,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '175505238'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -201,7 +201,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122724'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -343,7 +343,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122725'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -400,7 +400,7 @@ events:
   details: 'Deadline to sign up is October 21st!!!
 
 
-    Registration is open.'
+    Registration is not currently open.'
   details_source: planning_center_registrations_api
   planning_center_event_instance_id: '229691378'
   planning_center_event_time_id: '31797247'
@@ -428,8 +428,8 @@ events:
   planning_center_signup_id: '3775272'
   planning_center_signup_time_id: '6327882'
   registration_available: true
-  registration_open: true
-  registration_closed: false
+  registration_open: false
+  registration_closed: true
   registration_at_maximum_capacity: null
   registration_open_at: '2026-07-24T04:00:00Z'
   registration_close_at: '2027-01-01T05:00:00Z'
@@ -607,7 +607,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122726'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -897,7 +897,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122727'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -1109,7 +1109,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122728'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -1162,7 +1162,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '179599397'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -1279,7 +1279,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122729'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -1473,7 +1473,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122730'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -1615,7 +1615,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122731'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -1757,7 +1757,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122732'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -1810,7 +1810,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '182177829'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -1927,7 +1927,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122733'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -2096,7 +2096,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122734'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -2238,7 +2238,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122735'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -2408,7 +2408,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122736'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -2461,7 +2461,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '184574784'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -2630,7 +2630,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122737'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -2772,7 +2772,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122738'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -2941,7 +2941,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122739'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -3020,8 +3020,8 @@ events:
   planning_center_signup_time_id: '6303778'
   registration_url: https://urbancrest.churchcenter.com/registrations/events/3763678/reservations/new
   registration_available: true
-  registration_open: false
-  registration_closed: true
+  registration_open: true
+  registration_closed: false
   registration_at_maximum_capacity: null
   registration_open_at: '2027-01-01T05:00:00Z'
   registration_close_at: null
@@ -3041,7 +3041,7 @@ events:
     more students the chance to attend. Gather your team, enjoy some friendly competition, and help invest in the next generation.
 
 
-    Registration is not currently open.'
+    Registration is open.'
   details_source: planning_center_registrations_api
   location_structured:
     name: Lebanon High School
@@ -3156,7 +3156,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122740'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -3209,7 +3209,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '186694422'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -3326,7 +3326,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122741'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -3468,7 +3468,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122742'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -3637,7 +3637,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122743'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -3779,7 +3779,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122744'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -3921,7 +3921,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122745'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -3949,7 +3949,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '189635733'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -4066,7 +4066,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122746'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4156,7 +4156,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122747'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4314,7 +4314,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122748'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4377,7 +4377,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122749'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4405,7 +4405,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '191939841'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -4468,7 +4468,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122750'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4531,7 +4531,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122751'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4594,7 +4594,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122752'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4657,7 +4657,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122753'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4720,7 +4720,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122754'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4748,7 +4748,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '195114700'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -4811,7 +4811,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122755'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4874,7 +4874,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122756'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -4937,7 +4937,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122757'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5000,7 +5000,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122758'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5028,7 +5028,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '198718400'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -5091,7 +5091,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122759'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5154,7 +5154,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122760'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5217,7 +5217,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122761'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5280,7 +5280,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122762'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5308,7 +5308,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '201792116'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -5371,7 +5371,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122763'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5434,7 +5434,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122764'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5497,7 +5497,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122765'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5560,7 +5560,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122766'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5623,7 +5623,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122767'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5651,7 +5651,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '204932477'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -5742,7 +5742,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122768'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5805,7 +5805,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122769'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5868,7 +5868,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122770'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5931,7 +5931,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122771'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -5959,7 +5959,7 @@ events:
     at Urbancrest
   planning_center_event_instance_id: '207189082'
   planning_center_event_time_id: '30270334'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=f9b0c02f545aaf37f0db204258ba443a84ba973886a3f6f54c42bbfde1ae444e
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Fbw9aubitca94mwcshivzuaqd29pf&thumb=960x540%23&signature=c492f747655fddd1a8a583f9ae6b5395cbb9ccbf800f3181eb8bd94d82fc75a1
   ministries:
   - men
   audiences:
@@ -6022,7 +6022,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122772'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -6085,7 +6085,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122773'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -6148,7 +6148,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122774'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:
@@ -6211,7 +6211,7 @@ events:
   details_source: planning_center_calendar_api
   planning_center_event_instance_id: '230122775'
   planning_center_event_time_id: '31870601'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=825b2d79f46aa59574263dde637d7877b3da88f7d7d86025e29f5678291b8ba5
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2Ffyfh8t0w44quf5tqx61wu2puvdkd&thumb=960x540%23&signature=c283d6e873c14031f8a55376b8b7b975e59d1f0c4eb17a9aca4a36b401278c4d
   ministries:
   - churchwide
   audiences:

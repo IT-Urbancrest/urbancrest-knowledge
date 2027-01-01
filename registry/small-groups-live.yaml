@@ -1,11 +1,11 @@
 version: 1.4.3
-generated_at: '2026-12-31T23:38:07.816175Z'
+generated_at: '2027-01-01T06:57:22.730588Z'
 timezone: America/New_York
 source: planning_center_ical+calendar_api
 api_enrichment:
   enabled: true
   target_instance_count: 279
-  matched_instance_count: 279
+  matched_instance_count: 278
   page_count: 10
   api_version: '2026-06-22'
 source_of_truth_for_small_group_intents: true
@@ -218,7 +218,7 @@ groups:
   description: Wednesday gathering for students in grades 7-12 consisting of teaching, worship, and small group time.
   planning_center_event_instance_id: '175918480'
   planning_center_event_time_id: '25282532'
-  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1798783199&key=uploads%2F128485%2F6pbrc92y0shnmekrwvuppv5d9k1y&thumb=960x540%23&signature=1d6cb80ebe915eaf4d0d17d4c5783a88253171e9ae597f85b3a281d568db102d
+  image_url: https://images.planningcenterusercontent.com/v1/transform?bucket=resources-production&disposition=inline&expires_at=1801461599&key=uploads%2F128485%2F6pbrc92y0shnmekrwvuppv5d9k1y&thumb=960x540%23&signature=65a089a1e52a43084f0796a1331394d54d46de5c3e62d5919640ee9d2055cb39
   ministries:
   - students
   - worship
