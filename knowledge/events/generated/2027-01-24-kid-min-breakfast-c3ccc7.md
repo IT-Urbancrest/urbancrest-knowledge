@@ -41,7 +41,7 @@ next_for_audiences: ["children"]
 all_day: false
 planning_center_event_instance_id: "240522926"
 planning_center_event_time_id: "33518569"
-last_generated: 2027-01-01T17:26:54.944114Z
+last_generated: 2027-01-01T23:40:06.701114Z
 ---
 
 # Kid-Min Breakfast
